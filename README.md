@@ -1,0 +1,174 @@
+# CAIN-42 — AGI–RSI research organism
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
+
+CAIN-42 is a governed collective intelligence on a Byzantine trust fabric. It doesn't read prompts; it gates actions.
+
+Every repository below is real evidence with a verifier, or the navigation to it. Negatives are kept. The seal index is the authority: DENIED and unsealed records are not published as evidence.
+
+**Start with** [cain-42-rsi-evidence](https://github.com/cainstudio/cain-42-rsi-evidence) (688 sealed bundles + clean-copy auditor) and [cain-42-claim-verification-craft](https://github.com/cainstudio/cain-42-claim-verification-craft) (the audit of the audits).
+
+## The map
+
+### Start here
+
+- **[cain-42-rsi-lab](https://github.com/cainstudio/cain-42-rsi-lab)** — The 8–14 hour lab: 696-bundle registry, paired rows, six notebooks that recompute the published statistics, exercises with expected answers.
+- **[cain-42-always-no](https://github.com/cainstudio/cain-42-always-no)** — The gate demo: NO by default; prove the action and it says YES with a receipt you can verify offline.
+- **[CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superorganism)**
+- **[cain-42-rsi-evidence](https://github.com/cainstudio/cain-42-rsi-evidence)** — The atlas: every sealed RSI bundle, 695 of them, with the clean-copy auditor.
+- **[cain-42-verifier-kits](https://github.com/cainstudio/cain-42-verifier-kits)** — OMEGA seal index, offline verifiers and clean-copy reviewer kits.
+- **[cain-42-claim-verification-craft](https://github.com/cainstudio/cain-42-claim-verification-craft)** — Audits the audit: mutation score of our statistics, a false-safe product gate, pilot-to-sealed flips.
+- **[cain-42-operational-incidents](https://github.com/cainstudio/cain-42-operational-incidents)** — Our own PBFT safety incidents, quarantines and forensic audits, unedited.
+
+### Verification wave — try to break the work
+
+- **[cain-42-rsi-reanalysis](https://github.com/cainstudio/cain-42-rsi-reanalysis)** — Recomputes all 50 RSD-1 contrasts from the paired rows with scipy: 50/50, 0 mismatches.
+- **[cain-42-verifier-redteam](https://github.com/cainstudio/cain-42-verifier-redteam)** — Flips one byte in eight published bundles and requires each verifier to reject: 8/8 rejected.
+- **[cain-42-reproduce](https://github.com/cainstudio/cain-42-reproduce)** — One container, one command, the eight claim dossiers verified.
+- **[cain-42-corpus-manifest](https://github.com/cainstudio/cain-42-corpus-manifest)** — Every OMEGA-ALLOWED bundle, seal and Merkle root in one hashed manifest.
+- **[cain-42-claim-graph](https://github.com/cainstudio/cain-42-claim-graph)** — Claims, support and contradictions as a traversable graph.
+- **[cain-42-external-review-ledger](https://github.com/cainstudio/cain-42-external-review-ledger)** — The external-review status as data: 0 attestations, and what would count.
+- **[cain-42-rsi-falsification](https://github.com/cainstudio/cain-42-rsi-falsification)** — Eight claims, eight falsifiers, eight commands.
+- **[cain-42-rsi-preregistrations](https://github.com/cainstudio/cain-42-rsi-preregistrations)** — What was fixed before the run, per study.
+- **[cain-42-rsi-corrections](https://github.com/cainstudio/cain-42-rsi-corrections)** — Every deviation, analysis correction and erratum, first-class.
+- **[cain-42-rsi-limitations](https://github.com/cainstudio/cain-42-rsi-limitations)** — Every stated limit, in the study's own words.
+- **[cain-42-rsi-tamper-suite](https://github.com/cainstudio/cain-42-rsi-tamper-suite)** — Every mutation the evidence was tested against.
+
+### Claim dossiers — one claim, its support and its counter-evidence
+
+- **[cain-42-claim-inheritance](https://github.com/cainstudio/cain-42-claim-inheritance)** — Tests the load-bearing claim: does an inherited improvement beat a cold search at equal budget? Publishes the negative cross-lineage result beside it.
+- **[cain-42-claim-discovery-allocation](https://github.com/cainstudio/cain-42-claim-discovery-allocation)** — Prices the next experiment: SESOI, MDE, and the budget at which the method stops helping.
+- **[cain-42-claim-governed-memory](https://github.com/cainstudio/cain-42-claim-governed-memory)** — Many agents, one memory: measures the content dividend and the equal-content null.
+- **[cain-42-claim-poison-boundary](https://github.com/cainstudio/cain-42-claim-poison-boundary)** — Where a governed memory breaks under a liar, including what no quorum can fix.
+- **[cain-42-claim-verification-craft](https://github.com/cainstudio/cain-42-claim-verification-craft)** — Audits the audit: mutation score of our statistics, a false-safe product gate, pilot-to-sealed flips.
+- **[cain-42-claim-real-workloads](https://github.com/cainstudio/cain-42-claim-real-workloads)** — The answer to 'is any of this real?': real traffic, real source, real keys — with each limit stated.
+- **[cain-42-claim-cross-host-durability](https://github.com/cainstudio/cain-42-claim-cross-host-durability)** — Remote-only proof, chained epochs, partition recovery — inside one administrative domain.
+- **[cain-42-claim-model-proposed-rsi](https://github.com/cainstudio/cain-42-claim-model-proposed-rsi)** — A real model proposes; a separate verifier decides. The model is never the judge.
+
+### Deep dossiers — reading, operations, real workloads
+
+- **[cain-42-rsi-papers](https://github.com/cainstudio/cain-42-rsi-papers)** — Every final report and PDF, indexed to its bundle and seal, for reading.
+- **[cain-42-operational-incidents](https://github.com/cainstudio/cain-42-operational-incidents)** — Our own PBFT safety incidents, quarantines and forensic audits, unedited.
+- **[cain-42-real-workloads](https://github.com/cainstudio/cain-42-real-workloads)**
+- **[cain-42-model-backed-rsi](https://github.com/cainstudio/cain-42-model-backed-rsi)**
+- **[cain-42-governed-memory-rsi](https://github.com/cainstudio/cain-42-governed-memory-rsi)**
+- **[cain-42-retrieval-trust-line](https://github.com/cainstudio/cain-42-retrieval-trust-line)**
+
+### RSI lines
+
+- **[cain-42-ksr-early-rsi](https://github.com/cainstudio/cain-42-ksr-early-rsi)**
+- **[cain-42-ksr-open-ended-rsi](https://github.com/cainstudio/cain-42-ksr-open-ended-rsi)**
+- **[cain-42-ksr-governed-memory-rsi](https://github.com/cainstudio/cain-42-ksr-governed-memory-rsi)**
+- **[cain-42-rsi-rungs](https://github.com/cainstudio/cain-42-rsi-rungs)**
+- **[cain-42-rsi-depth-series](https://github.com/cainstudio/cain-42-rsi-depth-series)**
+- **[cain-42-level-e-program](https://github.com/cainstudio/cain-42-level-e-program)**
+- **[cain-42-ace-cognition](https://github.com/cainstudio/cain-42-ace-cognition)**
+- **[cain-42-arc-object-centric](https://github.com/cainstudio/cain-42-arc-object-centric)**
+- **[cain-42-rsi-lineage-tests](https://github.com/cainstudio/cain-42-rsi-lineage-tests)**
+- **[cain-42-rsi-decidability](https://github.com/cainstudio/cain-42-rsi-decidability)**
+- **[cain-42-meta-research-labs](https://github.com/cainstudio/cain-42-meta-research-labs)**
+- **[cain-42-inheritance-organisms](https://github.com/cainstudio/cain-42-inheritance-organisms)**
+- **[cain-42-sia-discovery-science](https://github.com/cainstudio/cain-42-sia-discovery-science)**
+
+### Sealed milestone slices
+
+- **[cain-42-rsi-milestones-e100-e199](https://github.com/cainstudio/cain-42-rsi-milestones-e100-e199)**
+- **[cain-42-rsi-milestones-e200-e299](https://github.com/cainstudio/cain-42-rsi-milestones-e200-e299)**
+- **[cain-42-rsi-milestones-e300-e349](https://github.com/cainstudio/cain-42-rsi-milestones-e300-e349)**
+- **[cain-42-rsi-milestones-e350-e399](https://github.com/cainstudio/cain-42-rsi-milestones-e350-e399)**
+- **[cain-42-rsi-milestones-e400-e449](https://github.com/cainstudio/cain-42-rsi-milestones-e400-e449)**
+- **[cain-42-rsi-milestones-e450-e499](https://github.com/cainstudio/cain-42-rsi-milestones-e450-e499)**
+- **[cain-42-rsi-milestones-e500-plus](https://github.com/cainstudio/cain-42-rsi-milestones-e500-plus)**
+- **[cain-42-rsi-certificates](https://github.com/cainstudio/cain-42-rsi-certificates)**
+- **[cain-42-conformal-forecast-line](https://github.com/cainstudio/cain-42-conformal-forecast-line)**
+- **[cain-42-experiment-governance](https://github.com/cainstudio/cain-42-experiment-governance)**
+- **[cain-42-approval-and-triage](https://github.com/cainstudio/cain-42-approval-and-triage)**
+- **[cain-42-surface-verifiers](https://github.com/cainstudio/cain-42-surface-verifiers)**
+- **[cain-42-rsi-negative-results](https://github.com/cainstudio/cain-42-rsi-negative-results)** — 216 negative and partial results, labelled exactly as sealed.
+
+### Executed experiments — new evidence, 60,000 runs
+
+- **[cain-42-rsi-exp-001](https://github.com/cainstudio/cain-42-rsi-exp-001)** — EXP-1: verified inheritance beats cold, random and double compute; uncurated growth loses to frozen (H4 failed). 20,000 runs.
+- **[cain-42-rsi-exp-002](https://github.com/cainstudio/cain-42-rsi-exp-002)** — EXP-2: usage-count curation does not recover the frozen library and does not beat double compute. Retention is the bottleneck. 20,000 runs.
+- **[cain-42-rsi-exp-003](https://github.com/cainstudio/cain-42-rsi-exp-003)** — EXP-3: held-out admission repairs an incomplete library to 1.000 without an oracle, beating growth, curation and double compute. FALSEWORK REAL; witness audited. 20,000 runs.
+
+### Competitive landscape and depth evidence
+
+- **[cain-42-competitive-landscape](https://github.com/cainstudio/cain-42-competitive-landscape)** — Sourced side-by-side comparison with MCP gateways, agent security, governance, memory, RSI labs and BFT — including where CAIN is behind.
+- **[cain-42-benchmark-memory-sanitizer](https://github.com/cainstudio/cain-42-benchmark-memory-sanitizer)** — External benchmark on deepset/prompt-injections: recall 0.333, precision 1.000, FPR 0.000.
+- **[cain-42-benchmark-trust-kernel](https://github.com/cainstudio/cain-42-benchmark-trust-kernel)** — 1,800 evaluations; p50 33.5 ms; 46,800 checks; benign reads denied 279/300 (published).
+- **[cain-42-formal-verification](https://github.com/cainstudio/cain-42-formal-verification)** — TLA+ specs and raw TLC results: two bounded VALID, three incomplete at 900 s — not proofs.
+- **[cain-42-rsi-reanalysis](https://github.com/cainstudio/cain-42-rsi-reanalysis)** — Recomputes all 50 RSD-1 contrasts from the paired rows with scipy: 50/50, 0 mismatches.
+- **[cain-42-verifier-redteam](https://github.com/cainstudio/cain-42-verifier-redteam)** — Flips one byte in eight published bundles and requires each verifier to reject: 8/8 rejected.
+
+### Verified services — recorded local test runs
+
+- **[cain-42-service-trust-state-engine](https://github.com/cainstudio/cain-42-service-trust-state-engine)** — Verified service — 62 tests pass; source withheld; API and limits stated.
+- **[cain-42-service-shadow-agent-scanner](https://github.com/cainstudio/cain-42-service-shadow-agent-scanner)**
+- **[cain-42-service-tee-verifier](https://github.com/cainstudio/cain-42-service-tee-verifier)**
+- **[cain-42-service-mcts-engine](https://github.com/cainstudio/cain-42-service-mcts-engine)**
+- **[cain-42-service-decision-intelligence](https://github.com/cainstudio/cain-42-service-decision-intelligence)**
+- **[cain-42-service-swarm-orchestrator](https://github.com/cainstudio/cain-42-service-swarm-orchestrator)**
+- **[cain-42-service-adversarial-fuzzer](https://github.com/cainstudio/cain-42-service-adversarial-fuzzer)**
+- **[cain-42-service-crucible](https://github.com/cainstudio/cain-42-service-crucible)**
+- **[cain-42-service-memorymesh](https://github.com/cainstudio/cain-42-service-memorymesh)**
+
+### Verified tools — recorded local test runs
+
+- **[cain-42-tool-vericoding-gate](https://github.com/cainstudio/cain-42-tool-vericoding-gate)**
+- **[cain-42-tool-derivation-copilot](https://github.com/cainstudio/cain-42-tool-derivation-copilot)**
+- **[cain-42-tool-pii-redactor](https://github.com/cainstudio/cain-42-tool-pii-redactor)**
+- **[cain-42-tool-content-provenance](https://github.com/cainstudio/cain-42-tool-content-provenance)**
+- **[cain-42-tool-guardian-scorecard](https://github.com/cainstudio/cain-42-tool-guardian-scorecard)**
+- **[cain-42-tool-multi-agent-failure-tracer](https://github.com/cainstudio/cain-42-tool-multi-agent-failure-tracer)**
+- **[cain-42-tool-actionproof](https://github.com/cainstudio/cain-42-tool-actionproof)**
+- **[cain-42-tool-agent-id](https://github.com/cainstudio/cain-42-tool-agent-id)**
+- **[cain-42-tool-agent-marketplace](https://github.com/cainstudio/cain-42-tool-agent-marketplace)**
+
+### Catalogue products — self-tested
+
+- **[cain-42-product-governance-receipts](https://github.com/cainstudio/cain-42-product-governance-receipts)**
+- **[cain-42-product-verify](https://github.com/cainstudio/cain-42-product-verify)**
+- **[cain-42-product-governance-proof](https://github.com/cainstudio/cain-42-product-governance-proof)**
+- **[cain-42-product-evidence-cloud](https://github.com/cainstudio/cain-42-product-evidence-cloud)**
+- **[cain-42-product-proof-exchange](https://github.com/cainstudio/cain-42-product-proof-exchange)**
+- **[cain-42-product-enterprise-verification](https://github.com/cainstudio/cain-42-product-enterprise-verification)**
+- **[cain-42-product-governance-certificates](https://github.com/cainstudio/cain-42-product-governance-certificates)**
+- **[cain-42-audit-product-insurance-brief](https://github.com/cainstudio/cain-42-audit-product-insurance-brief)**
+- **[cain-42-audit-product-safety-pack](https://github.com/cainstudio/cain-42-audit-product-safety-pack)**
+- **[cain-42-audit-product-fleet-passport](https://github.com/cainstudio/cain-42-audit-product-fleet-passport)**
+- **[cain-42-audit-product-policy-redteam](https://github.com/cainstudio/cain-42-audit-product-policy-redteam)**
+- **[cain-42-audit-product-black-box](https://github.com/cainstudio/cain-42-audit-product-black-box)**
+- **[cain-42-audit-product-fix-prove](https://github.com/cainstudio/cain-42-audit-product-fix-prove)**
+- **[cain-42-audit-product-mcp-review](https://github.com/cainstudio/cain-42-audit-product-mcp-review)**
+
+### Trust fabric, products and evidence
+
+- **[cain-42-pbft-cluster](https://github.com/cainstudio/cain-42-pbft-cluster)**
+- **[cain-42-omega-seal](https://github.com/cainstudio/cain-42-omega-seal)**
+- **[cain-42-omega-seal-and-pbft-anchoring](https://github.com/cainstudio/cain-42-omega-seal-and-pbft-anchoring)**
+- **[cain-42-governed-organism](https://github.com/cainstudio/cain-42-governed-organism)**
+- **[cain-42-proof-carrying-agency](https://github.com/cainstudio/cain-42-proof-carrying-agency)**
+- **[cain-42-formal-assurance](https://github.com/cainstudio/cain-42-formal-assurance)**
+- **[cain-42-vagi-agents](https://github.com/cainstudio/cain-42-vagi-agents)**
+- **[cain-42-agentic-75](https://github.com/cainstudio/cain-42-agentic-75)** — Index of 75 Agentic-75 products; each SKU has its own repo with a signed sample and published rules.
+- **[cain-42-mcpgate](https://github.com/cainstudio/cain-42-mcpgate)**
+- **[cain-42-keystone](https://github.com/cainstudio/cain-42-keystone)**
+- **[cain-42-falsework](https://github.com/cainstudio/cain-42-falsework)**
+- **[cain-42-proofloop](https://github.com/cainstudio/cain-42-proofloop)**
+- **[cain-42-swarm-workforce](https://github.com/cainstudio/cain-42-swarm-workforce)**
+- **[cain-42-nullius-verifiers](https://github.com/cainstudio/cain-42-nullius-verifiers)**
+- **[cain-42-trust-fabric-evidence](https://github.com/cainstudio/cain-42-trust-fabric-evidence)**
+- **[cain-42-real-workloads](https://github.com/cainstudio/cain-42-real-workloads)**
+- **[cain-42-early-rsi-e129-e300](https://github.com/cainstudio/cain-42-early-rsi-e129-e300)**
+- **[cain-42-frontier-research-lines](https://github.com/cainstudio/cain-42-frontier-research-lines)**
+- **[cain-42-governed-shared-memory](https://github.com/cainstudio/cain-42-governed-shared-memory)**
+- **[cain-42-superorganism-quorum-laws](https://github.com/cainstudio/cain-42-superorganism-quorum-laws)** — 344 sealed bundles for the superorganism claim, with SUPERORGANISM.md: seven conditions, seven falsifiers, negatives kept.
+
+## Honesty rules
+
+- A seal certifies that CAIN-42 re-ran a bundle's own verifier and the IP guard. It is not proof the claim is true.
+- Constructed microcosms are labelled as such; real workloads say they are our own data, not a customer's.
+- External reviewer attestations: **0**. No third-party audit. No AGI. RSI stays experimental.
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
