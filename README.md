@@ -172,3 +172,13 @@ Every repository below is real evidence with a verifier, or the navigation to it
 - External reviewer attestations: **0**. No third-party audit. No AGI. RSI stays experimental.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
+
+<!-- PORTFOLIO-AUDIT:BEGIN -->
+## Repository packaging
+
+Every public repository is checked for a license, a disclosure path, topics,
+CI, a test, a verifier and a clean mirror. The per-repository result and the
+reproduction commands are in **[PORTFOLIO.md](PORTFOLIO.md)**.
+
+This is a packaging grade, not a security audit or a scientific review.
+<!-- PORTFOLIO-AUDIT:END -->
