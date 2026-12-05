@@ -1,3 +1,18 @@
+<!-- RSI-COMPOUNDING-EVIDENCE:BEGIN -->
+## Recursive intelligence compounding evidence · December 2026
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
+
+CAIN-42 now has decision-grade evidence of **compounding adaptation** and **compounding synthesis** in constructed worlds — and **no independent reproduction**.
+
+- **Evidence index:** https://github.com/cainstudio/cain-42-rsi-compounding
+- **Live dashboard:** https://cainstudio.github.io/cain-42-rsi-compounding/
+- **Strongest adaptation (KSR-47, HMM):** regret 2.279 → 0.353; trials 2.300 → 0.230; oracle-level.
+- **Strongest synthesis (KSR-52):** +0.1375, 95% CI [0.1080, 0.1670], MDE 0.0416, 20/20 seeds.
+- **Nulls preserved:** KSR-48/49/50/51 (four synthesis mechanisms that did not beat equal-compute uniform search).
+- **External reproduction:** 0. A Merkle root proves record integrity, not scientific truth.
+<!-- RSI-COMPOUNDING-EVIDENCE:END -->
+
 # CAIN-42 — AGI–RSI research organism
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
