@@ -1,7 +1,7 @@
 <!-- AGI-RSI-PORTAL:BEGIN -->
 ## Live AGI–RSI evidence portal
 
-**[Open the portal →](https://cainstudio.github.io/cain-42-agi-rsi-portal/)** Every RSI study with its sealed verdict and OMEGA seal, newest seals first, charts by verdict and line of work, search across all studies, and an in-browser file-integrity verifier for every bundle. Negatives included. Rebuilt from the seal index every 6 hours. Repo: [cain-42-agi-rsi-portal](https://github.com/cainstudio/cain-42-agi-rsi-portal).
+**[Open the AGI–RSI Lab →](https://cainstudio.github.io/cain-42-agi-rsi-portal/lab/)** Every RSI study with its sealed verdict and OMEGA seal, newest seals first, charts by verdict and line of work, search across all studies, and an in-browser file-integrity verifier for every bundle. Negatives included. Rebuilt from the seal index every 6 hours. Repo: [cain-42-agi-rsi-portal](https://github.com/cainstudio/cain-42-agi-rsi-portal).
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED** · independent reproductions: 0
 <!-- AGI-RSI-PORTAL:END -->
