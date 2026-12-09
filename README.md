@@ -1,3 +1,30 @@
+<!-- CAIN42-FLAGSHIP-HUBS:BEGIN -->
+## Official Flagship Hubs — CAIN-42 (FIRME AI CORPORATION)
+
+> **CAIN-42 is an AGI–RSI superorganism** — a governed collective intelligence running on a Byzantine trust fabric by **FIRME AI CORPORATION** (Vincent Noriega & co-founders).  
+> **Mandatory Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Verified Independent External Reproductions: `0` (`EXTERNAL_REPRODUCTION_PENDING`).**  
+> **Qualifier:** Superorganism capability not supported by E155 (sealed, preregistered); E356 supports only governed collective correctness under Byzantine error (colonies vs single researchers, preregistered).
+
+This GitHub account hosts 880+ historical sealed study repositories (retained permanently so cryptographic links never break). **Start with these 4 consolidated flagship hubs:**
+
+| Hub | Purpose | Link |
+|---|---|---|
+| **1. Architecture & Master Index** | Canonical CAIN-42 overview, whitepapers, & governance architecture | [`CAIN-42-Superorganism`](https://github.com/cainstudio/CAIN-42-Superorganism) |
+| **2. External Benchmarks & RSI Lab** | Standardized third-party benchmarks (**EXTBENCH-RSI-1 · `OMEGA-000002138`**, **E280**), notebooks & raw rows | [`cain-42-rsi-lab`](https://github.com/cainstudio/cain-42-rsi-lab) |
+| **3. 60-Second Independent Verification** | Standalone zero-import offline verifiers, tamper suites & external auditor submission kit | [`cain-43-independent-reproduction`](https://github.com/cainstudio/cain-43-independent-reproduction) |
+| **4. Technical Papers & Preprints** | Formal RSI preprints, published negative results & arXiv/OpenReview submission drafts | [`cain42-rsi-papers`](https://github.com/cainstudio/cain42-rsi-papers) |
+
+**Live Public Surfaces:** [cainstudio.online](https://cainstudio.online/) (Runtime & Evidence Index) · [clawx.click/evidence/](https://clawx.click/evidence/) (ClawX Public Cryptographic Evidence Registry — 1,210+ bundles, 45,290+ SHA-256 files) · [mcpgate.online](https://mcpgate.online/) (Default-Deny MCP Execution Boundary) · [Hugging Face (`vicentenoriega`)](https://huggingface.co/vicentenoriega)
+
+### Newest Standardized External Benchmark: `EXTBENCH-RSI-1` (`OMEGA-000002138 ALLOWED`)
+- **6 canonical third-party public datasets** (UCI Breast Cancer, Digits, Wine, Iris, Diabetes + StatLib California Housing 4k), 3 fixed seeds, 24-eval budget/arm, preregistered hypotheses:
+  - **H2 (CAIN-42 L1 vs Compute-Matched Random Search):** **SUPPORTED** (`+0.006209` mean delta, 4/6 datasets; California Housing `0.6237 → 0.7789 R²`)
+  - **H1 (L1 vs Fixed Baseline):** **NOT_SUPPORTED** (`+0.022857` mean delta, 3/6 datasets; below preregistered 5/6 win bar)
+  - **H3 (L2 Meta-RSI vs L1, same budget):** **META_NOT_SUPPORTED** (`+0.005718` mean delta, 2/6 datasets)
+  - **H4 (MCPGate Single-Use Ed25519 Governance):** **PASS** (`864/864` evals + `71/71` promotions gated, `941`-record unbroken hash chain, `7/7` adversarial probes blocked, `0` unauthorized effects)
+- **Verify offline in 10 seconds:** `python3 -I verify_cain42_external.py` (in [`cain-43-independent-reproduction`](https://github.com/cainstudio/cain-43-independent-reproduction)) · [Sealed Bundle on ClawX](https://clawx.click/evidence/extbench-rsi-1-canonical-ml-2026-12-09/)
+<!-- CAIN42-FLAGSHIP-HUBS:END -->
+
 <!-- AGI-RSI-PORTAL:BEGIN -->
 ## Live AGI–RSI evidence portal
 
