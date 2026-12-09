@@ -1,3 +1,13 @@
+<!-- CAIN42-HEADLINE-SOP-2026-12-09:BEGIN -->
+> *"When tasks share hidden structure, CAIN-42's improver rewrites its own search procedure and beats the strongest fixed method — including one with 4× the compute — and the gain compounds. Sealed, preregistered, failures included."*
+
+### Second-Order Search Procedure Series: `SOP-1` → `SOP-5` (`OMEGA-000002132` – `OMEGA-000002136`, 2026-12-09)
+- **SOP-3 (`OMEGA-000002134 ALLOWED`) — `SECOND_ORDER_SUPPORTED_UNDER_SHARED_STRUCTURE`:** `SHARED` `LEARN = 0.999792` vs `FIRST_ORDER = 0.762596` (`+0.2372`), `BEST_FIXED_2X = 0.775243`, **`BEST_FIXED_4X = 0.798411` (`+0.2014`)**, `RANDLINK = 0.764822`; `DRIFT` `LEARN = 0.839288` vs `BEST_FIXED_4X = 0.806020` (`+0.0333`); `NULL` `0.763238` vs `0.761654`. *(Honest limitation preserved: the drift-memory update rule in SOP-3 was human-designed.)*
+- **Published negatives preserved:** `SOP-1` (`OMEGA-000002132` `NOT_SUPPORTED`), `SOP-2` (`OMEGA-000002133` `NOT_SUPPORTED`), `SOP-4` (`OMEGA-000002135` `NOT_SUPPORTED` — autonomous rule rewrite lost to random search over 1,152 rules by `-0.012`), `SOP-5` (`OMEGA-000002136` `NOT_SUPPORTED` — real-model self-notes).
+
+**Official Hugging Face Collection:** [https://huggingface.co/collections/vicentenoriega/cain-42-public-rsi-evidence-firme-ai-corporation-6b19138bffc91c94894c448f](https://huggingface.co/collections/vicentenoriega/cain-42-public-rsi-evidence-firme-ai-corporation-6b19138bffc91c94894c448f)
+<!-- CAIN42-HEADLINE-SOP-2026-12-09:END -->
+
 <!-- CAIN42-FLAGSHIP-HUBS:BEGIN -->
 ## Official Flagship Hubs — CAIN-42 (FIRME AI CORPORATION)
 
