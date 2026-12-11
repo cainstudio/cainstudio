@@ -1,3 +1,13 @@
+> ## 🧬 PINNED — CAIN-42 RSI mission (2026-12-12)
+>
+> **CAIN-42 beats the human-designed mechanism at equal nominal budget.** Two independent fresh drand seed sets: **+0.1389 / +0.1478**. It also beats the previous AI stream by **+0.0733 / +0.0733** while using **0.70×** the operations, with **zero false positives**.
+>
+> **Second-order RSI: NOT SUPPORTED** (+0.0175 / +0.0200, below the preregistered +0.05 SESOI). The failure is preserved.
+>
+> [Evidence repository](https://github.com/cainstudio/cain-42-rsi-mission-2026-12-12) · [Release](https://github.com/cainstudio/cain-42-rsi-mission-2026-12-12/releases/tag/cain42-rsi-2026-12-12) · [Dataset](https://huggingface.co/datasets/vicentenoriega/cain42-rsi-2026-12-12) · [Space](https://huggingface.co/spaces/vicentenoriega/cain42-rsi) · [Pinned disclosure](https://cainstudio.online/public-disclosure-2026-12-12.html)
+>
+> AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent replication: NONE
+
 <!-- CAIN42-HEADLINE-SOP-2026-12-09:BEGIN -->
 > *"When tasks share hidden structure, CAIN-42's improver rewrites its own search procedure and beats the strongest fixed method — including one with 4× the compute — and the gain compounds. Sealed, preregistered, failures included."*
 
