@@ -1,18 +1,18 @@
-> ## 🧬 PINNED — CAIN-42 meta-evolution / RSI-SO-2 (2026-12-12)
+> ## 🧬 PINNED — CAIN-42 RSI-SO-4 (2026-12-12)
 >
-> **CAIN autonomously added new primitive-invention mechanisms after diagnosing recurring failures, inherited them, and the improved discovery mechanism solved more fresh held-out tasks with zero false positives.**
+> **From identical empty-library starting conditions, CAIN's successor improver beats its predecessor: +0.2545 / +0.3045, at 0.69× / 0.67× operations, zero false positives.**
 >
-> - Process capability across 5 executed generations: **+0.1818 / +0.2227**
-> - FULL vs no-mechanism-evolution: **+0.2318** both sets
-> - FULL vs frozen meta: **+0.2182 / +0.2318**
-> - FULL vs human-designed meta: **+0.4273 / +0.4318**
-> - FULL vs compute-matched search: **+0.4364 / +0.4363**
-> - False positives: **0**
-> - Verdict: **SECOND_ORDER_MECHANISM_EVOLUTION_SUPPORTED** (not third-order, not AGI, no external replication)
+> - Compositional V5+V6 vs V5 alone: **+0.0818 / +0.1045**
+> - Successor V5+V6 final: **0.8818 / 0.9182**; predecessor: **0.6273 / 0.6136**
+> - All five primary gates pass on both salts with Holm correction.
+> - **SO-3 third-order trigger selection: NOT SUPPORTED** (adaptive 3.6–3.8× compute, no gain).
+> - Not AGI, not Level E, not independent external replication.
 >
 > [Evidence repo](https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12) · [Release](https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12/releases/tag/cain42-meta-2026-12-12) · [Dataset](https://huggingface.co/datasets/vicentenoriega/cain42-meta-evolution-2026-12-12) · [Space](https://huggingface.co/spaces/vicentenoriega/cain42-meta-evolution) · [Pinned disclosure](https://cainstudio.online/public-disclosure-2026-12-12-meta.html)
 >
 > AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent replication: NONE
+
+
 
 > ## 🧬 PINNED — CAIN-42 RSI mission (2026-12-12)
 >
