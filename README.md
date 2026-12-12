@@ -5,6 +5,7 @@
 > - Compositional V5+V6 vs V5 alone: **+0.0818 / +0.1045**
 > - Successor V5+V6 final: **0.8818 / 0.9182**; predecessor: **0.6273 / 0.6136**
 > - All five primary gates pass on both salts with Holm correction.
+> - **HO7 selector:** complexity penalty fixes HO6 capability (+0.1503) but costs 1.165× ops → **NOT_SUPPORTED** by the 1.10× gate.
 > - **SO-3 third-order trigger selection: NOT SUPPORTED** (adaptive 3.6–3.8× compute, no gain).
 > - Not AGI, not Level E, not independent external replication.
 >
