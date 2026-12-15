@@ -7,6 +7,7 @@ CAIN-42 is an experimental research program on AI that improves its own improvem
 
 | Start here | What you get |
 |---|---|
+| **[DISCOP-1 Autonomous Discovery Qualification (NEW, 15 Dec 2026)](https://github.com/cainstudio/cain42-discop1-qualification)** | Frozen 24-seed pilot (28,080 evals), 20-arm causal matrix, library-learning failure diagnosis, operator provenance, Gate A–H ledger & offline verifier |
 | **[Central GitHub evidence hub](https://github.com/cainstudio/cain42-agi-rsi-evidence-2026-12-14/blob/main/AGI_RSI_EVIDENCE_HUB.md)** | Every major evidence surface, decisive study family, negative, verifier, replication kit, and qualification gate |
 | **[Research headquarters](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14)** | 249 sealed RSI studies, current conclusions and offline verifiers |
 | **[All 667 research repositories](EVIDENCE_INDEX.md)** | Every public evidence repository, grouped |
@@ -23,7 +24,26 @@ CAIN-42 is an experimental research program on AI that improves its own improvem
 - Gains did **not** compound across generations: **+0.023** [−0.021, +0.067].
 - **Correction:** switching on every hand-written option, with no recursion, scored higher (0.964 against 0.921), and the recursive system used 6.6 times more operations. The gains above are partly rediscovery of the designers' settings. [Ninth correction](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/all-options-on/README.md)
 
-**Newest result: IGNITION-1, second pilot** (15 December 2026, 40 lineages)
+**Newest qualification record: DISCOP-1 Autonomous Discovery Qualification** (15 December 2026 — frozen 24-seed pilot + 10-seed 20-arm causal matrix + 4-seed library-learning failure diagnosis; development families only, zero protected tasks accessed)
+
+Can CAIN-42 autonomously invent reusable discovery operators that improve discovery, beat strong compute-matched alternatives, and show second-order recursive self-improvement?
+
+| Question | Observed Effect (95% CI) | Spent Ops Ratio | Honest Scientific Verdict |
+|---|---|---:|---|
+| Beats operator-free baseline from scratch (`N: G1 − STATIC`, 24 seeds)? | **+0.0476** `[+0.0233, +0.0741]`, Holm $p=0.0003$ (19+/2−) | `1.037` | **Real causal gain on `list` (+0.0507), near-zero on `1D-ARC` (+0.0046); ratio > 1.00** |
+| Beats random operators (`N: G1 − SHUFFLED`) & lib-learning (`N: G1 − LIBLEARN`)? | **+0.0699** / **+0.0514** (both Holm $p \le 0.0003$) | `0.932` / `0.998` | **Yes — not explained by library size, randomness, or macro compression** |
+| Beats strongest frozen handwritten baseline (`H: G1 − STATIC` / `N: G1 − H_STATIC`)? | **−0.0116** `[-0.0278, +0.0040]` / **−0.0441** | `1.095` / `1.122` | **No (FAIL) — earlier 148 vs 147 dev pilot was noise** |
+| Second-order recursive improvement (`H: G2 − G0R2` / `N: G2 − G0R2`)? | **+0.0015** (13/24 identical) / **−0.0094** | `1.000` / `1.002` | **No (FAIL) — zero second-order RSI observed** |
+| Causal slot ablation (`E_ONLY_SAME_SLOT_AS_HAND` vs `E_ONLY_OTHER_SLOTS`, 10 seeds)? | **+0.0805** (10+/0−) vs **−0.0104** (1+/8−) | — | **100% of gain comes from rediscovering exact `HAND`-slot inverses; non-injective padders hurt** |
+| Autonomous left-inverse screen repair (`C_INVENTED_EXACT_ONLY − C_INVENTED`)? | **+0.0211** `[+0.0039, +0.0408]` (9+/0−) | lower eval ops | **Recovers 90.9% of `B_HAND` lift (0.3189 vs 0.3266); still does not beat `B_HAND`** |
+| Why standard library learning (`LIBLEARN`) failed (`libdiag.py`, 4 seeds)? | **−0.0420** (20k) / **−0.0380** (80k) | `2.00–2.13×` lvl 4–5 | **Search-space expansion (~57%) + eval overhead (~43%); even oracle test macros lose** |
+| Rebuilt positive control (`PC_ADMITTED − N_STATIC`) & negative twins? | **+0.0893** (24/24 seeds) · twins `-0.0015` / `+0.0019` | `0.951` | **Controls PASS** |
+
+**Strict Gate A–H Status:** Gate A `PARTIAL` · Gate B `PARTIAL` · Gate C `PARTIAL` · Gate D `FAILED` · Gate E `NOT STARTED` · Gate F `FAILED` · Gate G `NOT STARTED` · Gate H `PARTIAL` · **LIB-2 remains ON HOLD.**  
+Verify offline in 3 seconds: `git clone https://github.com/cainstudio/cain42-discop1-qualification.git && cd cain42-discop1-qualification && python3 verify_offline.py`  
+[Full Qualification Report](https://github.com/cainstudio/cain42-discop1-qualification/blob/main/QUALIFICATION_REPORT.md) · [Operator Provenance](https://github.com/cainstudio/cain42-discop1-qualification/blob/main/OPERATOR_PROVENANCE.md) · [Causal Matrix & 24-Seed Stats](https://github.com/cainstudio/cain42-discop1-qualification/blob/main/CAUSAL_MATRIX_AND_STATS.md) · [Library Diagnosis](https://github.com/cainstudio/cain42-discop1-qualification/blob/main/LIBRARY_LEARNING_DIAGNOSIS.md) · [Transfer & Successor Protocols](https://github.com/cainstudio/cain42-discop1-qualification/blob/main/TRANSFER_AND_SUCCESSOR_PROTOCOL.md)
+
+**Prior result: IGNITION-1, second pilot** (15 December 2026, 40 lineages)
 
 Can an improver that has improved itself do better than the original, at the same cost?
 
