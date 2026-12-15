@@ -21,6 +21,20 @@ CAIN-42 is an experimental research program on AI that improves its own improvem
 - A system that updates its own discovery policy beat its first-order twin at about equal compute: **+0.040** [+0.011, +0.070].
 - It beat compute-matched search by **+0.129** [+0.104, +0.154], using 0.807 times the operations.
 - Gains did **not** compound across generations: **+0.023** [−0.021, +0.067].
+- **Correction:** switching on every hand-written option, with no recursion, scored higher (0.964 against 0.921), and the recursive system used 6.6 times more operations. The gains above are partly rediscovery of the designers' settings. [Ninth correction](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/all-options-on/README.md)
+
+**Newest result: IGNITION-1, second pilot** (15 December 2026, 40 lineages)
+
+Can an improver that has improved itself do better than the original, at the same cost?
+
+| Question | Difference (95% interval) | Answer |
+|---|---|---|
+| Does the improved improver beat the weak original? | +0.217 (+0.190 to +0.243) | Yes |
+| Does using its own improved improvers help a lineage? | +0.003 (−0.003 to +0.009) | No gain found |
+| Do gains compound after the first improvement? | +0.001 (−0.021 to +0.029) | No gain found |
+| Does it beat a simple human design (tuned annealing)? | −0.003 (−0.021 to +0.013) | No, about level |
+
+Equal-cost, positive-control and negative-control checks passed. The first improved version already reached about the human level, so there was little room left for compounding to show. This is an internal development pilot on small constructed problems, not preregistered and not independently replicated. [Full results, data and limits](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/leadership-2026-12-15/ignition1/v2/README.md)
 
 Sections below this point are older and kept as written. Where they say gains "compound", the headquarters gives the current position: compounding improvement is not established.
 
