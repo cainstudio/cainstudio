@@ -7,7 +7,8 @@ CAIN-42 is an experimental research program on AI that improves its own improvem
 
 | Start here | What you get |
 |---|---|
-| **[DISCOP-1 Autonomous Discovery Qualification (NEW, 15 Dec 2026)](https://github.com/cainstudio/cain42-discop1-qualification)** | Frozen 24-seed pilot (28,080 evals), 20-arm causal matrix, library-learning failure diagnosis, operator provenance, Gate A–H ledger & offline verifier |
+| **[DISCOP-2 Successor Mission Qualification (NEWEST, 15 Dec 2026)](https://github.com/cainstudio/cain42-discop2-successor-qualification)** | DISCOP-1 forensic reconciliation, exactness-screened autonomous inverses, genuine recursive R2 (12/12 frozen seeds, $p_1=0.0002$), actual spent-ops parity (`0.923×` plain, `0.997×` hand), pre-launch RFC-3161 TSA, 7/7 tamper suite & Phase-III preregistration draft |
+| **[DISCOP-1 Autonomous Discovery Qualification (15 Dec 2026, Historical)](https://github.com/cainstudio/cain42-discop1-qualification)** | Frozen 24-seed pilot (28,080 evals), 20-arm causal matrix, library-learning failure diagnosis, operator provenance, Gate A–H ledger & offline verifier |
 | **[Central GitHub evidence hub](https://github.com/cainstudio/cain42-agi-rsi-evidence-2026-12-14/blob/main/AGI_RSI_EVIDENCE_HUB.md)** | Every major evidence surface, decisive study family, negative, verifier, replication kit, and qualification gate |
 | **[Research headquarters](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14)** | 249 sealed RSI studies, current conclusions and offline verifiers |
 | **[All 667 research repositories](EVIDENCE_INDEX.md)** | Every public evidence repository, grouped |
@@ -24,7 +25,22 @@ CAIN-42 is an experimental research program on AI that improves its own improvem
 - Gains did **not** compound across generations: **+0.023** [−0.021, +0.067].
 - **Correction:** switching on every hand-written option, with no recursion, scored higher (0.964 against 0.921), and the recursive system used 6.6 times more operations. The gains above are partly rediscovery of the designers' settings. [Ninth correction](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/all-options-on/README.md)
 
-**Newest qualification record: DISCOP-1 Autonomous Discovery Qualification** (15 December 2026 — frozen 24-seed pilot + 10-seed 20-arm causal matrix + 4-seed library-learning failure diagnosis; development families only, zero protected tasks accessed)
+**Newest qualification record: DISCOP-2 Successor Mission** (15 December 2026 — frozen 12-seed 14-arm Phase-II validation, 24,864 evals, pre-launch Sectigo RFC-3161 TSA `14:51:16 GMT < exec start 14:53:27Z`, 7/7 tamper suite pass; development/validation families only, protected Phase III stopped pending external review & explicit authorization)
+
+| Question (Phase-II Frozen Validation, 12 Fresh Seeds `2001..2012`) | Observed Effect (95% CI) | Actual Spent Ops Ratio | Honest Scientific Verdict |
+|---|---|---:|---|
+| Autonomous recursive `L_G2` vs operator-free `A_PLAIN`? | **+0.0962** cluster (`+0.0907` pooled), Holm $p=0.0004$ (12+/0−) | **`0.923`** | **PASS (7.7% LESS actual compute, zero hidden costs)** |
+| `L_G2` vs `G_RANDOM_OPS` / `H_RANDOM_SEARCH` / `I_LIBLEARN` / `F_UNSCREENED_M1`? | **+0.0960** / **+0.1537** / **+0.1012** / **+0.0305** (all 12+/0−, $p \le 0.0007$) | `0.903` / `0.862` / `0.883` / `0.947` | **PASS — causal contribution of exactness-screened inventions established** |
+| **Gate F Improver-Level:** Does R2 improve inverse discovery itself (`L_G2` vs `K_NO_REGS` / `M_NONREC`)? | **`8.00` vs `6.08` (+1.92, 12+/0−, $p_1=0.0002$)** / **`6.58` (+1.42, 10+/2 tie, $p_1=0.0010$)** | `32.7k` vs `45.6k` / `41.7k` ops/inv | **Internal Breakthrough (`24/26` R2 inverses directly used R1 regressions at lower ops/inv); external transfer pending** |
+| `L_G2` vs frozen handwritten `B_HAND`? | **+0.0053** cluster `[-0.0174, +0.0274]`, Holm $p=0.945$ (8+/4−; `1D-ARC` `+5.1 pp`, FP `42` vs `46`) | **`0.997`** | **Compute parity achieved (`<= 1.00`), but `< 0.05` SESOI over `B_HAND` (not a Gate D confirmatory pass)** |
+| Negative twin controls (`A_PLAIN_TWIN`, `B_HAND_TWIN`)? | `-0.0002` / `+0.0039` | `0.998` / `1.002` | **Controls PASS (Null)** |
+| Domain-agnostic external transfer (`SyGuS PBE Strings` & `SRBench Equations`)? | Synthetic preflight sanity passed (`rot` via R1 `rev`; `sqrt` via R1 `mul`, `sq`/`abs` rejected) | — | **Gate E `NOT STARTED` — zero protected data accessed; stopped pending authorization** |
+
+**Strict Gate A–H Progression (DISCOP-1 → DISCOP-2):** Gate A `PASSED` · Gate B `PARTIAL` · Gate C `PASSED` · Gate D `PARTIAL` (up from `FAILED`) · Gate E `NOT STARTED` · Gate F `PARTIAL` (up from `FAILED`) · Gate G `NOT STARTED` (`0` external replications) · Gate H `PARTIAL` (both freeze flaws resolved for validation; confirmatory pending) · **LIB-2 remains ON HOLD.**  
+Verify offline in 3 seconds: `git clone https://github.com/cainstudio/cain42-discop2-successor-qualification.git && cd cain42-discop2-successor-qualification && python3 -I verify_successor_offline.py`  
+[Successor Report](https://github.com/cainstudio/cain42-discop2-successor-qualification/blob/main/SUCCESSOR_QUALIFICATION_REPORT.md) · [DISCOP-1 Forensic Reconciliation](https://github.com/cainstudio/cain42-discop2-successor-qualification/blob/main/forensics/FORENSIC_RECONCILIATION_REPORT.md) · [Gate E Preflight](https://github.com/cainstudio/cain42-discop2-successor-qualification/blob/main/docs/EXTERNAL_TRANSFER_PREFLIGHT.md) · [Proposed Phase-III Preregistration](https://github.com/cainstudio/cain42-discop2-successor-qualification/blob/main/docs/PROPOSED_CONFIRMATORY_PREREGISTRATION.md) · [External Replication Kit](https://github.com/cainstudio/cain42-discop2-successor-qualification/blob/main/docs/EXTERNAL_REPLICATION_PROTOCOL.md)
+
+**Prior historical record: DISCOP-1 Autonomous Discovery Qualification** (15 December 2026 — frozen 24-seed pilot + 10-seed 20-arm causal matrix + 4-seed library-learning failure diagnosis; development families only, zero protected tasks accessed)
 
 Can CAIN-42 autonomously invent reusable discovery operators that improve discovery, beat strong compute-matched alternatives, and show second-order recursive self-improvement?
 
