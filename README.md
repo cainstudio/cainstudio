@@ -7,12 +7,14 @@ CAIN-42 is an experimental research program on AI that improves its own improvem
 
 | Start here | What you get |
 |---|---|
+| **[Central GitHub evidence hub](https://github.com/cainstudio/cain42-agi-rsi-evidence-2026-12-14/blob/main/AGI_RSI_EVIDENCE_HUB.md)** | Every major evidence surface, decisive study family, negative, verifier, replication kit, and qualification gate |
 | **[Research headquarters](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14)** | 249 sealed RSI studies, current conclusions and offline verifiers |
 | **[All 667 research repositories](EVIDENCE_INDEX.md)** | Every public evidence repository, grouped |
 | **[Final report](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/FINAL_REPORT.md)** | Each main claim with its result, control and limits |
 | **[Negative results](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/NEGATIVE_RESULTS.md)** | What did not work |
 | **[Corrections](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/README.md)** | What we got wrong and fixed |
 | **[Test it yourself](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/START_HERE.md)** | Starting point for outside replicators |
+| **[RSI leadership qualification](https://github.com/cainstudio/cain42-agi-rsi-evidence-2026-12-14/blob/main/qualification-2026-12-15/README.md)** | NOT ACHIEVED · G1–G5/G8 `NOT_STARTED`, G6/G7 `PARTIAL` · 0 independent external replications |
 
 **What the evidence shows so far** (internal results on small constructed tasks, study RSI-SO-2)
 
@@ -21,6 +23,8 @@ CAIN-42 is an experimental research program on AI that improves its own improvem
 - Gains did **not** compound across generations: **+0.023** [−0.021, +0.067].
 
 Sections below this point are older and kept as written. Where they say gains "compound", the headquarters gives the current position: compounding improvement is not established.
+
+“AGI–RSI superorganism” names the research program and goal, not a demonstrated AGI classification. Failures and null results remain first-class evidence.
 <!-- CAIN42-HEADQUARTERS:END -->
 
 > ## 🧬 PINNED — CAIN-42 RSI-SO-4 (2026-12-12)
