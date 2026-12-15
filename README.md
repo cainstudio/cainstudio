@@ -1,3 +1,28 @@
+<!-- CAIN42-HEADQUARTERS:BEGIN -->
+# CAIN-42 AGI–RSI Superorganism: the public evidence
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0**
+
+CAIN-42 is an experimental research program on AI that improves its own improvement process. Results are published, including what failed.
+
+| Start here | What you get |
+|---|---|
+| **[Research headquarters](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14)** | 249 sealed RSI studies, current conclusions and offline verifiers |
+| **[All 667 research repositories](EVIDENCE_INDEX.md)** | Every public evidence repository, grouped |
+| **[Final report](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/FINAL_REPORT.md)** | Each main claim with its result, control and limits |
+| **[Negative results](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/NEGATIVE_RESULTS.md)** | What did not work |
+| **[Corrections](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/README.md)** | What we got wrong and fixed |
+| **[Test it yourself](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/START_HERE.md)** | Starting point for outside replicators |
+
+**What the evidence shows so far** (internal results on small constructed tasks, study RSI-SO-2)
+
+- A system that updates its own discovery policy beat its first-order twin at about equal compute: **+0.040** [+0.011, +0.070].
+- It beat compute-matched search by **+0.129** [+0.104, +0.154], using 0.807 times the operations.
+- Gains did **not** compound across generations: **+0.023** [−0.021, +0.067].
+
+Sections below this point are older and kept as written. Where they say gains "compound", the headquarters gives the current position: compounding improvement is not established.
+<!-- CAIN42-HEADQUARTERS:END -->
+
 > ## 🧬 PINNED — CAIN-42 RSI-SO-4 (2026-12-12)
 >
 > **From identical empty-library starting conditions, CAIN's successor improver beats its predecessor: +0.2545 / +0.3045, at 0.69× / 0.67× operations, zero false positives.**
