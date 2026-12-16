@@ -169,7 +169,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 - **Plan published first?:** Plan and results first appeared in the same public commit, so the publication order cannot show which came first. The plan carries a freeze time of 03:09:47 UTC.
 - **Evidence files:** [cain42-hiercomp-2-inverse-rsi](https://github.com/cainstudio/cain42-hiercomp-2-inverse-rsi/tree/4aaa80f7655e846f4460416d59c2ef405237347f)
 - **Check it:** `python3 -I -B verifier/verify_hiercomp2_offline.py`
-- **Checked by us:** Internal. Its checker was not rerun for this page.
+- **Checked by us:** Internal. Its own checker passed on a fresh clone on 16 December 2026.
 - **Checked by outsiders:** None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.
 - **Limits:** 3 of 10 planned tests passed; Small Boolean circuits only
 - **What would prove it wrong:** A fresh-seed rerun in which the library adds nothing at equal operations.
@@ -187,7 +187,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 - **Plan published first?:** Plan and results first appeared in the same public commit, so the publication order cannot show which came first.
 - **Evidence files:** [cain42-hiercomp-2-inverse-rsi](https://github.com/cainstudio/cain42-hiercomp-2-inverse-rsi/tree/4aaa80f7655e846f4460416d59c2ef405237347f)
 - **Check it:** `python3 -I -B verifier/verify_hiercomp2_offline.py`
-- **Checked by us:** Internal. Its checker was not rerun for this page.
+- **Checked by us:** Internal. Its own checker passed on a fresh clone on 16 December 2026.
 - **Checked by outsiders:** None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.
 - **Limits:** Two rounds only
 - **What would change this:** A later round that beats the first at equal compute.
@@ -282,7 +282,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 - **Plan published first?:** Yes, for the four planned tests. The equal-operations check was added afterwards.
 - **Evidence files:** [cain42-v13-fair-baseline-audit](https://github.com/cainstudio/cain42-v13-fair-baseline-audit/tree/385d0d14722d72076bef87be87d4852c7a0858b9)
 - **Check it:** `python3 -B verify.py`
-- **Checked by us:** Internal. Its checker was not rerun for this page.
+- **Checked by us:** Internal. Its own checker passed on a fresh clone on 16 December 2026.
 - **Checked by outsiders:** None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.
 - **Limits:** An internal audit by a second AI session
 - **What would prove it wrong:** A fair baseline that V13 beats at equal total operations.

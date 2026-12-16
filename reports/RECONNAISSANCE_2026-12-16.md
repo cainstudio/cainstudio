@@ -19,7 +19,7 @@ What we found when we checked our own public record before redesigning the profi
 | GitHub shows no licence | MERT-3, SEQREC-1 | Open |
 | The automatic check on CAIN-42-Superorganism last failed on 6 December, because account settings blocked two standard GitHub actions. The same checks pass when run by hand | CAIN-42-Superorganism | Open: needs a rerun |
 | RSE-3 and RSE-4 have a report but no README | RSE-3, RSE-4 | Open |
-| The target-pool pilot's raw data is not public | [TARGETPOOL](../CLAIMS.md#targetpool) | Open |
+| The target-pool pilot's raw data was not public | [TARGETPOOL](../CLAIMS.md#targetpool) | Fixed the same day: [published](https://github.com/cainstudio/cain42-target-pool-pilot) |
 
 ## Repositories the profile links to
 

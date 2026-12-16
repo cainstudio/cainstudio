@@ -219,7 +219,7 @@
    "repository": "https://github.com/cainstudio/cain42-hiercomp-2-inverse-rsi",
    "commit": "4aaa80f7655e846f4460416d59c2ef405237347f",
    "verification_package": "python3 -I -B verifier/verify_hiercomp2_offline.py",
-   "verification_status": "Internal. Its checker was not rerun for this page.",
+   "verification_status": "Internal. Its own checker passed on a fresh clone on 16 December 2026.",
    "external_reviewer_status": "None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.",
    "known_limitations": [
     "3 of 10 planned tests passed",
@@ -247,7 +247,7 @@
    "repository": "https://github.com/cainstudio/cain42-hiercomp-2-inverse-rsi",
    "commit": "4aaa80f7655e846f4460416d59c2ef405237347f",
    "verification_package": "python3 -I -B verifier/verify_hiercomp2_offline.py",
-   "verification_status": "Internal. Its checker was not rerun for this page.",
+   "verification_status": "Internal. Its own checker passed on a fresh clone on 16 December 2026.",
    "external_reviewer_status": "None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.",
    "known_limitations": [
     "Two rounds only"
@@ -384,7 +384,7 @@
    "repository": "https://github.com/cainstudio/cain42-v13-fair-baseline-audit",
    "commit": "385d0d14722d72076bef87be87d4852c7a0858b9",
    "verification_package": "python3 -B verify.py",
-   "verification_status": "Internal. Its checker was not rerun for this page.",
+   "verification_status": "Internal. Its own checker passed on a fresh clone on 16 December 2026.",
    "external_reviewer_status": "None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.",
    "known_limitations": [
     "An internal audit by a second AI session"
