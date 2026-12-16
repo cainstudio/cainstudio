@@ -6,57 +6,134 @@
 <img alt="Level E: not established" src="https://img.shields.io/badge/LEVEL_E-NOT_ESTABLISHED-6b7280">
 </p>
 
-**CAIN-42 is an experimental research program on recursive self-improvement (RSI).** It builds systems that search for programs, learn from what they find, and try to get better at finding. Then it tests whether that really happened, against fair controls, and publishes the answer either way.
+**CAIN-42 is an experimental research program on recursive self-improvement (RSI):** whether a computer system can get better at getting better.
 
-**Where it stands:** learning from its own discoveries works in several of our studies. Improvement that keeps compounding has not been shown.
+- **What it is trying to become:** many research engines that share verified discoveries and improve together, a "superorganism".
+- **What it has shown:** in our own tests, engines learn from their own finds and beat versions that learn less. Searching directly with the same compute often does better.
+- **What is unproven:** gains that keep compounding, general intelligence, and the superorganism itself.
+- **How to check:** [rerun a result in seconds](#13-check-a-result-yourself), or read [every claim with the evidence against it](CLAIMS.md).
 
-**[Results](#what-the-evidence-shows) · [Check it yourself](#check-a-result-yourself) · [Take part](#take-part) · [All repositories](EVIDENCE_INDEX.md)**
+**[Research](RESEARCH_INDEX.md) · [RSI](RESEARCH_INDEX.md#rsi) · [Collective intelligence](RESEARCH_INDEX.md#collective-intelligence) · [Trust and safety](RESEARCH_INDEX.md#trust-and-safety) · [Scientific evidence](CLAIMS.md) · [Take part](RESEARCHERS.md)**
 
-## What CAIN-42 investigates
-Can a computer system discover new algorithms, learn from its own discoveries, carry them into new fields, and improve the way it improves?
+## 1. Identity and mission
+CAIN-42 builds systems that search for programs, learn from what they find and pass it on. It then tests whether that really helped, against fair rivals, and publishes the answer either way.
 
-"AGI–RSI Super Organism" is the name of that goal, not a measured ability. [Our own audit of the name](https://github.com/cainstudio/cain-42-agi-rsi-claim-audit) found that the evidence does not support it as a claim.
+"AGI–RSI Super Organism" is the name of the goal, not a measured ability. [Our own audit of the name](https://github.com/cainstudio/cain-42-agi-rsi-claim-audit) found that the evidence does not support it as a claim. [More on the identity](docs/IDENTITY.md).
 
+## 2. Where the science stands
+
+| Question | Answer today |
+|---|---|
+| Is it general intelligence? | Not established. It solved 2 of 400 and 0 of 120 public reasoning puzzles ([audit](CLAIMS.md#name-agi)) |
+| Is it recursive self-improvement? | Experimental. None of our 452 study entries counted as verified RSI, and 4 as partly verified ([census](CLAIMS.md#rsi-census)) |
+| Do its gains keep compounding? | Not shown. They level off after a few rounds ([V12](CLAIMS.md#v12-p2)) |
+| Is the superorganism real? | Not established. Parts of it work in small puzzles we built ([section 11](#11-collective-intelligence-and-shared-memory)) |
+| Has anyone outside checked? | In part. [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of one engine, KSR-81R (14 of 14 main checks; run output not public yet). [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of published files in 100 repositories |
+
+All other results here are internal studies.
+
+## 3. The superorganism vision
+The goal is a group of engines in which each discovery is checked, recorded and reused by the others, so that the group learns faster than any member. It should survive losing members, reject false contributions and improve its own way of doing research.
+
+Agents sharing a memory would not be enough to show that. We set [eight testable conditions](#11-collective-intelligence-and-shared-memory), and each one can fail.
+
+## 4. Five layers
 ```mermaid
-flowchart LR
-  A[Problem] --> B[Hypothesis] --> C[Discovery] --> D[Invention]
-  D --> E[Implementation] --> F[Verification] --> G[Inheritance] --> H[Improvement]
-  H -.->|next generation| A
+flowchart TB
+  A["A. Research: asks questions, plans tests"] --> B["B. Discovery engine: searches, learns, invents parts"]
+  B --> C["C. Collective: engines share checked finds"]
+  C --> E["E. Scientific memory: plans, data, failures, corrections"]
+  E -->|next question| A
+  D["D. Trust and execution: permits, signs, blocks"] -.-> B
+  D -.-> C
+  D -.-> E
 ```
 
-Today, people and AI agents carry out much of this cycle. The engines do the searching, some of the inventing, and the learning from their own finds.
-
-## The Super Organism, part by part
-
-| Capability | Status | What exists today |
+| Layer | What exists today | What is missing |
 |---|---|---|
-| Learning from its own discoveries | **Shown in internal studies** | Gains over not learning in [ONJOB-1](https://github.com/cainstudio/cain42-onjob-1-learning-study), [V12](https://github.com/cainstudio/cain42-superorganism-v12-compounding-study) and [SEQREC-1](https://github.com/cainstudio/cain42-seqrec-1-self-training) |
-| Evolutionary memory | **Shown, narrowly** | V12 turns solved programs into reusable functions and passes them on. A handwritten library still did better |
-| Repeated rounds of improvement | **Experimental, mixed** | Helped in SEQREC-1; levelled off in V12; no benefit in ONJOB-1 |
-| Transfer to new fields | **Experimental, mixed** | Some gains on unpractised tasks in SEQREC-1; no clear carry-over to outside tasks in V12 |
-| Algorithm invention | **Experimental** | Engines find programs and reusable operations for puzzles. No find has been shown to be new to science |
-| Evidence that shows tampering | **Working** | Published hashes, signatures and offline checkers. These prove a record is intact, not that a claim is true |
-| Mathematics and formal proof | **In development** | No published proof results yet. Separately, [model checks](https://github.com/cainstudio/cain-42-formal-verification) cover parts of the trust design, within stated limits |
-| Scientific discovery and choosing its own experiments | **In development** | In [SCI-1](https://github.com/cainstudio/cain42-sci-1-physics-law-study), an engine learned which experiments to try first, and built new ones from a kit of steps that Claude wrote. **Corrected 16 December:** after a flaw was fixed, the built experiments gave no reliable gain. Separately, a logic-puzzle solver that chose which evidence to ask for beat random choices, 57% against 49% with three extra rows ([RSE-2 follow-up](https://github.com/cainstudio/cain42-rse-2-logiccirc-study/blob/main/followup/REPORT.md)). An AI agent wrote that choosing rule |
-| Compiler and systems engineering | **In development** | No published results yet from a learning engine |
-| Improving its own improvement method | **Goal** | Not established. In SEQREC-1, V12, ONJOB-1 and MERT-3 the learning method was fixed |
+| **A. Research** | People and AI agents, mainly Claude, choose the questions and write the plans | An engine that does this itself |
+| **B. Discovery engine** | Program-search engines that learn and find reusable parts | Gains that keep compounding or carry over widely |
+| **C. Collective** | Small studies of shared memory and exchange | Tests outside puzzles we built |
+| **D. Trust and execution** | [MCPGate](https://github.com/cainstudio/cain-42-mcpgate) and [servers that co-sign records](https://github.com/cainstudio/cain-42-pbft-cluster) | An outside security review |
+| **E. Scientific memory** | Public plans, raw data, failures and corrections | Outside checks of most studies |
 
-## What the evidence shows
-These are our newest controlled studies. All are internal. Each one's plan was published before its final run, except for RSE-2, SCI-1 and the circuit chooser.
+Not every study uses every layer. MERT-3, V12, SEQREC-1 and ONJOB-1 ran as standalone programs, without MCPGate. [More diagrams](docs/IDENTITY.md#diagrams).
 
-| Study | Result | The catch |
+## 5. How the research loop works
+```mermaid
+flowchart LR
+  P[Problem] --> H[Plan and pass mark] --> S[Engine searches] --> F[Finds]
+  F --> T[Fair test at equal compute] --> V[Recheck] --> R[Publish, pass or fail]
+  F -.->|learned parts| S
+  R -.->|next question| P
+```
+
+- **Plan first.** For our main recent studies, the plan was public before the final run. Where it was not, the [claim record](CLAIMS.md) says so.
+- **Fair rivals.** New methods face frozen earlier versions, and increasingly a rival given the same compute to search directly.
+- **Credit where due.** AI agents, mainly Claude, design and run much of this research and write the engines. That is their work, not proof of CAIN-42's ability. We credit CAIN-42 only with what its engines find.
+
+## 6. What CAIN-42 can do today
+- **Find programs** that fit examples: lists, text, grids, logic circuits and number sequences.
+- **Learn from its own finished work** which steps to try first, which saves search.
+- **Discover reusable parts**, such as small functions and ways to run an operation backwards.
+- **Judge some of its own answers** better than by program length alone.
+- **Block tool calls that are not authorized**, and keep signed records of what ran.
+
+These are narrow abilities, mostly tested on artificial tasks.
+
+## 7. Strongest findings
+<!-- GEN:FINDINGS -->
+| What we tested | Result | The catch |
 |---|---|---|
-| **[SEQREC-1](https://github.com/cainstudio/cain42-seqrec-1-self-training)**: number sequences from the public OEIS | Seven rounds of self-training scored **43% higher** than one early round, on all 10 seeds | A better-timed single round was not tested; a follow-up is running. Every version also retrains once more when practice ends. The best version solved 2.8% of sequences |
-| **[V12](https://github.com/cainstudio/cain42-superorganism-v12-compounding-study)**: list programs | Recursive teaching beat improving once by **1.06 tasks per 100** | Nothing measurable after generation 3. Spending the practice compute directly on the test solved more |
-| **[MERT-3](https://github.com/cainstudio/cain42-mert-3-feedback-study)**: when does feedback help? | It helped with 4,000 practice tasks (**+2.0 points**), not with 80 | Direct search still won by 12 to 41 points |
-| **[ONJOB-1](https://github.com/cainstudio/cain42-onjob-1-learning-study)**: learning while working | Learning added **9 to 14 points** | The recursive loop gave no benefit (-1.3 points) |
-| **[SCI-1](https://github.com/cainstudio/cain42-sci-1-physics-law-study)**: finding known physics laws by experiment | **Corrected 16 December: no reliable gain.** The engine does build its own experiments, but they solved 78.5% of laws against 75.9% with the given ones, and 67.9% against 68.4% with a 1% measurement error | Our first figures were overstated, because a flaw held back the given experiments. Learning which experiments to try helped at some measurement budgets and hurt at another. Development only |
-| **[RSE-2](https://github.com/cainstudio/cain42-rse-2-logiccirc-study)**: why do logic puzzles stay unsolved? | **Negative.** A new search and a new evaluator solved no more (about 9%). With ten times the search, the right circuit is found in 62% of puzzles but simple rules pick it in only 9% to 16% | Exploratory: its plan was not published beforehand |
-| **[Circuit chooser](https://github.com/cainstudio/cain42-rse-2-logiccirc-study/blob/main/followup/chooser/REPORT.md)**: can the engine learn which answer to pick? | **Negative.** With learning, 11.6% right on unfamiliar puzzle families; without it, 12.0% | Development only. Claude designed the rules |
+| [ONJOB1-H](CLAIMS.md#onjob1-h): Learning from its own finished work which operations to try first solves more tasks with fewer operations. | **Supported.** +8.8 to +13.8 points | With tasks that share nothing, it cost 5.0 points on number sequences. |
+| [HIERCOMP2-LIB](CLAIMS.md#hiercomp2-lib): On Boolean circuits, a library of parts the engine found for itself improves search at equal compute. | **Supported.** +23.39 points | On two domains with richer starting operations the library made things worse (-5.89 points on number sequences). Counting task families instead of seeds, none of the ten planned tests passes. |
+| [SEQREC1-H1](CLAIMS.md#seqrec1-h1): At equal compute steps, seven self-training updates beat one on sealed OEIS sequences. | **Supported.** 43% higher score [37%, 49%] | One update came after only 1/8 of practice, so timing may explain part of the gain. Other CAIN-42 studies (ASCENT-1, RECUR-8, HIERCOMP-1, HIERCOMP-2) found no benefit from extra rounds. |
+| [MERT3-P2](CLAIMS.md#mert3-p2): With 4,000 practice tasks, learning from its own finds each round beats not doing so. | **Supported.** +2.02 points [+1.68, +2.37] | Spending the practice work directly on the test beat it at every size, by 12 to 41 points. With 80 practice tasks, feedback did not help. |
+| [V12-P1](CLAIMS.md#v12-p1): On list programs, letting each new version teach the next solves more tasks than improving once. | **Supported.** +1.06 points [+0.76, +1.36] | The starting engine, given the same practice compute directly, solved more (43.3% against 41.8%). A handwritten library also did better. |
+| [TRUST-GATE](CLAIMS.md#trust-gate): MCPGate blocks tool calls that are not authorized. | **Supported.** 12 of 12 attacks blocked | The test covers the attacks we chose. No outside security review has been done. |
+<!-- /GEN:FINDINGS -->
 
-In December 2026 we sorted 452 of our own RSI study entries: **none counted as verified RSI**, and 4 as partly verified ([census](https://github.com/cainstudio/CAIN-42-Superorganism#rsi-census-and-ksr-81r-re-run-11-december-2026)).
+## 8. What failed, or only partly worked
+<!-- GEN:FAILED -->
+| What we tested | Result | What happened |
+|---|---|---|
+| [V12-P2](CLAIMS.md#v12-p2): The gains keep compounding after generation 3. | **Not supported.** +0.07 points [-0.17, +0.31] | No measurable gain from generation 3 to 8. |
+| [ONJOB1-R1](CLAIMS.md#onjob1-r1): Feeding its own improvements back in beats a teacher that never improves. | **Not supported.** -1.3 points [-2.4, -0.2] | It did slightly worse. |
+| [LINEAGE3](CLAIMS.md#lineage3): A search strategy can be inherited and improved across generations. | **Not supported.** +0.11 points [-0.76, +0.95] | Random search with two or four times the compute beat the inherited lineage by 0.75 and 1.37 points. |
+| [KSR143R](CLAIMS.md#ksr143r): The recursive KSR engine beats a frozen improver at equal compute. | **Not supported.** +0.0433 [+0.0208, +0.0659] | That is below the study's 0.05 bar, and with a slightly larger budget the lead vanished (-0.0067 [-0.0325, +0.0191]). |
+| [V13-AUDIT](CLAIMS.md#v13-audit): V13's gains hold against a baseline that also removes duplicate programs. | **Partially supported.** 1 of 4 planned tests | The text gains vanished (-0.6 and -0.1). At equal total operations the grid result reversed (-6.9 [-14.8, +1.0], exploratory). |
+| [SCI1-DEV](CLAIMS.md#sci1-dev): Experiments the engine builds for itself find more physics laws than the ones it was given. | **Not supported.** +2.5 points, two laws of 79 | After fixing a flaw: 78.5% against 75.9% without measurement error (two laws), and 67.9% against 68.4% with a 1% error. |
+| [RSE2-H1](CLAIMS.md#rse2-h1): A new bit-packed search and a new evaluator solve more LogicCirc puzzles than the baseline. | **Not supported.** 9.1% against 9.3% | 9.1% against 9.3% at about twice the operations |
+| [RSE3](CLAIMS.md#rse3): Working backwards from the answer, saving partial results and a learned evaluator solve at least 10 points more logic puzzles. | **Not supported.** +2.27 points | Wrong answers rose by 3.18 points. The learned evaluator changed nothing and did not carry over to grids (+0.68, p 0.25, at 2.7 times the operations). |
+| [RSE4](CLAIMS.md#rse4): An exact search over program outputs solves at least 10 points more logic puzzles and carries over to text. | **Not supported.** -2.05 points | Logic puzzles -2.05 points at 7.74 times the operations; text -18.58 points. |
+| [CHOOSER-1](CLAIMS.md#chooser-1): Learning which gates are common helps pick the right circuit on unfamiliar puzzle families. | **Not supported.** 11.6% against 12.0% | 11.6% with learning, 12.0% without, 9.8% for smallest circuit |
+| [TARGETPOOL](CLAIMS.md#targetpool): Keeping more different candidate programs, and judging them with a learned evaluator, solves more logic puzzles. | **Not supported.** 0.0 points | Nothing more was solved and nothing less was overfitted: 12 of 220 in every improved arm, at 49% more operations. Calibration found no informative pools, so the evaluator fell back to its starting weights. |
+<!-- /GEN:FAILED -->
 
-**What did not work is published too:** [negative results](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/NEGATIVE_RESULTS.md) · [corrections](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/README.md) · [dropped ideas](https://github.com/cainstudio/cain42-mert3-dropped-ideas-devlog)
+More: [negative results](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/NEGATIVE_RESULTS.md) · [corrections](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/README.md) · [dropped ideas](https://github.com/cainstudio/cain42-mert3-dropped-ideas-devlog)
+
+## 9. What is holding it back
+1. **Learning costs more than it returns.** In [V12](CLAIMS.md#v12-p1) and [MERT-3](CLAIMS.md#mert3-p2), spending the same compute directly on the test solved more.
+2. **Later rounds add little.** Gains level off, and we do not yet know why.
+3. **It finds right answers it cannot recognize.** In logic puzzles with ten times the search, the right circuit was found in 62% of cases and picked in 9% to 16% ([record](CLAIMS.md#rse2-fu1)).
+4. **Finds do not travel well.** Parts that help in one field often slow the search in another.
+5. **Few outside checks.** Most results have only been checked by us.
+
+## 10. Experiments on self-improvement
+"Self-improvement" covers very different things, so we count them separately.
+
+<!-- GEN:RSI-KINDS -->
+| Kind of improvement | Where it stands | Evidence |
+|---|---|---|
+| Learning from its own work | 3 supported | [ONJOB1-H](CLAIMS.md#onjob1-h), [MERT3-P2](CLAIMS.md#mert3-p2), [SEQREC1-H1](CLAIMS.md#seqrec1-h1) |
+| Finding reusable parts | 1 supported | [HIERCOMP2-LIB](CLAIMS.md#hiercomp2-lib) |
+| An improved version teaching the next | 1 supported; 2 not supported | [V12-P1](CLAIMS.md#v12-p1), [ONJOB1-R1](CLAIMS.md#onjob1-r1), [LINEAGE2](CLAIMS.md#lineage2) |
+| Gains that keep compounding | 4 not supported | [V12-P2](CLAIMS.md#v12-p2), [ASCENT1-P2](CLAIMS.md#ascent1-p2), [HIERCOMP2-H10](CLAIMS.md#hiercomp2-h10), [SEQREC1-H2](CLAIMS.md#seqrec1-h2) |
+| Improving the way it improves | 2 not supported | [LINEAGE3](CLAIMS.md#lineage3), [KSR143R](CLAIMS.md#ksr143r) |
+| Judging its own answers | 1 supported; 3 not supported | [V14-P1](CLAIMS.md#v14-p1), [CHOOSER-1](CLAIMS.md#chooser-1), [TARGETPOOL](CLAIMS.md#targetpool), [RSE3](CLAIMS.md#rse3) |
+<!-- /GEN:RSI-KINDS -->
+
+**The newest cycle, 16 December 2026, was negative.** Keeping more candidate answers made the pool larger (0.49 to 2.18 per puzzle) but solved nothing more. The learned evaluator had no informative examples to learn from, so it fell back to its starting weights. Three follow-ups ([RSE-2](CLAIMS.md#rse2-h1), [RSE-3](CLAIMS.md#rse3), [RSE-4](CLAIMS.md#rse4)) did not fix it. The next step needs new experiments, not a new reading of these.
 
 <details>
 <summary><b>Every recent study, with limits and exact commits</b></summary>
@@ -99,79 +176,85 @@ All of these are internal studies. Compounding self-improvement has not been est
 
 </details>
 
-## Who has checked it
-These are three different kinds of evidence, and we keep them apart.
+## 11. Collective intelligence and shared memory
+The superorganism claim is **not established**. These are its eight conditions. The studies behind them used small puzzles we built, mostly with fixed programs rather than AI agents.
 
-| Kind | What it means | So far |
+<!-- GEN:COLLECTIVE -->
+| Condition | Verdict | Strongest evidence against |
 |---|---|---|
-| **Internal result** | We ran it. Some studies were also rescored by a second AI session, which is still internal | Every study above |
-| **External attestation** | An outside person checks published files and statistics, and signs a report | **1 signed review:** [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger), 165 checks across 100 repositories. It was paid ($500), and independence is not established |
-| **External reproduction** | An outside person reruns our code and compares the results | **1 signed:** [Darla Brown](https://zenodo.org/records/25246277), the frozen KSR-81R engine only, 14 of 14 main checks. Their run output is not public yet |
+| [COL-1](CLAIMS.md#col-1): Several agents together produce discoveries that complement each other. | Partially supported | The split of knowledge was set up by us. The agents did not find it. |
+| [COL-2](CLAIMS.md#col-2): Agents with a governed shared memory do better than isolated agents. | Partially supported | One agent with the same total experience also solved 40 and 38. Three more equal-experience comparisons ended level (E425). The memory helps, not the number of agents. |
+| [COL-3](CLAIMS.md#col-3): Knowledge survives when individual workers are replaced. | Partially supported | The new worker ran the same program. Replacing it with a different kind of worker was not tested. With the smaller memory, storage limits wiped out much of the gain. |
+| [COL-4](CLAIMS.md#col-4): Separate lineages can exchange verified discoveries. | Partially supported | In another study, a lesson from one lineage did not help another (XLT). |
+| [COL-5](CLAIMS.md#col-5): A collective beats its best individual system at matched resources. | Partially supported | With honest sources the single agent did as well (41 and 43). The broader colony test (E155) could not be run: none of 216 proposed changes was accepted, so every arm was the same researcher. At equal experience teams only drew level (E425). |
+| [COL-6](CLAIMS.md#col-6): The collective recovers from false or malicious contributions. | Partially supported | If honest sources share even a 5% error, voting collapsed from 22 to 2 of 24 (E366). Errors that everyone shares cannot be seen from the labels alone (E372-U). |
+| [COL-7](CLAIMS.md#col-7): The organism improves its own collective research process over time. | Not supported | Choosing again from the results gave no further gain (0.9991 against 0.9991). In E155, none of 216 proposed changes to the research procedure was accepted. |
+| [COL-8](CLAIMS.md#col-8): The collective's advantage carries over to tasks outside our own constructed puzzles. | Not tested | In the records reviewed for this page, every collective study used puzzles we built. |
+<!-- /GEN:COLLECTIVE -->
 
-**Independent external replications:** the verified count is the one signed reproduction above, which reran our own code. A replication with independently written code or new data is still open, and so are all the studies in the results table. KSR-81R itself [shows no second-order gain at equal compute](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/README.md#3-ksr-81r).
+The shared memory records who wrote what and checks it. It gives no one permission to act, and a signed entry can still be wrong.
 
-## Check a result yourself
-This recomputes MERT-3's verdicts from its raw scores. It needs git and Python 3, takes seconds, and runs no AI model:
+## 12. Trust and safe execution
+**No authorization, no execution.** [MCPGate](https://github.com/cainstudio/cain-42-mcpgate) refuses any AI tool call that has not been authorized. In one live test, 5 authorized calls ran and 12 attacks were blocked.
+
+Four servers co-sign records, so that one faulty server should not be able to change them. This has failed once: on 15 November 2026 a live cluster signed conflicting certificates, which we [found and disclosed](https://github.com/cainstudio/cain-42-pbft-cluster).
+
+This layer controls actions and protects records. It is not evidence of intelligence. [Limits and evidence](RESEARCH_INDEX.md#trust-and-safety).
+
+## 13. Check a result yourself
+This recomputes MERT-3's verdicts from its raw scores. It needs git and Python 3, takes seconds and runs no AI model:
 ```bash
 git clone https://github.com/cainstudio/cain42-mert-3-feedback-study && cd cain42-mert-3-feedback-study
 sha256sum -c SHA256SUMS RAW.sha256
 python3 analyze.py raw.tsv | diff - RESULTS.txt && echo "same results"
 ```
-The [README there](https://github.com/cainstudio/cain42-mert-3-feedback-study#check-it) also shows how to rerun the whole experiment, in about 20 minutes.
+The [README there](https://github.com/cainstudio/cain42-mert-3-feedback-study#check-it) shows how to rerun the whole experiment, in about 20 minutes. Every [claim record](CLAIMS.md) gives its own check, where one exists.
 
-## How the pieces fit
+## 14. Main research repositories
 
-| Part | Role | What it is not |
-|---|---|---|
-| **CAIN-42 research engines** | Search for programs, learn from them, and run the controlled studies | Not one always-on mind. Each study is its own program |
-| **[MCPGate](https://github.com/cainstudio/cain-42-mcpgate)** · [site](https://mcpgate.online/) | Blocks AI tool calls unless they are authorized. In [one live test](https://github.com/cainstudio/cain-42-mcpgate/tree/main/evidence/mcpgate-live-2026-09-27), 5 authorized calls ran and 12 attacks were blocked | Not a learning system. The product code is private; the evidence and checkers are public |
-| **ClawX** · [evidence registry](https://clawx.click/evidence/) | Publishes signed evidence bundles with offline checkers | Not an outside auditor. We run it |
-| **[CAIN Studio](https://cainstudio.online/)** | The main website, hosted services and evidence index | Not the research archive, which is on GitHub |
-| **[Trust fabric](https://github.com/cainstudio/cain-42-pbft-cluster)** | Servers that co-sign records, designed to tolerate one faulty server in four | Agreement does not make a claim true |
-| **GitHub and [Hugging Face](https://huggingface.co/vicentenoriega)** | Code, plans, raw data and results | |
-
-```mermaid
-flowchart TB
-  P[Plan and code published] --> R[Research engines run the study]
-  R --> V[Raw results, checks and corrections]
-  V --> G[GitHub and Hugging Face]
-  V -->|selected bundles, signed| C[ClawX registry]
-  M[MCPGate] -.->|some governed experiments| R
-```
-
-MERT-3, V12, SEQREC-1 and ONJOB-1 ran as standalone programs, without MCPGate.
-
-## How we work
-- **Plan first.** Hypotheses, pass marks and test seeds are published before the final run.
-- **Fair rivals.** New methods face frozen earlier versions, and increasingly direct search given the learning compute as well.
-- **All of it counts.** Effect sizes, uncertainty, failures and corrections are published. Older studies vary in how well they meet this.
-- **Credit where due.** AI agents, mainly Claude, design and run much of this research and write the engines. That is their work, not proof of CAIN-42's ability. We credit CAIN-42 only with what its engines find.
-
-**Tools you can reuse:** [fast synthesis engine](https://github.com/cainstudio/cain42-fast-synthesis-engine) (C and Python) · [exact statistics](https://github.com/cainstudio/cain42-exact-statistics) · [governance attack suite](https://github.com/cainstudio/cain42-governance-attack-suite)
-
-## Milestones
-| 2026 | |
+| Repository | Use it for |
 |---|---|
-| 27 September | [MCPGate live test](https://github.com/cainstudio/cain-42-mcpgate/tree/main/evidence/mcpgate-live-2026-09-27): 5 authorized calls ran, 12 attacks blocked |
-| 8 December | Amanda signs an [offline review](https://github.com/cainstudio/cain-42-external-review-ledger/blob/main/ATTESTATION_1AMANDA_2026-12-08.json) covering 100 repositories |
-| 11 December | [Census](https://github.com/cainstudio/CAIN-42-Superorganism#rsi-census-and-ksr-81r-re-run-11-december-2026) of our own RSI studies: none counted as verified RSI |
-| 15 December | Darla Brown signs a [reproduction](https://zenodo.org/records/25246277) of the frozen KSR-81R engine |
-| 16 December | SEQREC-1, V12, MERT-3 and ONJOB-1 published, with their limits |
-| In progress | Formal proofs, compiler optimization and scientific discovery |
+| [Research headquarters](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14) | Current conclusions, failures, corrections and checkers |
+| [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superorganism) | Architecture and the census of RSI studies |
+| [Reproduction kit](https://github.com/cainstudio/cain-43-independent-reproduction) | Rerunning the frozen KSR-81R engine |
+| [Governed memory](https://github.com/cainstudio/cain-42-claim-governed-memory) and [poisoning limits](https://github.com/cainstudio/cain-42-claim-poison-boundary) | Collective studies, for and against |
+| [MCPGate](https://github.com/cainstudio/cain-42-mcpgate) and [trust fabric](https://github.com/cainstudio/cain-42-pbft-cluster) | Enforcement and consensus evidence |
+| [Evidence index](EVIDENCE_INDEX.md) | The full list, grouped |
 
-## Take part
-We most want people who will try to prove us wrong.
+**Tools you can reuse:** [fast synthesis engine](https://github.com/cainstudio/cain42-fast-synthesis-engine) · [exact statistics](https://github.com/cainstudio/cain42-exact-statistics) · [governance attack suite](https://github.com/cainstudio/cain42-governance-attack-suite)
 
-1. **Rerun a short study.** [Start with LINEAGE-3](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/START_HERE.md): about 10 minutes, and it was a null result.
-2. **Write your own version,** or use new data. This is the most useful check of all.
-3. **Attack a control.** If a comparison looks unfair, tell us.
+## 15. Papers
+[Papers and preprints](https://github.com/cainstudio/cain42-rsi-papers) are drafts and have not been peer reviewed. Some older ones state results that were later narrowed, so check the [claim registry](CLAIMS.md) first. There is also a [Hugging Face collection](https://huggingface.co/collections/vicentenoriega/cain-42-public-rsi-evidence-firme-ai-corporation-6b19138bffc91c94894c448f).
 
-[Open an issue](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/issues/new) with your commit, machine, output and anything you changed. Please mention any tie to FIRME AI CORPORATION. Failures and mismatches are published the same way as matches. Report security problems privately: see [SECURITY.md](SECURITY.md).
+## 16. Live portal
+- [Evidence portal](https://cainstudio.github.io/cain-42-agi-rsi-portal/lab/): search the sealed studies.
+- [ClawX](https://clawx.click/evidence/): signed evidence bundles with offline checkers. We run it, so it is not an outside auditor.
+- [CAIN Studio](https://cainstudio.online/): the main website.
 
-## Find your way
-- [Research headquarters](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14): current conclusions and checkers
-- [Evidence index](EVIDENCE_INDEX.md): 667 research repositories, grouped
-- [Evidence portal](https://cainstudio.github.io/cain-42-agi-rsi-portal/lab/): search the sealed studies
-- [Papers and preprints](https://github.com/cainstudio/cain42-rsi-papers)
-- [Hugging Face collection](https://huggingface.co/collections/vicentenoriega/cain-42-public-rsi-evidence-firme-ai-corporation-6b19138bffc91c94894c448f)
-- [Earlier version of this page](PROFILE_ARCHIVE_2026-12-16.md), kept in full. Some of its older claims have since been corrected
+## 17. Take part
+We most want people who will try to prove us wrong. **[Start here](RESEARCHERS.md)**: a 60-second check, a 10-minute rerun and open experiments.
+
+Failures and mismatches are published the same way as matches.
+
+## 18. Open problems and next milestones
+
+| Open problem | What would settle it |
+|---|---|
+| Does repetition itself help, or only good timing? | SEQREC-2, in preparation |
+| Can invented facts help prove more theorems? | PROOF-1, in development |
+| Do self-built experiments find more physics laws? | SCI-1's final test; its plan is locked and public |
+| Can a collective win outside our own puzzles? | No experiment yet ([condition 8](CLAIMS.md#col-8)) |
+| Do the main results hold with someone else's code? | An independent replication |
+
+## 19. Limits and disclosure
+- Nearly all results come from artificial tasks that we, or AI agents working with us, designed.
+- A second Claude session rechecks many studies. That is still an internal check.
+- Amanda's review was paid ($500), and independence is not established. Darla Brown's report covers one engine, and reran our own code.
+- KSR-81R itself [shows no gain from recursion at equal compute](CLAIMS.md#ksr143r).
+- For several studies the plan and results were first published together, so outsiders cannot confirm which came first.
+- Product code for MCPGate and the trust fabric is private. Their evidence and checkers are public.
+- [What we found wrong](reports/RECONNAISSANCE_2026-12-16.md) when we checked our own record for this page.
+- Earlier versions of this page are kept in full: [16 December, before this redesign](PROFILE_ARCHIVE_2026-12-16_BEFORE_OMEGA_PRIME.md) and [before that](PROFILE_ARCHIVE_2026-12-16.md). Some of their claims have since been corrected.
+
+## 20. Who is behind it
+CAIN-42 is a project of **FIRME AI CORPORATION**, published by [CAIN Studio](https://cainstudio.online/). AI agents, mainly Claude by Anthropic, do much of the engineering and analysis. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Report security problems privately: [SECURITY.md](SECURITY.md).
