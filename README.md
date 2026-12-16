@@ -9,7 +9,7 @@
 **CAIN-42 is an experimental research program on recursive self-improvement (RSI):** whether a computer system can get better at getting better.
 
 - **What it is trying to become:** many research engines that share verified discoveries and improve together, a "superorganism".
-- **What it has shown:** in our own tests, engines that learn from their own finds solve more tasks than the same engines without that learning. In our main tests, that did not repay the compute spent learning.
+- **What it has shown:** in our own tests, engines that learn from their own finds solve more tasks than the same engines without that learning. Whether that repays the compute spent learning depends on the setting: it did in two studies and did not in three ([section 9](#9-what-is-holding-it-back)).
 - **What is unproven:** gains that keep compounding, general intelligence, and the superorganism itself.
 - **How to check:** [rerun a result in seconds](#13-check-a-result-yourself), or read [every claim with the evidence against it](CLAIMS.md).
 
@@ -114,7 +114,7 @@ These are narrow abilities, mostly tested on artificial tasks.
 More: [negative results](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/NEGATIVE_RESULTS.md) · [corrections](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/README.md) · [dropped ideas](https://github.com/cainstudio/cain42-mert3-dropped-ideas-devlog)
 
 ## 9. What is holding it back
-1. **Learning costs more than it returns.** In [V12](CLAIMS.md#v12-p1) and [MERT-3](CLAIMS.md#mert3-p2), spending the same compute directly on the test solved more. [SCI-1](CLAIMS.md#sci1-t3) did not repay its practice either.
+1. **Learning repays its cost only in some settings.** It did in [SEQREC-1](CLAIMS.md#seqrec1-h1): at equal total steps, practice included, the learning engine scored 3.9 times as high as an engine with hand-set starting odds that never learns. It did in [ONJOB-1](CLAIMS.md#onjob1-h), which learns from work it was doing anyway, but there it made things worse on number sequences that share nothing. It did not in [V12](CLAIMS.md#v12-p1), [MERT-3](CLAIMS.md#mert3-p2) or [SCI-1](CLAIMS.md#sci1-t3). Corrected 16 December: this page briefly said that learning did not repay its cost in our main tests.
 2. **Later rounds add little.** Gains level off, and we do not yet know why.
 3. **It finds right answers it cannot recognize.** In logic puzzles with ten times the search, the right circuit was found in 62% of cases and picked in 9% to 16% ([record](CLAIMS.md#rse2-fu1)).
 4. **Finds do not travel well.** Parts that help in one field often slow the search in another.
@@ -246,7 +246,7 @@ Failures and mismatches are published the same way as matches.
 |---|---|
 | Does repetition itself help, or only good timing? | SEQREC-2, in preparation |
 | Can invented facts help prove more theorems? | PROOF-1, in development |
-| Does learning ever repay its own cost? | A planned test with many more tasks per round of learning |
+| When does learning repay its own cost? | A planned test with many more tasks per round of learning |
 | Can a collective win outside our own puzzles? | No experiment yet ([condition 8](CLAIMS.md#col-8)) |
 | Do the main results hold with someone else's code? | An independent replication |
 
