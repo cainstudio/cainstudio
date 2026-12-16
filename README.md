@@ -13,6 +13,7 @@ CAIN-42 is an experimental research program on AI that improves its own improvem
 | Study | What it found | Commit |
 |---|---|---|
 | **[External reproduction by Darla Brown](https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown)** | **An outside person ran a CAIN engine and reports the same result.** On 15 December 2026 Darla Brown published a signed statement that they ran the frozen KSR-81R engine on their own Android device: 14 of 14 main checks reproduced, with 6 secondary differences disclosed. The signature is valid. The run logs and raw output are not public yet, so others cannot check the run itself. It covers KSR-81R only, not V6-V14, AGI or RSI. | [Zenodo 25246277](https://zenodo.org/records/25246277) |
+| **[External review by Amanda](https://github.com/cainstudio/cain-42-external-review-ledger)** | **An outside reviewer ran the public checks and signed a PASS.** On 8 December 2026 Amanda (`1amanda-ctrl`) reported 165 offline checks passing across 100 public CAIN-42 repositories. The signature is valid. This was a paid review ($500), and independence is not established. It covers file integrity and published statistics, not whether the scientific claims are true. | [Signed report](https://github.com/cainstudio/cain-42-external-review-ledger/blob/main/ATTESTATION_1AMANDA_2026-12-08.json) |
 | **[ONJOB-1: does learning on the job help, and does the recursive loop add to it?](https://github.com/cainstudio/cain42-onjob-1-learning-study)** | **Running, no results yet.** 20 fresh seeds, three domains, one of them new. The plan and code were published before any of those seeds ran. | [`a1b24e9`](https://github.com/cainstudio/cain42-onjob-1-learning-study/tree/a1b24e9518c18440edf4e40c0c2c2b9f37ab6f09) |
 | **[Audit of MERT-2 and HIERCOMP-1: fair baselines](https://github.com/cainstudio/cain42-mert2-hiercomp-fair-baseline-audit)** | **Running, no results yet.** Reruns both studies on 20 fresh seeds with equal total operations and duplicate removal on. The plan was published first. | [`fae9178`](https://github.com/cainstudio/cain42-mert2-hiercomp-fair-baseline-audit/tree/fae9178ab3f7afd3b0d34270ddc81695f6dcc04b) |
 | **[MERT-2: working backwards through two-input operations](https://github.com/cainstudio/cain42-mert2-targetpool-meta-rsi)** | Reports 7 of 10 planned tests supported. Its new step beat V13 on logic circuits (+12.8 points) and on a new arithmetic domain (+9.3), with fewer operations. **Caution:** the text and grid gains over "equal-ledger" search (+37.0, +15.0) use a baseline with duplicate removal switched off, the weakness found in the V13 audit. Reported by its own authors; audit running. | [`c05eb42`](https://github.com/cainstudio/cain42-mert2-targetpool-meta-rsi/tree/c05eb42c913139d547ba1d00f4b3af91d236cee2) |
@@ -158,7 +159,7 @@ Sections below this point are older and kept as written. Where they say gains "c
 ## Official Flagship Hubs — CAIN-42 (FIRME AI CORPORATION)
 
 > **CAIN-42 is an AGI–RSI superorganism** — a governed collective intelligence running on a Byzantine trust fabric by **FIRME AI CORPORATION** (Vincent Noriega & co-founders).  
-> **Mandatory Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Verified Independent External Reproductions: `0` (`EXTERNAL_REPRODUCTION_PENDING`).**  
+> **Mandatory Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External reproductions: 1 signed and published ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine; run output not public yet) · Independent scientific replications: 0.**  
 > **Qualifier:** Superorganism capability not supported by E155 (sealed, preregistered); E356 supports only governed collective correctness under Byzantine error (colonies vs single researchers, preregistered).
 
 This GitHub account hosts 880+ historical sealed study repositories (retained permanently so cryptographic links never break). **Start with these 4 consolidated flagship hubs:**
@@ -186,7 +187,7 @@ This GitHub account hosts 880+ historical sealed study repositories (retained pe
 
 **[Open the AGI–RSI Lab →](https://cainstudio.github.io/cain-42-agi-rsi-portal/lab/)** Every RSI study with its sealed verdict and OMEGA seal, newest seals first, charts by verdict and line of work, search across all studies, and an in-browser file-integrity verifier for every bundle. Negatives included. Rebuilt from the seal index every 6 hours. Repo: [cain-42-agi-rsi-portal](https://github.com/cainstudio/cain-42-agi-rsi-portal).
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED** · independent reproductions: 0
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED** · External reproductions: 1 signed and published ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine; run output not public yet) · Independent scientific replications: 0
 <!-- AGI-RSI-PORTAL:END -->
 
 <!-- RSI-COMPOUNDING-EVIDENCE:BEGIN -->
@@ -194,14 +195,14 @@ This GitHub account hosts 880+ historical sealed study repositories (retained pe
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
-CAIN-42 now has decision-grade evidence of **compounding adaptation** and **compounding synthesis** in constructed worlds — and **no independent reproduction**.
+CAIN-42 now has decision-grade evidence of **compounding adaptation** and **compounding synthesis** in constructed worlds — and, outside KSR-81R ([Darla Brown](https://zenodo.org/records/25246277)'s signed run), **no external reproduction**.
 
 - **Evidence index:** https://github.com/cainstudio/cain-42-rsi-compounding
 - **Live dashboard:** https://cainstudio.github.io/cain-42-rsi-compounding/
 - **Strongest adaptation (KSR-47, HMM):** regret 2.279 → 0.353; trials 2.300 → 0.230; oracle-level.
 - **Strongest synthesis (KSR-52):** +0.1375, 95% CI [0.1080, 0.1670], MDE 0.0416, 20/20 seeds.
 - **Nulls preserved:** KSR-48/49/50/51 (four synthesis mechanisms that did not beat equal-compute uniform search).
-- **External reproduction:** 0. A Merkle root proves record integrity, not scientific truth.
+- **External reproduction:** 1 signed and published, of the frozen KSR-81R engine, by [Darla Brown](https://zenodo.org/records/25246277); run output not public yet. A Merkle root proves record integrity, not scientific truth.
 <!-- RSI-COMPOUNDING-EVIDENCE:END -->
 
 # CAIN-42 — AGI–RSI research organism
@@ -233,7 +234,7 @@ Every repository below is real evidence with a verifier, or the navigation to it
 - **[cain-42-reproduce](https://github.com/cainstudio/cain-42-reproduce)** — One container, one command, the eight claim dossiers verified.
 - **[cain-42-corpus-manifest](https://github.com/cainstudio/cain-42-corpus-manifest)** — Every OMEGA-ALLOWED bundle, seal and Merkle root in one hashed manifest.
 - **[cain-42-claim-graph](https://github.com/cainstudio/cain-42-claim-graph)** — Claims, support and contradictions as a traversable graph.
-- **[cain-42-external-review-ledger](https://github.com/cainstudio/cain-42-external-review-ledger)** — The external-review status as data: 0 attestations, and what would count.
+- **[cain-42-external-review-ledger](https://github.com/cainstudio/cain-42-external-review-ledger)** — The external-review status as data: signed external reports so far, and what would count.
 - **[cain-42-rsi-falsification](https://github.com/cainstudio/cain-42-rsi-falsification)** — Eight claims, eight falsifiers, eight commands.
 - **[cain-42-rsi-preregistrations](https://github.com/cainstudio/cain-42-rsi-preregistrations)** — What was fixed before the run, per study.
 - **[cain-42-rsi-corrections](https://github.com/cainstudio/cain-42-rsi-corrections)** — Every deviation, analysis correction and erratum, first-class.
@@ -375,7 +376,7 @@ Every repository below is real evidence with a verifier, or the navigation to it
 
 - A seal certifies that CAIN-42 re-ran a bundle's own verifier and the IP guard. It is not proof the claim is true.
 - Constructed microcosms are labelled as such; real workloads say they are our own data, not a customer's.
-- External reviewer attestations: **0**. No third-party audit. No AGI. RSI stays experimental.
+- Signed external reports: **2**: one paid scoped review (independence not established) and one external reproduction of KSR-81R by [Darla Brown](https://zenodo.org/records/25246277) (run output not public yet). No full third-party audit. No AGI. RSI stays experimental.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
 

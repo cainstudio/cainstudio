@@ -87,7 +87,7 @@ Full per-repository data:
 ## Honest limits
 
 - This is **not** a security audit, **not** a scientific review, and **not**
-  an external attestation. External reviewer attestations: **0**.
+  an external attestation. Signed external reports: **2**: one paid scoped review (independence not established) and one external reproduction of KSR-81R by [Darla Brown](https://zenodo.org/records/25246277) (run output not public yet).
 - The score checks packaging only. It does not prove any research claim.
 - The local-mirror gate was removed from the current rubric; the CI and test
   gates are checked against the public repository, not only the local mirror.
