@@ -1,6 +1,6 @@
 # CAIN-42 evidence index
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0**
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External reproductions: 1 signed and published ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine) · Independent scientific replications: 0**
 
 All 667 public CAIN-42 research repositories on this account, as of 2026-12-15. Start with the [research headquarters](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14), which holds the current conclusions, negative results and verifiers.
 
