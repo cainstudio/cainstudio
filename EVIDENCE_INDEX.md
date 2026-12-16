@@ -1,6 +1,6 @@
 # CAIN-42 evidence index
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External reproductions: 1 signed and published ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine) · Independent scientific replications: 0**
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification: [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (signed paid offline review, 165 checks across 100 repositories) · [Darla Brown](https://zenodo.org/records/25246277) (signed reproduction of the frozen KSR-81R engine; run output not public yet)**
 
 All 667 public CAIN-42 research repositories on this account, as of 2026-12-15. Start with the [research headquarters](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14), which holds the current conclusions, negative results and verifiers.
 
@@ -283,12 +283,12 @@ Descriptions are copied from each repository and were written at the time of the
 | [cain-iop-inheritance](https://github.com/cainstudio/cain-iop-inheritance) | IOP-1 — inheritance organism. Sealed RSI evidence; AGI not established. |
 | [cain-qmr-quorum-memory](https://github.com/cainstudio/cain-qmr-quorum-memory) | QMR — quorum memory RSI. Sealed RSI evidence; AGI not established. |
 | [cain-rtr1-retention](https://github.com/cainstudio/cain-rtr1-retention) | RTR-1 — retention, not search, gates multi-generation RSI. Sealed RSI evidence; AGI not established. |
-| [cain42-rsi-bench-lineage1-2026-12-14](https://github.com/cainstudio/cain42-rsi-bench-lineage1-2026-12-14) | CAIN-RSI-Bench v1 (5 tiers, protected splits) and RSI-LINEAGE-1: discovery raises protected 0.348->0.913, but at 2.66x ops with no successor improvement. Outcome B: first-order mechanism gain only. 0 external replications. |
+| [cain42-rsi-bench-lineage1-2026-12-14](https://github.com/cainstudio/cain42-rsi-bench-lineage1-2026-12-14) | CAIN-RSI-Bench v1 (5 tiers, protected splits) and RSI-LINEAGE-1: discovery raises protected 0.348->0.913, but at 2.66x ops with no successor improvement. Outcome B: first-order mechanism gain only. Internal study |
 | [cain42-rsi-lineage](https://github.com/cainstudio/cain42-rsi-lineage) | CAIN-42 RSI cain42-rsi-lineage |
-| [cain42-rsi-lineage1-2026-12-14](https://github.com/cainstudio/cain42-rsi-lineage1-2026-12-14) | CAIN-42 RSI-LINEAGE-1 original evidence: studies 1a (B) and 1b (C_COMPUTE); 0 external replications |
-| [cain42-rsi-lineage1-stage2b-2026-12-14](https://github.com/cainstudio/cain42-rsi-lineage1-stage2b-2026-12-14) | CAIN-42 RSI-LINEAGE-1 Stage 2b: amended Stage 2a, 2 lineages x G0-G2 within 100M ops/generation. Dev-selected policy scores 1.0 dev but 0.125 protected vs 0.625 baseline => NOT_SUPPORTED (dev/protected shift). 0 external replications. |
-| [cain42-rsi-lineage2-2026-12-15](https://github.com/cainstudio/cain42-rsi-lineage2-2026-12-15) | CAIN-42 RSI-LINEAGE-2: generations compound (G2>G1 10/12, +1.7/+1.8 pp) but inheritance is not causal — verdict C_COMPUTE; H5/H7/H8 failed; preregistered + RFC-3161; verifier PASS; 0 external replications |
-| [cain42-rsi-lineage3-2026-12-15](https://github.com/cainstudio/cain42-rsi-lineage3-2026-12-15) | CAIN-42 RSI-LINEAGE-3: can the search strategy itself be inherited? NO_EFFECT (+0.11 pp vs needed 2 pp; 2x/4x random search wins); preregistered + RFC-3161; 48 replicates; verifier PASS; 0 external replications |
+| [cain42-rsi-lineage1-2026-12-14](https://github.com/cainstudio/cain42-rsi-lineage1-2026-12-14) | CAIN-42 RSI-LINEAGE-1 original evidence: studies 1a (B) and 1b (C_COMPUTE); Internal study |
+| [cain42-rsi-lineage1-stage2b-2026-12-14](https://github.com/cainstudio/cain42-rsi-lineage1-stage2b-2026-12-14) | CAIN-42 RSI-LINEAGE-1 Stage 2b: amended Stage 2a, 2 lineages x G0-G2 within 100M ops/generation. Dev-selected policy scores 1.0 dev but 0.125 protected vs 0.625 baseline => NOT_SUPPORTED (dev/protected shift). Internal study |
+| [cain42-rsi-lineage2-2026-12-15](https://github.com/cainstudio/cain42-rsi-lineage2-2026-12-15) | CAIN-42 RSI-LINEAGE-2: generations compound (G2>G1 10/12, +1.7/+1.8 pp) but inheritance is not causal — verdict C_COMPUTE; H5/H7/H8 failed; preregistered + RFC-3161; verifier PASS; Internal study |
+| [cain42-rsi-lineage3-2026-12-15](https://github.com/cainstudio/cain42-rsi-lineage3-2026-12-15) | CAIN-42 RSI-LINEAGE-3: can the search strategy itself be inherited? NO_EFFECT (+0.11 pp vs needed 2 pp; 2x/4x random search wins); preregistered + RFC-3161; 48 replicates; verifier PASS; Internal study |
 
 ## Negative results, corrections and audits
 
@@ -342,7 +342,7 @@ Descriptions are copied from each repository and were written at the time of the
 | [cain-e356r-replication](https://github.com/cainstudio/cain-e356r-replication) | E356R — superorganism replication. Sealed RSI evidence; AGI not established. |
 | [cain-ksr23-trinity-verified](https://github.com/cainstudio/cain-ksr23-trinity-verified) | KSR-23 — trinity-verified RSI. Sealed RSI evidence; AGI not established. |
 | [cain-verify-public](https://github.com/cainstudio/cain-verify-public) | CAIN-42 public verification surface: standalone verifiers, offline verification kits, evidence schemas. No engine source. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL. |
-| [cain42-external-replication-kit-2026-12-14](https://github.com/cainstudio/cain42-external-replication-kit-2026-12-14) | CAIN-42 external replication kit: BOUND-6, GRAM-2, SCHEMA-2 offline verifiers, expected outputs, Docker, submission protocol. 0 completed external replications. |
+| [cain42-external-replication-kit-2026-12-14](https://github.com/cainstudio/cain42-external-replication-kit-2026-12-14) | CAIN-42 external replication kit: BOUND-6, GRAM-2, SCHEMA-2 offline verifiers, expected outputs, Docker, submission protocol. Open for outside runs. |
 
 ## Single sealed studies
 
@@ -564,13 +564,13 @@ Descriptions are copied from each repository and were written at the time of the
 | [cain42-rsi-charts](https://github.com/cainstudio/cain42-rsi-charts) | Dependency-free SVG charts generated from the sealed KSR-83 record |
 | [cain42-rsi-compounding](https://github.com/cainstudio/cain42-rsi-compounding) | CAIN-42 RSI evidence \| AGI: NOT ESTABLISHED \| RSI: EXPERIMENTAL \| LEVEL E: NOT ESTABLISHED |
 | [cain42-rsi-datasets](https://github.com/cainstudio/cain42-rsi-datasets) | Raw per-seed per-arm RSI lineage datasets from KSR-83, with schemas and a stdlib loader |
-| [cain42-rsi-line-evidence-2026-12-13](https://github.com/cainstudio/cain42-rsi-line-evidence-2026-12-13) | CAIN-42 RSI line evidence archive (Dec 2026): 18 curated preregistered studies with verifiers, Merkle seals, honest negatives and 0 external replications |
+| [cain42-rsi-line-evidence-2026-12-13](https://github.com/cainstudio/cain42-rsi-line-evidence-2026-12-13) | CAIN-42 RSI line evidence archive (Dec 2026): 18 curated preregistered studies with verifiers, Merkle seals, honest negatives; internal studies |
 | [cain42-rsi-papers](https://github.com/cainstudio/cain42-rsi-papers) | CAIN-42 bounded recursive self-improvement: sealed results, published negatives, open replication call. AGI: NOT ESTABLISHED. |
 | [cain42-rsi-portal](https://github.com/cainstudio/cain42-rsi-portal) | Live interactive CAIN-42 AGI/RSI evidence portal: certified invention, failure-directed discovery, meta-improvement nulls, transfer, compounding — every number from the sealed record |
 | [cain42-rsi-repair-ceiling](https://github.com/cainstudio/cain42-rsi-repair-ceiling) | Why more search stopped helping: KSR-84/85/86 repair ceiling, with the expressibility probe |
-| [cain42-rsi-resid3-2026-12-13](https://github.com/cainstudio/cain42-rsi-resid3-2026-12-13) | CAIN-42 RSI-RESID-3: static-best-arm ceiling held (H1 FAIL), bounded structural residual audit (H2 PASS), plus RESID-4/5 partial pilots. Offline verifier; 0 external replications. |
-| [cain42-rsi-resid6-2026-12-14](https://github.com/cainstudio/cain42-rsi-resid6-2026-12-14) | CAIN-42 RSI-RESID-6: depth-3 composition breaks the static solve ceiling (+0.0882, +3 tasks, p=3.05e-05) at 5.27x ops; efficiency FAIL. Offline verifier; 0 external replications. |
-| [cain42-rsi-resid7-2026-12-14](https://github.com/cainstudio/cain42-rsi-resid7-2026-12-14) | CAIN-42 RSI-RESID-7: budgeted depth-3 gives +0.0882 solve (+3 tasks, p=3e-05) at 1.057x ops and +0.0817 efficiency; compute-matched generic beam gains 0. Offline verifier; 0 external replications. |
+| [cain42-rsi-resid3-2026-12-13](https://github.com/cainstudio/cain42-rsi-resid3-2026-12-13) | CAIN-42 RSI-RESID-3: static-best-arm ceiling held (H1 FAIL), bounded structural residual audit (H2 PASS), plus RESID-4/5 partial pilots. Offline verifier; Internal study |
+| [cain42-rsi-resid6-2026-12-14](https://github.com/cainstudio/cain42-rsi-resid6-2026-12-14) | CAIN-42 RSI-RESID-6: depth-3 composition breaks the static solve ceiling (+0.0882, +3 tasks, p=3.05e-05) at 5.27x ops; efficiency FAIL. Offline verifier; Internal study |
+| [cain42-rsi-resid7-2026-12-14](https://github.com/cainstudio/cain42-rsi-resid7-2026-12-14) | CAIN-42 RSI-RESID-7: budgeted depth-3 gives +0.0882 solve (+3 tasks, p=3e-05) at 1.057x ops and +0.0817 efficiency; compute-matched generic beam gains 0. Offline verifier; Internal study |
 | [cain42-rsi-toolbox](https://github.com/cainstudio/cain42-rsi-toolbox) | Dependency-free statistics toolbox for RSI experiments: paired t, Holm, power/MDE, bootstrap ratio |
 
 ## Other research repositories
@@ -659,7 +659,7 @@ Descriptions are copied from each repository and were written at the time of the
 | [cain-42-lve12](https://github.com/cainstudio/cain-42-lve12) | lve12: sealed RSI evidence |
 | [cain-42-lve9](https://github.com/cainstudio/cain-42-lve9) | lve9: sealed RSI evidence |
 | [cain-42-man](https://github.com/cainstudio/cain-42-man) | man: sealed RSI evidence |
-| [cain-42-master-evidence](https://github.com/cainstudio/cain-42-master-evidence) | CAIN-42 verified master evidence index (BOUND-6/7 frontier; 0 external replications) |
+| [cain-42-master-evidence](https://github.com/cainstudio/cain-42-master-evidence) | CAIN-42 verified master evidence index (BOUND-6/7 frontier) |
 | [cain-42-mcp-scanner-live-eval](https://github.com/cainstudio/cain-42-mcp-scanner-live-eval) | MCP tool-poisoning scanner tested live on 26 labelled tool definitions: 10/14 malicious caught, 0/12 benign flagged, misses published. |
 | [cain-42-meta](https://github.com/cainstudio/cain-42-meta) | meta: sealed RSI evidence |
 | [cain-42-meta-research-labs](https://github.com/cainstudio/cain-42-meta-research-labs) | CAIN-42 AGI–RSI evidence — meta-research: PRS, META, IOP-1/2, ORG-1/2, OEL-1..3 and SYNTH-1/2. |
