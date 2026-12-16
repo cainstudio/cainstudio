@@ -483,7 +483,7 @@
    "exact_claim": "Working backwards from the answer, saving partial results and a learned evaluator solve at least 10 points more logic puzzles.",
    "verdict": "NOT SUPPORTED",
    "supporting_evidence": "A small gain (+2.27 points), below the 10-point bar.",
-   "counter_evidence": "Wrong answers rose by 3.18 points. The learned evaluator changed nothing and did not carry over to grids (+0.68, p 0.25, at 2.7 times the operations).",
+   "counter_evidence": "Wrong answers rose by 3.18 points. The learned evaluator changed nothing and did not carry over to grids (+0.68, p 0.25, at 2.7 times the operations). The whole gain came from saving partial results: that version alone solved the same 10 of 440, so working backwards added nothing.",
    "experiment": "RSE-3",
    "generation": "G0 to G3",
    "baseline": "Bottom-up search, first fit",

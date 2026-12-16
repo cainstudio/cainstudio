@@ -354,7 +354,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 **Verdict: NOT SUPPORTED** (2026-12-16)
 
 - **Evidence for:** A small gain (+2.27 points), below the 10-point bar.
-- **Evidence against:** Wrong answers rose by 3.18 points. The learned evaluator changed nothing and did not carry over to grids (+0.68, p 0.25, at 2.7 times the operations).
+- **Evidence against:** Wrong answers rose by 3.18 points. The learned evaluator changed nothing and did not carry over to grids (+0.68, p 0.25, at 2.7 times the operations). The whole gain came from saving partial results: that version alone solved the same 10 of 440, so working backwards added nothing.
 - **Experiment:** RSE-3
 - **Compared with:** Bottom-up search, first fit
 - **Statistics:** 10 seeds, 440 tasks, p 0.002 for the small gain
