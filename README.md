@@ -5,6 +5,24 @@
 
 CAIN-42 is an experimental research program on AI that improves its own improvement process. Results are published, including what failed.
 
+<!-- PINNED-EVIDENCE:BEGIN -->
+## 📌 Pinned: newest CAIN-42 AGI–RSI superorganism evidence (16 December 2026)
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0**
+
+| Study | What it found | Commit |
+|---|---|---|
+| **[V13: discovery and transfer](https://github.com/cainstudio/cain42-superorganism-v13-meta-eval-transfer)** | 6 of 10 planned tests supported, including transfer to a new grid domain (+12.5 points over its equal-budget baseline). **Caution:** on text tasks, the starting engine with only duplicate removal switched on scored 71.3%, level with the "improved discovery" version (71.1%). A second round of improvement added nothing (-0.4 points). | [`1aa2002`](https://github.com/cainstudio/cain42-superorganism-v13-meta-eval-transfer/tree/1aa20020859846853877c0c32f222f510cc51fc7) |
+| **[V12: do self-improvements compound?](https://github.com/cainstudio/cain42-superorganism-v12-compounding-study)** | **Running, no results yet.** The plan, code and 15,000 sealed test tasks were published and timestamped before any result. | [`3da4cc8`](https://github.com/cainstudio/cain42-superorganism-v12-compounding-study/tree/3da4cc8759fb7ead092d5fd03e460ffa213e140e) |
+| **[V11 unseen test and CAIN-42 MAX](https://github.com/cainstudio/cain42-superorganism-v11-unseen-test)** | Solved 195 of 217 outsider-written tasks; the previous engine solved 188. **Gain not supported** (0 of 3 planned tests), at about 1/34 of the CPU time. | [`060fc78`](https://github.com/cainstudio/cain42-superorganism-v11-unseen-test/tree/060fc78ea425c68473a560d32f2604beb3844036) |
+| **[ASCENT-1: does discovery compound?](https://github.com/cainstudio/cain42-ascent-1-frozen-study)** | **No meaningful gain** from extra feedback rounds. What the guide learned did help (+3.8 points at the larger budget). | [`3b09b10`](https://github.com/cainstudio/cain42-ascent-1-frozen-study/tree/3b09b1064665883a15033edda5622bf4aedb9437) |
+| **[V10: equal-time test](https://github.com/cainstudio/cain42-superorganism-v10-equal-time-study)** | Search clues made the engine **worse** once their time was counted. | [`b37c0b7`](https://github.com/cainstudio/cain42-superorganism-v10-equal-time-study/tree/b37c0b73eda359b5b8b89ee6157f4aadc26c00f7) |
+| **[V9: clue selection](https://github.com/cainstudio/cain42-superorganism-v9-clue-invention-evolution)** | Beat its predecessor by 9.0 points, but the [control study](https://github.com/cainstudio/cain42-v9-control-study) showed **random clues did about as well**. | [`4eed6bf`](https://github.com/cainstudio/cain42-superorganism-v9-clue-invention-evolution/tree/4eed6bf6c15febcd7add775a7b6d315e548e7d00) |
+| **[V8: self-taught search guide](https://github.com/cainstudio/cain42-superorganism-v8-autonomous-scientific-evolution)** | +4.2 points on our own synthetic tasks. **No transfer** to outsider tasks, and improving the improver did not help. | [`8b45913`](https://github.com/cainstudio/cain42-superorganism-v8-autonomous-scientific-evolution/tree/8b45913edc0bbac47f8aa931ae94c5808173cc4a) |
+
+All of these are internal studies. Compounding self-improvement has not been established; V12 is the current test of it.
+<!-- PINNED-EVIDENCE:END -->
+
 | Start here | What you get |
 |---|---|
 | **[Superorganism V13 — Algebraic Discovery, Improved Search & Zero-Shot Transfer (16 Dec 2026, latest)](https://github.com/cainstudio/cain42-superorganism-v13-meta-eval-transfer)** | Frozen 20-seed 3-domain G0→G6 study (`27,004` evals, commit `1aa2002`). **6/10 preregistered primary hypotheses SUPPORTED**: improved discovery beat naive flat libraries (`+15.77pp`, Holm `p=0.00008`, `0.893×` ops, `0.879×` CPU), frozen human baseline (`+9.65pp`, `p=0.00031`), and equal-ledger plain search (`+19.77pp`, `20+/0-`); zero-shot transfer to unseen 2D spatial grids (`Grid2DDSL`) rediscovered Dihedral D4 inverses and beat equal-ledger plain (`+12.50pp`, `20+/0-`) & random (`+15.00pp`, `20+/0-`). **4/10 NOT SUPPORTED**: H1 missed `1.05×` CPU cap (`1.080×` at `0.998×` ops), H6 Round-2 compounding null (`−0.37pp`), H9 `LogicCircDSL` below 5pp bar (`+3.75pp`, `p=0.00146`), H10 Meta-Evaluator transfer null (`+0.00pp`). `8/8` offline verify, `26/26` adversarial, `8/8` tamper. Internal (`0` external replications) |
