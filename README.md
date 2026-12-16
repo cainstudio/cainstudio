@@ -57,7 +57,7 @@ All of these are internal studies. Compounding self-improvement has not been est
 | **[Negative results](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/NEGATIVE_RESULTS.md)** | What did not work |
 | **[Corrections](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/README.md)** | What we got wrong and fixed |
 | **[Test it yourself](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/START_HERE.md)** | Starting point for outside replicators |
-| **[RSI leadership qualification](https://github.com/cainstudio/cain42-agi-rsi-evidence-2026-12-14/blob/main/qualification-2026-12-15/README.md)** | NOT ACHIEVED · G1–G5/G8 `NOT_STARTED`, G6/G7 `PARTIAL` · 0 independent external replications |
+| **[RSI leadership qualification](https://github.com/cainstudio/cain42-agi-rsi-evidence-2026-12-14/blob/main/qualification-2026-12-15/README.md)** | NOT ACHIEVED · G1–G5/G8 `NOT_STARTED`, G6/G7 `PARTIAL` · 0 independent scientific replications |
 
 **What the evidence shows so far** (internal results on small constructed tasks, study RSI-SO-2)
 
@@ -77,7 +77,7 @@ All of these are internal studies. Compounding self-improvement has not been est
 | Negative twin controls (`A_PLAIN_TWIN`, `B_HAND_TWIN`)? | `-0.0002` / `+0.0039` | `0.998` / `1.002` | **Controls PASS (Null)** |
 | Domain-agnostic external transfer (`SyGuS PBE Strings` & `SRBench Equations`)? | Synthetic preflight sanity passed (`rot` via R1 `rev`; `sqrt` via R1 `mul`, `sq`/`abs` rejected) | — | **Gate E `NOT STARTED` — zero protected data accessed; stopped pending authorization** |
 
-**Strict Gate A–H Progression (DISCOP-1 → DISCOP-2):** Gate A `PASSED` · Gate B `PARTIAL` · Gate C `PASSED` · Gate D `PARTIAL` (up from `FAILED`) · Gate E `NOT STARTED` · Gate F `PARTIAL` (up from `FAILED`) · Gate G `NOT STARTED` (`0` external replications) · Gate H `PARTIAL` (both freeze flaws resolved for validation; confirmatory pending) · **LIB-2 remains ON HOLD.**  
+**Strict Gate A–H Progression (DISCOP-1 → DISCOP-2):** Gate A `PASSED` · Gate B `PARTIAL` · Gate C `PASSED` · Gate D `PARTIAL` (up from `FAILED`) · Gate E `NOT STARTED` · Gate F `PARTIAL` (up from `FAILED`) · Gate G `NOT STARTED` (`0` independent scientific replications) · Gate H `PARTIAL` (both freeze flaws resolved for validation; confirmatory pending) · **LIB-2 remains ON HOLD.**  
 Verify offline in 3 seconds: `git clone https://github.com/cainstudio/cain42-discop2-successor-qualification.git && cd cain42-discop2-successor-qualification && python3 -I verify_successor_offline.py`  
 [Successor Report](https://github.com/cainstudio/cain42-discop2-successor-qualification/blob/main/SUCCESSOR_QUALIFICATION_REPORT.md) · [DISCOP-1 Forensic Reconciliation](https://github.com/cainstudio/cain42-discop2-successor-qualification/blob/main/forensics/FORENSIC_RECONCILIATION_REPORT.md) · [Gate E Preflight](https://github.com/cainstudio/cain42-discop2-successor-qualification/blob/main/docs/EXTERNAL_TRANSFER_PREFLIGHT.md) · [Proposed Phase-III Preregistration](https://github.com/cainstudio/cain42-discop2-successor-qualification/blob/main/docs/PROPOSED_CONFIRMATORY_PREREGISTRATION.md) · [External Replication Kit](https://github.com/cainstudio/cain42-discop2-successor-qualification/blob/main/docs/EXTERNAL_REPLICATION_PROTOCOL.md)
 
@@ -131,7 +131,7 @@ Sections below this point are older and kept as written. Where they say gains "c
 >
 > [Evidence repo](https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12) · [Release](https://github.com/cainstudio/cain-42-meta-evolution-2026-12-12/releases/tag/cain42-meta-2026-12-12) · [Dataset](https://huggingface.co/datasets/vicentenoriega/cain42-meta-evolution-2026-12-12) · [Space](https://huggingface.co/spaces/vicentenoriega/cain42-meta-evolution) · [Pinned disclosure](https://cainstudio.online/public-disclosure-2026-12-12-meta.html)
 >
-> AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent replication: NONE
+> AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Outside replication of this study: none yet
 
 
 
@@ -143,7 +143,7 @@ Sections below this point are older and kept as written. Where they say gains "c
 >
 > [Evidence repository](https://github.com/cainstudio/cain-42-rsi-mission-2026-12-12) · [Release](https://github.com/cainstudio/cain-42-rsi-mission-2026-12-12/releases/tag/cain42-rsi-2026-12-12) · [Dataset](https://huggingface.co/datasets/vicentenoriega/cain42-rsi-2026-12-12) · [Space](https://huggingface.co/spaces/vicentenoriega/cain42-rsi) · [Pinned disclosure](https://cainstudio.online/public-disclosure-2026-12-12.html)
 >
-> AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent replication: NONE
+> AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Outside replication of this study: none yet
 
 <!-- CAIN42-HEADLINE-SOP-2026-12-09:BEGIN -->
 > *"When tasks share hidden structure, CAIN-42's improver rewrites its own search procedure and beats the strongest fixed method — including one with 4× the compute — and the gain compounds. Sealed, preregistered, failures included."*

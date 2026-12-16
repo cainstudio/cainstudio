@@ -21,7 +21,7 @@ Descriptions are copied from each repository and were written at the time of the
 
 | Repository | Description |
 |---|---|
-| [cain-42-agi-rsi-claim-audit](https://github.com/cainstudio/cain-42-agi-rsi-claim-audit) | FALSEWORK + independent witness + signed record: the name claim 'AGI-RSI superorganism' is NOT supported by the evidence (ARC 2/400, 0/120, 0 attestations). Witness fails on fabricated proof. |
+| [cain-42-agi-rsi-claim-audit](https://github.com/cainstudio/cain-42-agi-rsi-claim-audit) | FALSEWORK + independent witness + signed record: the name claim 'AGI-RSI superorganism' is NOT supported by the evidence (ARC 2/400, 0/120; 0 attestations when sealed on 4 December 2026). Witness fails on fabricated proof. |
 | [cain-42-claim-cross-host-durability](https://github.com/cainstudio/cain-42-claim-cross-host-durability) | CAIN-42 AGI–RSI evidence — claim dossier: A governed memory can be replicated across hosts, verified from the remote copy alone, and recovered after a partition or a killed writer — under the  |
 | [cain-42-claim-discovery-allocation](https://github.com/cainstudio/cain-42-claim-discovery-allocation) | CAIN-42 AGI–RSI evidence — claim dossier: Under a fixed budget, allocating experiments by a principled rule (information, pairing, stopping) finds materially more true improvements than equal  |
 | [cain-42-claim-governed-memory](https://github.com/cainstudio/cain-42-claim-governed-memory) | CAIN-42 AGI–RSI evidence — claim dossier: At equal total experience, one governed shared memory lets a team hold and combine content that no single agent holds — while at equal content it does |
@@ -624,8 +624,8 @@ Descriptions are copied from each repository and were written at the time of the
 | [cain-42-experiment-governance](https://github.com/cainstudio/cain-42-experiment-governance) | CAIN-42 AGI–RSI evidence — experiment governance: preregistered contracts, manifests, budget ledgers, escrow lifecycles and confirmation allocation. |
 | [cain-42-exs](https://github.com/cainstudio/cain-42-exs) | exs: sealed RSI evidence |
 | [cain-42-external-review](https://github.com/cainstudio/cain-42-external-review) | external_review: sealed RSI evidence |
-| [cain-42-external-review-ledger](https://github.com/cainstudio/cain-42-external-review-ledger) | CAIN-42 AGI–RSI evidence — the external-review status, kept as data. Currently zero attestations. |
-| [cain-42-external-validation](https://github.com/cainstudio/cain-42-external-validation) | CAIN-42 external validation: ARC2/CLADDER rows, replication kit, and the open external-review call (0 attestations) |
+| [cain-42-external-review-ledger](https://github.com/cainstudio/cain-42-external-review-ledger) | CAIN-42 AGI–RSI evidence — the external-review status, kept as data. 1 paid scoped review (Amanda; independence not established) and 1 signed KSR-81R reproduction (Darla Brown; run output not public yet). |
+| [cain-42-external-validation](https://github.com/cainstudio/cain-42-external-validation) | CAIN-42 external validation: ARC2/CLADDER rows, replication kit, and the open external-review call (2 signed external reports, with limits) |
 | [cain-42-falsework-live-eval](https://github.com/cainstudio/cain-42-falsework-live-eval) | FALSEWORK tested live on 26 labelled code samples: 9/13 fake checks caught, 0/13 honest flagged, misses published. |
 | [cain-42-fdc](https://github.com/cainstudio/cain-42-fdc) | fdc: sealed RSI evidence |
 | [cain-42-formal-assurance](https://github.com/cainstudio/cain-42-formal-assurance) | CAIN-42 · Formal assurance — invariants, conformance and governance proofs · offline-verifiable evidence |
