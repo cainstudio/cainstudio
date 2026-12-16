@@ -338,12 +338,12 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 - **Experiment:** Target-pool pilot (RSE cycle 1)
 - **Compared with:** First program that fits
 - **Statistics:** 5 seeds, 220 tasks
-- **Plan published first?:** No. Pilot only.
-- **Evidence files:** not public
-- **Check it:** Not published separately. See RSE-2 to RSE-4 for the published follow-ups.
-- **Checked by us:** Internal pilot. Its raw data is not public yet, so nobody outside can check it.
+- **Plan published first?:** No. The plan was not published before the run.
+- **Evidence files:** [cain42-target-pool-pilot](https://github.com/cainstudio/cain42-target-pool-pilot/tree/f4d22799a0ba91753b5d3b88a15b54940373049e)
+- **Check it:** `bash verify.sh`
+- **Checked by us:** Internal. Another agent reran the whole pilot: 1,100 rows, 0 differences.
 - **Checked by outsiders:** None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.
-- **Limits:** Pilot, five seeds; Raw data not public
+- **Limits:** Pilot, five seeds, no significance test; The same 24 hand-written puzzles appear in every seed
 - **What would change this:** A published run in which a larger pool solves more at equal operations.
 - **Replaces or replaced by:** Followed by RSE-2, RSE-3 and RSE-4.
 

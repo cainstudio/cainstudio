@@ -461,16 +461,16 @@
    "baseline": "First program that fits",
    "effect": "0.0 points",
    "compute": "1.49 times the operations",
-   "preregistration": "No. Pilot only.",
+   "preregistration": "No. The plan was not published before the run.",
    "statistical_analysis": "5 seeds, 220 tasks",
-   "repository": "",
-   "commit": "",
-   "verification_package": "Not published separately. See RSE-2 to RSE-4 for the published follow-ups.",
-   "verification_status": "Internal pilot. Its raw data is not public yet, so nobody outside can check it.",
+   "repository": "https://github.com/cainstudio/cain42-target-pool-pilot",
+   "commit": "f4d22799a0ba91753b5d3b88a15b54940373049e",
+   "verification_package": "bash verify.sh",
+   "verification_status": "Internal. Another agent reran the whole pilot: 1,100 rows, 0 differences.",
    "external_reviewer_status": "None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.",
    "known_limitations": [
-    "Pilot, five seeds",
-    "Raw data not public"
+    "Pilot, five seeds, no significance test",
+    "The same 24 hand-written puzzles appear in every seed"
    ],
    "falsifier": "A published run in which a larger pool solves more at equal operations.",
    "supersedes_or_superseded_by": "Followed by RSE-2, RSE-3 and RSE-4.",
