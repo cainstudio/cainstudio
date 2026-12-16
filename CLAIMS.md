@@ -9,7 +9,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 
 | SUPPORTED | PARTIALLY SUPPORTED | NOT SUPPORTED | INCONCLUSIVE | BLOCKED | NOT TESTED |
 |---:|---:|---:|---:|---:|---:|
-| 8 | 12 | 17 | 0 | 0 | 3 |
+| 9 | 12 | 17 | 0 | 0 | 3 |
 
 ## RSI
 
@@ -33,7 +33,8 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 | [TARGETPOOL](#targetpool): Keeping more different candidate programs, and judging them with a learned evaluator, solves more logic puzzles. | NOT SUPPORTED |
 | [RSE3](#rse3): Working backwards from the answer, saving partial results and a learned evaluator solve at least 10 points more logic puzzles. | NOT SUPPORTED |
 | [RSE4](#rse4): An exact search over program outputs solves at least 10 points more logic puzzles and carries over to text. | NOT SUPPORTED |
-| [SCI1-DEV](#sci1-dev): Experiments the engine builds for itself find more physics laws than the ones it was given. | NOT SUPPORTED |
+| [SCI1-T1](#sci1-t1): Experiments the engine builds for itself find more physics laws than the ones it was given. | NOT SUPPORTED |
+| [SCI1-T3](#sci1-t3): Learning from practice which experiments to try first finds more physics laws within 400 measurements than a random order. | SUPPORTED |
 | [SEQREC1-H1](#seqrec1-h1): At equal compute steps, seven self-training updates beat one on sealed OEIS sequences. | SUPPORTED |
 | [SEQREC1-H2](#seqrec1-h2): Seven updates are better than three by at least 10%. | NOT SUPPORTED |
 | [RSE2-H1](#rse2-h1): A new bit-packed search and a new evaluator solve more LogicCirc puzzles than the baseline. | NOT SUPPORTED |
@@ -383,24 +384,43 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 - **Limits:** Pools kept at most 8 candidates
 - **What would change this:** A rerun in which exact search wins at equal operations.
 
-### SCI1-DEV
+### SCI1-T1
 
 **Experiments the engine builds for itself find more physics laws than the ones it was given.**
 
 **Verdict: NOT SUPPORTED** (2026-12-16)
 
-- **Evidence against:** After fixing a flaw: 78.5% against 75.9% without measurement error (two laws), and 67.9% against 68.4% with a 1% error.
-- **Experiment:** SCI-1 (development)
-- **Compared with:** The given experiments
-- **Statistics:** 79 textbook laws, three seeds
-- **Plan published first?:** No, for this development result. A locked plan for the final test was published on 16 December.
-- **Evidence files:** [cain42-sci-1-physics-law-study](https://github.com/cainstudio/cain42-sci-1-physics-law-study/tree/e03edfe0533dd3251b68e059ed27795ca903414e)
+- **Evidence against:** 39.1% against 42.8%: 1 law up, 17 down, corrected p 0.0004. Building on its own inventions did not help either (-1.6 points [-2.9, -0.2], corrected p 0.13).
+- **Experiment:** SCI-1 final test
+- **Compared with:** The given experiments, with the same formula tries spent on search
+- **Statistics:** 58 laws collected by others and never practised on, ten seeds, 1% measurement error; intervals over laws; four planned tests, Holm-corrected
+- **Plan published first?:** Yes. The plan was published before the run (release plan-locked, e03edfe).
+- **Evidence files:** [cain42-sci-1-physics-law-study](https://github.com/cainstudio/cain42-sci-1-physics-law-study/tree/949dad8b98542c99afe1664e61dc50cfddca70c8)
 - **Check it:** `bash verify.sh`
-- **Checked by us:** Internal. Its files were not rechecked for this page.
+- **Checked by us:** Internal. Its checker was not rerun for this page. It recomputes every verdict and reruns one of the ten seeds.
 - **Checked by outsiders:** None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.
-- **Limits:** Known laws only; The final test has not been reported
-- **What would change this:** The locked final test.
-- **Replaces or replaced by:** Supersedes the first version (75.5% against 71.3%), which a flaw had inflated. Corrected 16 December 2026.
+- **Limits:** Known laws only; One way of building experiments; Claude wrote the building kit; Constants were treated as inputs the engine could set
+- **What would change this:** At least +3 points, with an interval above zero and corrected p below 0.05, on new laws.
+- **Replaces or replaced by:** Supersedes the development results (first 75.5% against 71.3%, inflated by a flaw; then 78.5% against 75.9% after the fix).
+
+### SCI1-T3
+
+**Learning from practice which experiments to try first finds more physics laws within 400 measurements than a random order.**
+
+**Verdict: SUPPORTED** (2026-12-16)
+
+- **Evidence for:** 34.7% against 25.9%: 16 laws up, 1 down, corrected p 0.0045.
+- **Evidence against:** The practice did not pay for itself: when random order also got its share of the practice measurements, the learned order was 3.8 points behind [-9.5, +1.0]. With 3,000 measurements the lead was 2.2 points.
+- **Experiment:** SCI-1 final test
+- **Compared with:** The same experiments in random order
+- **Statistics:** 58 laws collected by others and never practised on, ten seeds, 1% measurement error; intervals over laws; four planned tests, Holm-corrected
+- **Plan published first?:** Yes. The plan was published before the run (release plan-locked, e03edfe).
+- **Evidence files:** [cain42-sci-1-physics-law-study](https://github.com/cainstudio/cain42-sci-1-physics-law-study/tree/949dad8b98542c99afe1664e61dc50cfddca70c8)
+- **Check it:** `bash verify.sh`
+- **Checked by us:** Internal. Its checker was not rerun for this page. It recomputes every verdict and reruns one of the ten seeds.
+- **Checked by outsiders:** None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.
+- **Limits:** Known laws only; Practice cost not repaid over 58 laws; Claude wrote the experiments and the learning rule; Constants were treated as inputs the engine could set
+- **What would prove it wrong:** A gain under 3 points, or an interval reaching zero, on new laws.
 
 ### SEQREC1-H1
 
@@ -409,7 +429,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 **Verdict: SUPPORTED** (2026-12-16)
 
 - **Evidence for:** Net score 1,814 against 1,273 on 73,324 sequences; D7/D1 1.43
-- **Evidence against:** One update came after only 1/8 of practice, so timing may explain part of the gain. Other CAIN-42 studies (ASCENT-1, RECUR-8, HIERCOMP-1, HIERCOMP-2) found no benefit from extra rounds.
+- **Evidence against:** The best version still solved only 2.8% of the sequences. One update came after only 1/8 of practice, so timing may explain part of the gain. Other CAIN-42 studies (ASCENT-1, RECUR-8, HIERCOMP-1, HIERCOMP-2) found no benefit from extra rounds.
 - **Experiment:** SEQREC-1 (H1, H1b)
 - **Compared with:** One update, same steps
 - **Statistics:** 10 seeds, ratio 1.43 [1.37, 1.49]; against 1.4x the steps 1.28 [1.23, 1.33]; corrected p 0.018

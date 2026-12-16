@@ -49,7 +49,7 @@ What we found when we checked our own public record before redesigning the profi
 | [cain42-onjob-1-learning-study](https://github.com/cainstudio/cain42-onjob-1-learning-study) | `41aee07` | MIT | — | Yes |
 | [cain42-rse-2-logiccirc-study](https://github.com/cainstudio/cain42-rse-2-logiccirc-study) | `620d498` | MIT | Same commit | Yes |
 | [cain42-rsi-papers](https://github.com/cainstudio/cain42-rsi-papers) | `496201a` | Not recognized | Same commit | Yes |
-| [cain42-sci-1-physics-law-study](https://github.com/cainstudio/cain42-sci-1-physics-law-study) | `e03edfe` | MIT | — | Yes |
+| [cain42-sci-1-physics-law-study](https://github.com/cainstudio/cain42-sci-1-physics-law-study) | `949dad8` | MIT | Plan first | Yes |
 | [cain42-seqrec-1-self-training](https://github.com/cainstudio/cain42-seqrec-1-self-training) | `1610a29` | None shown | Plan first | Yes |
 | [cain42-superorganism-v10-equal-time-study](https://github.com/cainstudio/cain42-superorganism-v10-equal-time-study) | `9dd3bf9` | MIT | Same commit | — |
 | [cain42-superorganism-v11-unseen-test](https://github.com/cainstudio/cain42-superorganism-v11-unseen-test) | `13741d3` | MIT | Same commit | Yes |

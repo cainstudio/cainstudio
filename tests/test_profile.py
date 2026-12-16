@@ -20,6 +20,10 @@ class ProfileTest(unittest.TestCase):
         self.assertEqual(P.check_registry(self.d), [])
         self.assertEqual(P.check_pages(self.pages, self.d), [])
 
+    def test_core_claims_are_present(self):
+        ids = {c["claim_id"] for c in self.d["claims"]}
+        self.assertLessEqual({"NAME-AGI", "RSI-CENSUS"} | {f"COL-{n}" for n in range(1, 9)}, ids)
+
     def test_pages_match_registry(self):
         self.assertEqual(self.pages["CLAIMS.md"], B.claims_page(self.d))
         self.assertEqual(self.pages["RESEARCH_INDEX.md"], B.index_page(self.d))

@@ -23,7 +23,7 @@ CAIN-42 is an experimental research program by FIRME AI CORPORATION on recursive
 | **A. Research organism** | Chooses questions, writes plans, sets pass marks | Automatic: people and AI agents do most of it |
 | **B. Intelligence and discovery engine** | Searches for programs, learns, invents reusable parts | One always-on mind; each study is its own program |
 | **C. Collective organism** | Lets engines share and inherit checked finds | An established superorganism |
-| **D. Trust and execution fabric** | Permits or blocks actions, co-signs records | Evidence of intelligence or truth |
+| **D. Trust and execution fabric** | Designed to permit or block actions and co-sign records | Evidence of intelligence or truth |
 | **E. Scientific memory and evidence** | Keeps plans, data, failures and corrections | A list of successes only |
 
 ## Diagrams
@@ -58,7 +58,7 @@ flowchart TB
   R --> M
 ```
 
-### Trust fabric
+### Trust fabric (the design)
 ```mermaid
 flowchart LR
   A[AI agent] -->|tool call| G{MCPGate: authorized?}
