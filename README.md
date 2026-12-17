@@ -31,7 +31,7 @@ flowchart LR
 |---|---|---|
 | [Inheriting knowledge across generations](https://github.com/cainstudio/cain42-cie-1-inheritance-study) | +12.9 points, cost repaid | Only while the world stays the same |
 | [The whole loop in one small demo](https://github.com/cainstudio/cain42-unified-loop-demo) | 31.9% before, 66.9% after, same limit | Made-up puzzles. The whole did not beat its best part |
-| [An improver that improves itself](https://github.com/cainstudio/cain42-improver-1-self-improvement-test) | Test running | Not shown yet; early signs point to no |
+| [An improver that improves itself](https://github.com/cainstudio/cain42-improver-1-self-improvement-test) | Test running | Not shown yet. Early signs: better at improving solvers, not at improving improvers |
 
 **Products:** [CAIN Studio](https://cainstudio.online/) (platform; [try the local lab preview](https://github.com/cainstudio/cain-studio-lab)) · [MCPGate](https://mcpgate.online/) (enforcement) · [ClawX](https://clawx.click/evidence/) (agent interface and approvals; today mainly an evidence registry)
 
