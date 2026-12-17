@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/cain42-banner.svg" alt="CAIN-42, AGI–RSI Super Organism: an experimental research program by FIRME AI CORPORATION" width="100%"></p>
+<p align="center"><img src="assets/cain42-platform-banner.svg" alt="CAIN-42: building the infrastructure for general intelligence. AGI research and development platform by FIRME AI CORPORATION" width="100%"></p>
 
 <p align="center">
 <img alt="AGI: not established" src="https://img.shields.io/badge/AGI-NOT_ESTABLISHED-6b7280">
@@ -6,11 +6,39 @@
 <img alt="Level E: not established" src="https://img.shields.io/badge/LEVEL_E-NOT_ESTABLISHED-6b7280">
 </p>
 
-**CAIN-42 is an AGI research and development platform:** an evidence-producing platform for building, evaluating, and advancing general intelligence and recursive self-improvement (RSI). It is pursuing AGI and has not achieved it.
+**CAIN-42 is an AGI research and development platform:** for building, testing and advancing general intelligence and recursive self-improvement (RSI). It is pursuing AGI and has not achieved it.
 
-- **Where it stands:** [five milestones and their state today](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/PLATFORM.md), and [a ledger of 20 general abilities](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md). Seven are demonstrated, all in narrow settings.
-- **How it is built:** research engines at the core, CAIN Studio as the platform, MCPGate and ClawX as the trust layer.
+| In 30 seconds | |
+|---|---|
+| **What is it?** | One platform to develop intelligent systems, test whether they really improved, and control what they may do |
+| **Why does it matter?** | AI teams often cannot tell real improvement from more compute or luck, or prove what their agents were allowed to do |
+| **What makes it different?** | Learning, inheritance, fair testing and controlled execution in one design, with failures published beside gains |
+| **What exists today?** | Research engines, public experiments, [a live decision service](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/DEMOS.md#1-ask-the-live-decision-service), and [demos you can run](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/DEMOS.md) |
+| **Where is it going?** | [Seven measurable milestones in 12 months](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/MILESTONES.md), then a platform that AI teams pay for |
 
+### [Investors and reviewers: start here](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW)
+**[Run the demos](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/DEMOS.md) · [Business case](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/BUSINESS_CASE.md) · [12-month milestones](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/MILESTONES.md) · [Architecture](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/ARCHITECTURE.md) · [Our own audit](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT.md)**
+
+```mermaid
+flowchart LR
+  R["Research engines<br/>search, learn, invent"] --> T["Fair tests<br/>equal compute"] --> N["Inherit what passes"] --> R
+  S["CAIN Studio<br/>the platform"] --- R
+  M["MCPGate and ClawX<br/>permission and approval"] -.-> R
+  T --> E["Evidence<br/>anyone can check"]
+```
+
+| Research highlight | Result | The catch |
+|---|---|---|
+| [Inheriting knowledge across generations](https://github.com/cainstudio/cain42-cie-1-inheritance-study) | +12.9 points, cost repaid | Only while the world stays the same |
+| [The whole loop in one small demo](https://github.com/cainstudio/cain42-unified-loop-demo) | 31.9% before, 66.9% after, same limit | Made-up puzzles. The whole did not beat its best part |
+| [An improver that improves itself](https://github.com/cainstudio/cain42-improver-1-self-improvement-test) | Test running | Not shown yet; early signs point to no |
+
+**Products:** [CAIN Studio](https://cainstudio.online/) (platform; [try the local lab preview](https://github.com/cainstudio/cain-studio-lab)) · [MCPGate](https://mcpgate.online/) (enforcement) · [ClawX](https://clawx.click/evidence/) (agent interface and approvals; today mainly an evidence registry)
+
+<br>
+
+### The science in short
+- **Where it stands:** [five scientific and commercial goals and their state](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/PLATFORM.md), and [a ledger of 20 general abilities](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md). Seven are demonstrated, all in narrow settings.
 - **What it is trying to become:** many research engines that share verified discoveries and improve together, a "superorganism".
 - **What it has shown:** in our own tests, engines that learn from their own finds solve more tasks than the same engines without that learning. Whether that repays the compute spent learning depends on the setting: it did in three studies and did not in four ([section 9](#9-what-is-holding-it-back)).
 - **What is unproven:** gains that keep compounding, general intelligence, and the superorganism itself.
@@ -228,6 +256,9 @@ The [README there](https://github.com/cainstudio/cain42-mert-3-feedback-study#ch
 
 | Repository | Use it for |
 |---|---|
+| [Investor and technology overview](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW) | What exists, the evidence, business case and milestones |
+| [Unified loop demo](https://github.com/cainstudio/cain42-unified-loop-demo) | Watching the whole loop work in a minute |
+| [CAIN Studio Lab](https://github.com/cainstudio/cain-studio-lab) | Running your own fair experiment |
 | [Research headquarters](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14) | Current conclusions, failures, corrections and checkers |
 | [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superorganism) | Architecture and the census of RSI studies |
 | [Reproduction kit](https://github.com/cainstudio/cain-43-independent-reproduction) | Rerunning the frozen KSR-81R engine |
