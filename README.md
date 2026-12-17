@@ -19,6 +19,17 @@
 ### [Investors and reviewers: start here](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW)
 **[Run the demos](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/DEMOS.md) · [Business case](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/BUSINESS_CASE.md) · [12-month milestones](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/MILESTONES.md) · [Architecture](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/ARCHITECTURE.md) · [Our own audit](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT.md)**
 
+### [RSI evidence atlas: start here](https://github.com/cainstudio/cain42-rsi-evidence-atlas)
+Every CAIN-42 RSI claim (756, from 954 public repositories) in one registry, each linked to its source and commit and placed in one of 7 classes ([atlas v1.0.0](https://github.com/cainstudio/cain42-rsi-evidence-atlas/releases/tag/v1.0.0)).
+
+| | |
+|---|---|
+| Verified bounded RSI | **none** |
+| Partially verified | 5 (strongest: [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test), an evolved improver better at improving solvers, +4.4 points; not self-caused and not repeated) |
+| Failed or contradicted | 183, all kept (latest: [GENESIS-INF-1](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/blob/f886221f08445a07a221d2654d826ab9ae6da0fe/inf1/RESULTS.md), no gate passed; three scoring paths agree) |
+| Outside verification | Darla Brown: signed reproduction of the frozen KSR-81R engine (14/14 main checks) · Amanda: signed paid offline review (165 checks, 100 repositories) · no independent scientific replication of an RSI result yet |
+| Check it yourself | `python3 -I tools/check_atlas.py`, then reproduce IMPROVER-1 with `./verify.sh rerun 5001` ([guide](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/SCIENTIST_REPRODUCTION_GUIDE.md)) |
+
 ![Diagram: research engines feed fair tests, what passes is inherited and feeds the engines. Supported by CAIN Studio, MCPGate, ClawX and public evidence](assets/cain42-platform-diagram.svg)
 
 | Research highlight | Result | The catch |
