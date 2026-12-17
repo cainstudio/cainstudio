@@ -9,7 +9,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 
 | SUPPORTED | PARTIALLY SUPPORTED | NOT SUPPORTED | INCONCLUSIVE | BLOCKED | NOT TESTED |
 |---:|---:|---:|---:|---:|---:|
-| 10 | 12 | 19 | 0 | 0 | 4 |
+| 10 | 12 | 20 | 0 | 0 | 3 |
 
 ## RSI
 
@@ -43,7 +43,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 | [CHOOSER-1](#chooser-1): Learning which gates are common helps pick the right circuit on unfamiliar puzzle families. | NOT SUPPORTED |
 | [CIE1-T1](#cie1-t1): While its world stays the same, an engine that inherits what earlier generations found solves more new tasks than the same engine starting fresh, and repays its cost. | SUPPORTED |
 | [CIE1-T9](#cie1-t9): Inheriting how far each learning method was trusted makes the next generation learn better. | NOT SUPPORTED |
-| [IMPROVER1](#improver1): From the same start and at equal compute, an improver that improved itself makes better improvers than the original. | NOT TESTED |
+| [IMPROVER1](#improver1): From the same start and at equal compute, an improver that improved itself makes better improvers than the original. | NOT SUPPORTED |
 | [PROOFOPT1-T1](#proofopt1-t1): Five generations of practice help it simplify unfamiliar formulas better than blind search. | NOT SUPPORTED |
 | [SEQREC2-T1T2](#seqrec2-t1t2): Repetition itself helps, beyond the timing of a single update. | NOT TESTED |
 | [PROOF1](#proof1): Facts invented by the engine let Lean prove more conjectures. | NOT TESTED |
@@ -582,18 +582,20 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 
 **From the same start and at equal compute, an improver that improved itself makes better improvers than the original.**
 
-**Verdict: NOT TESTED** (2026-12-17)
+**Verdict: NOT SUPPORTED** (2026-12-17)
 
+- **Evidence for:** +0.9992 points [+0.27, +1.70] in our scoring and +1.31 [+0.51, +2.12] in the independent one. The evolved improver was also better at improving solvers: +4.4 and +5.1 points, and +4.2 and +4.1 on sealed kinds (both supported).
+- **Evidence against:** The pass mark was 1.0 in both scorings, so it narrowly failed. An improver upgraded by the original did as well or slightly better (-0.7 and -0.5), and so did the original given all the compute (-0.2 and +0.2).
 - **Experiment:** IMPROVER-1
 - **Compared with:** The original improver; also the original doing every upgrade
-- **Statistics:** Planned: 24 lineages, two separate scorings
+- **Statistics:** 24 lineages, corrected p 0.013 and 0.004; bar 1 point in both scorings
 - **Plan published first?:** Yes. Plan and code published at 01:53 UTC on 17 December, before the first final run.
-- **Evidence files:** [cain42-improver-1-self-improvement-test](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/47b0169a8cf665d26926dda14c40a78b3ccee483)
-- **Check it:** None yet
-- **Checked by us:** Not tested. Final runs are under way.
+- **Evidence files:** [cain42-improver-1-self-improvement-test](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/e3a298f2c0ca1c85c83fdb3740bd4047d5261433)
+- **Check it:** `./verify.sh`
+- **Checked by us:** Internal. Scored twice by separate programs, both locked by hash before opening. Both scorings are by sessions of the same AI model.
 - **Checked by outsiders:** None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.
-- **Limits:** The original is a weak hill climber with a known flaw
-- **What would change this:** The evolved improver doing no better than the original.
+- **Limits:** Small made-up worlds; The original is a weak hill climber with a known flaw; Effects under about 1.6 points can be missed
+- **What would change this:** A fresh run above the 1-point bar in both scorings, and above an improver upgraded by the original.
 
 ### PROOFOPT1-T1
 
