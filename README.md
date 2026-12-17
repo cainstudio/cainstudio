@@ -19,18 +19,13 @@
 ### [Investors and reviewers: start here](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW)
 **[Run the demos](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/DEMOS.md) · [Business case](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/BUSINESS_CASE.md) · [12-month milestones](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/MILESTONES.md) · [Architecture](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/ARCHITECTURE.md) · [Our own audit](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT.md)**
 
-```mermaid
-flowchart LR
-  R["Research engines<br/>search, learn, invent"] --> T["Fair tests<br/>equal compute"] --> N["Inherit what passes"] --> R
-  S["CAIN Studio<br/>the platform"] --- R
-  M["MCPGate and ClawX<br/>permission and approval"] -.-> R
-  T --> E["Evidence<br/>anyone can check"]
-```
+![Diagram: research engines feed fair tests, what passes is inherited and feeds the engines. Supported by CAIN Studio, MCPGate, ClawX and public evidence](assets/cain42-platform-diagram.svg)
 
 | Research highlight | Result | The catch |
 |---|---|---|
 | [Inheriting knowledge across generations](https://github.com/cainstudio/cain42-cie-1-inheritance-study) | +12.9 points, cost repaid | Only while the world stays the same |
 | [The whole loop in one small demo](https://github.com/cainstudio/cain42-unified-loop-demo) | 31.9% before, 66.9% after, same limit | Made-up puzzles. The whole did not beat its best part |
+| [Generations compared on two axes](https://cainstudio.github.io/CAIN42-GENERATIONAL-RSI/) | Solving: 13.1% to 30.4% in eight generations | Growth slowed. Improving: not measured yet |
 | [An improver that improves itself](https://github.com/cainstudio/cain42-improver-1-self-improvement-test) | Test running | Not shown yet. Early signs: better at improving solvers, not at improving improvers |
 
 **Products:** [CAIN Studio](https://cainstudio.online/) (platform; [try the local lab preview](https://github.com/cainstudio/cain-studio-lab)) · [MCPGate](https://mcpgate.online/) (enforcement) · [ClawX](https://clawx.click/evidence/) (agent interface and approvals; today mainly an evidence registry)
