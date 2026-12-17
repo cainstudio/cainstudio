@@ -20,7 +20,7 @@
 **[Run the demos](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/DEMOS.md) · [Business case](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/BUSINESS_CASE.md) · [12-month milestones](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/MILESTONES.md) · [Architecture](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/ARCHITECTURE.md) · [Our own audit](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT.md)**
 
 ### [RSI evidence atlas: start here](https://github.com/cainstudio/cain42-rsi-evidence-atlas)
-Every CAIN-42 RSI claim (756, from 954 public repositories) in one registry, each linked to its source and commit and placed in one of 7 classes ([atlas v1.0.0](https://github.com/cainstudio/cain42-rsi-evidence-atlas/releases/tag/v1.0.0)).
+Every CAIN-42 RSI claim (757, from 954 public repositories) in one registry, each linked to its source and commit and placed in one of 7 classes ([atlas v1.0.1](https://github.com/cainstudio/cain42-rsi-evidence-atlas/releases/tag/v1.0.1)).
 
 | | |
 |---|---|
