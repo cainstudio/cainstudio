@@ -9,7 +9,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 
 | SUPPORTED | PARTIALLY SUPPORTED | NOT SUPPORTED | INCONCLUSIVE | BLOCKED | NOT TESTED |
 |---:|---:|---:|---:|---:|---:|
-| 9 | 12 | 17 | 0 | 0 | 3 |
+| 10 | 12 | 19 | 0 | 0 | 4 |
 
 ## RSI
 
@@ -41,6 +41,10 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 | [RSE2-FU1](#rse2-fu1): At RSE-2's budget the right circuit is mostly never found; with ten times the budget it is mostly found and then not chosen. | PARTIALLY SUPPORTED |
 | [RSE2-FU2](#rse2-fu2): Asking for the rows on which small circuits disagree most beats random rows. | PARTIALLY SUPPORTED |
 | [CHOOSER-1](#chooser-1): Learning which gates are common helps pick the right circuit on unfamiliar puzzle families. | NOT SUPPORTED |
+| [CIE1-T1](#cie1-t1): While its world stays the same, an engine that inherits what earlier generations found solves more new tasks than the same engine starting fresh, and repays its cost. | SUPPORTED |
+| [CIE1-T9](#cie1-t9): Inheriting how far each learning method was trusted makes the next generation learn better. | NOT SUPPORTED |
+| [IMPROVER1](#improver1): From the same start and at equal compute, an improver that improved itself makes better improvers than the original. | NOT TESTED |
+| [PROOFOPT1-T1](#proofopt1-t1): Five generations of practice help it simplify unfamiliar formulas better than blind search. | NOT SUPPORTED |
 | [SEQREC2-T1T2](#seqrec2-t1t2): Repetition itself helps, beyond the timing of a single update. | NOT TESTED |
 | [PROOF1](#proof1): Facts invented by the engine let Lean prove more conjectures. | NOT TESTED |
 
@@ -535,6 +539,79 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 - **Checked by outsiders:** None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.
 - **Limits:** Development only; Only one kind of learning tested
 - **What would change this:** A planned test on unfamiliar families in which learning helps.
+
+### CIE1-T1
+
+**While its world stays the same, an engine that inherits what earlier generations found solves more new tasks than the same engine starting fresh, and repays its cost.**
+
+**Verdict: SUPPORTED** (2026-12-17)
+
+- **Evidence for:** +12.9 points [+11.6, +14.3], better in 48 of 48 lineages. At equal total work it beat never learning by 18.9 [+17.4, +20.4]. In a domain it had never run on: +14.8 [+12.7, +17.2].
+- **Evidence against:** With one block changing each generation the advantage was gone by generation 5. When every block changed, inheriting hurt. Where tasks share nothing it did 2.9 points worse than never learning.
+- **Experiment:** CIE-1 (T1, T3, T4)
+- **Compared with:** Same engine inheriting nothing; never learning at equal total work
+- **Statistics:** 48 lineages, corrected p 0.0006; bar 3 points
+- **Plan published first?:** Yes. Plan and code published at 20:05 UTC on 16 December, before the final run.
+- **Evidence files:** [cain42-cie-1-inheritance-study](https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660)
+- **Check it:** `./verify.sh`
+- **Checked by us:** Internal. Its own verifier passed before release, a second scorer agreed on all 13 verdicts, and a fresh clone matches by hash.
+- **Checked by outsiders:** None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.
+- **Limits:** Small puzzle worlds built from repeated blocks, which favours this engine; Joining repeated steps is a known method; Not evidence of recursive self-improvement
+- **What would prove it wrong:** Fresh unchanging worlds in which the inheriting engine does not beat the same engine starting fresh.
+
+### CIE1-T9
+
+**Inheriting how far each learning method was trusted makes the next generation learn better.**
+
+**Verdict: NOT SUPPORTED** (2026-12-17)
+
+- **Evidence for:** +0.28 points [-0.06, +0.62].
+- **Evidence against:** Below the bar of 1 point, and the interval includes zero.
+- **Experiment:** CIE-1 (T9)
+- **Compared with:** Same engine, starting its trust afresh each generation
+- **Statistics:** 48 lineages, corrected p 0.18; bar 1 point
+- **Plan published first?:** Yes. Plan and code published at 20:05 UTC on 16 December, before the final run.
+- **Evidence files:** [cain42-cie-1-inheritance-study](https://github.com/cainstudio/cain42-cie-1-inheritance-study/tree/9c325586505c6f3e0a73f303c389846ba9795660)
+- **Check it:** `./verify.sh`
+- **Checked by us:** Internal. Its own verifier passed before release, a second scorer agreed on all 13 verdicts, and a fresh clone matches by hash.
+- **Checked by outsiders:** None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.
+- **Limits:** Covers one thing only: trust in learning methods; Not a matched test of an earlier and a later improver
+- **What would change this:** A fresh run above the 1-point bar.
+
+### IMPROVER1
+
+**From the same start and at equal compute, an improver that improved itself makes better improvers than the original.**
+
+**Verdict: NOT TESTED** (2026-12-17)
+
+- **Experiment:** IMPROVER-1
+- **Compared with:** The original improver; also the original doing every upgrade
+- **Statistics:** Planned: 24 lineages, two separate scorings
+- **Plan published first?:** Yes. Plan and code published at 01:53 UTC on 17 December, before the first final run.
+- **Evidence files:** [cain42-improver-1-self-improvement-test](https://github.com/cainstudio/cain42-improver-1-self-improvement-test/tree/47b0169a8cf665d26926dda14c40a78b3ccee483)
+- **Check it:** None yet
+- **Checked by us:** Not tested. Final runs are under way.
+- **Checked by outsiders:** None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.
+- **Limits:** The original is a weak hill climber with a known flaw
+- **What would change this:** The evolved improver doing no better than the original.
+
+### PROOFOPT1-T1
+
+**Five generations of practice help it simplify unfamiliar formulas better than blind search.**
+
+**Verdict: NOT SUPPORTED** (2026-12-16)
+
+- **Evidence against:** It did worse: 87.9% against 92.9% for blind search with the same work. Repeating the cycle added 0.28 points.
+- **Experiment:** PROOFOPT-1
+- **Compared with:** Blind search with the same work
+- **Statistics:** 0 of 6 planned tests supported; bar 3 points
+- **Plan published first?:** Yes.
+- **Evidence files:** [cain42-proofopt-1-practice-study](https://github.com/cainstudio/cain42-proofopt-1-practice-study/tree/80a8d0fcb7c65c6f199d3836f27443dce2f0e651)
+- **Check it:** See the repository README
+- **Checked by us:** Internal.
+- **Checked by outsiders:** None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.
+- **Limits:** One type of formula; GAMBA, the strongest outside tool, was not run
+- **What would change this:** A fresh run in which practice beats blind search at equal work.
 
 ### SEQREC2-T1T2
 
