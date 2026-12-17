@@ -6,10 +6,13 @@
 <img alt="Level E: not established" src="https://img.shields.io/badge/LEVEL_E-NOT_ESTABLISHED-6b7280">
 </p>
 
-**CAIN-42 is an experimental research program on recursive self-improvement (RSI):** whether a computer system can get better at getting better.
+**CAIN-42 is an AGI research and development platform:** an evidence-producing platform for building, evaluating, and advancing general intelligence and recursive self-improvement (RSI). It is pursuing AGI and has not achieved it.
+
+- **Where it stands:** [five milestones and their state today](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/PLATFORM.md), and [a ledger of 20 general abilities](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md). Seven are demonstrated, all in narrow settings.
+- **How it is built:** research engines at the core, CAIN Studio as the platform, MCPGate and ClawX as the trust layer.
 
 - **What it is trying to become:** many research engines that share verified discoveries and improve together, a "superorganism".
-- **What it has shown:** in our own tests, engines that learn from their own finds solve more tasks than the same engines without that learning. Whether that repays the compute spent learning depends on the setting: it did in two studies and did not in three ([section 9](#9-what-is-holding-it-back)).
+- **What it has shown:** in our own tests, engines that learn from their own finds solve more tasks than the same engines without that learning. Whether that repays the compute spent learning depends on the setting: it did in three studies and did not in four ([section 9](#9-what-is-holding-it-back)).
 - **What is unproven:** gains that keep compounding, general intelligence, and the superorganism itself.
 - **How to check:** [rerun a result in seconds](#13-check-a-result-yourself), or read [every claim with the evidence against it](CLAIMS.md).
 
@@ -24,7 +27,7 @@ CAIN-42 builds systems that search for programs, learn from what they find and p
 
 | Question | Answer today |
 |---|---|
-| Is it general intelligence? | Not established. It solved 2 of 400 and 0 of 120 public reasoning puzzles ([audit](CLAIMS.md#name-agi)) |
+| Is it general intelligence? | Not established. Its best engine solved 10 of 400 and 0 of 120 public reasoning puzzles ([ledger](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md#outside-tests-run-with-no-language-model), [audit](CLAIMS.md#name-agi)) |
 | Is it recursive self-improvement? | Experimental. None of our 452 study entries counted as verified RSI, and 4 as partly verified ([census](CLAIMS.md#rsi-census)) |
 | Do its gains keep compounding? | Not shown. They level off after a few rounds ([V12](CLAIMS.md#v12-p2)) |
 | Is the superorganism real? | Not established. Parts of it work in small puzzles we built ([section 11](#11-collective-intelligence-and-shared-memory)) |

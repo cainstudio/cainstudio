@@ -3,7 +3,7 @@
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
 ## In one paragraph
-CAIN-42 is an experimental research program by FIRME AI CORPORATION on recursive self-improvement. Its engines search for programs, learn from what they find and pass it on. Its long-term goal is a "superorganism": many engines that share checked discoveries and improve together. The goal has not been reached.
+CAIN-42 is an AGI research and development platform by FIRME AI CORPORATION: an evidence-producing platform for building, evaluating, and advancing general intelligence and recursive self-improvement. It is pursuing AGI and has not achieved it. Its engines search for programs, learn from what they find and pass it on. Its long-term goal is a "superorganism": many engines that share checked discoveries and improve together. The goal has not been reached.
 
 ## Words we use carefully
 
