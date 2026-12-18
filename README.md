@@ -5,7 +5,7 @@
 <img alt="RSI: experimental" src="https://img.shields.io/badge/RSI-EXPERIMENTAL-b45309">
 <img alt="Second-order RSI: not established" src="https://img.shields.io/badge/SECOND_ORDER_RSI-NOT_ESTABLISHED-6b7280">
 <img alt="Level E: not established" src="https://img.shields.io/badge/LEVEL_E-NOT_ESTABLISHED-6b7280">
-<img alt="Independent scientific replication: 0" src="https://img.shields.io/badge/INDEPENDENT_SCIENTIFIC_REPLICATION-0-6b7280">
+<img alt="Independent scientific replication: NOT OBTAINED" src="https://img.shields.io/badge/INDEPENDENT_SCIENTIFIC_REPLICATION-NOT_OBTAINED-6b7280">
 </p>
 
 # CAIN-42: Governed AI Research and Experimental Recursive Self-Improvement System
@@ -24,13 +24,13 @@ publicly reproducible evidence. It is pursuing recursive self-improvement (RSI) 
 | **4. Where is the strongest evidence?** | The [RSI evidence atlas](https://github.com/cainstudio/cain42-rsi-evidence-atlas): every claim linked to source + commit, with raw results, verifiers, and corrections. |
 | **5. How can an outsider reproduce or challenge it?** | [Reproduce a result](#13-check-a-result-yourself), or read [every claim with the evidence against it](CLAIMS.md) and [report a disagreement](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/INDEPENDENT_RESEARCHER_START_HERE.md). |
 
-> **Navigation** — [START HERE](#start-here) · [Research program](#7-main-research-repositories) ·
+> **Navigation** — [START HERE](#1-identity-and-mission) · [Research program](#14-main-research-repositories) ·
 > [RSI evidence](https://github.com/cainstudio/cain42-rsi-evidence-atlas) ·
 > [Reproducibility](#13-check-a-result-yourself) ·
 > [Open source](#14-main-research-repositories) ·
 > [Benchmarks](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/index.md) ·
 > [Independent replication](https://github.com/cainstudio/cain-43-independent-reproduction) ·
-> [Security and governance](#5-five-layers) · [Roadmap](#18-open-problems-and-next-milestones)
+> [Security and governance](#12-trust-and-safe-execution) · [Roadmap](#18-open-problems-and-next-milestones)
 
 | In 30 seconds | |
 |---|---|
