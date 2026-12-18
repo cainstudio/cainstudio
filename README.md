@@ -30,7 +30,7 @@
 | Multi-generational compounding | **NOT ESTABLISHED** |
 | Independent scientific replication of an RSI result | **None yet**, open to anyone |
 
-Kinds of evidence, never mixed: engineering (exists) · development pilot (not run at full scale) · confirmatory results (none) · outside reproduction of RSI-X (none) · independent scientific replication (none yet). Check it yourself: `git clone -b rsi-x-full-scale https://github.com/cainstudio/cain43-rsi-improver-001 && cd cain43-rsi-improver-001 && python3 -I tools/verify_rsi_evidence.py --expect-commit <commit from this page>`.
+Kinds of evidence, never mixed: engineering (exists) · development pilot (not run at full scale) · confirmatory results (none) · outside reproduction of RSI-X (none) · independent scientific replication (none yet). Check it yourself: `git clone -b rsi-x-full-scale https://github.com/cainstudio/cain43-rsi-improver-001 && cd cain43-rsi-improver-001 && python3 -I tools/verify_rsi_evidence.py --expect-commit <commit from this page>`. Stronger: run a verifier copy you trust against the clone (`python3 -I /path/to/your/copy/verify_rsi_evidence.py --root <clone> --expect-commit <sha>`); the package's own copy could have been replaced. Current branch head: [`ee0078d`](https://github.com/cainstudio/cain43-rsi-improver-001/commit/ee0078d3c538d079d0f35ac64b509bed106720c6).
 
 ## START HERE — INDEPENDENT VERIFICATION OF CAIN
 
