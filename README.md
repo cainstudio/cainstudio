@@ -1,12 +1,28 @@
-<p align="center"><img src="assets/cain42-platform-banner.svg" alt="CAIN-42: building the infrastructure for general intelligence. AGI research and development platform by FIRME AI CORPORATION" width="100%"></p>
+<p align="center"><img src="assets/cain42-platform-banner.svg" alt="CAIN-42: Governed AI Research and Experimental Recursive Self-Improvement System, by FIRME AI CORPORATION" width="100%"></p>
 
 <p align="center">
 <img alt="AGI: not established" src="https://img.shields.io/badge/AGI-NOT_ESTABLISHED-6b7280">
 <img alt="RSI: experimental" src="https://img.shields.io/badge/RSI-EXPERIMENTAL-b45309">
+<img alt="Second-order RSI: not established" src="https://img.shields.io/badge/SECOND_ORDER_RSI-NOT_ESTABLISHED-6b7280">
 <img alt="Level E: not established" src="https://img.shields.io/badge/LEVEL_E-NOT_ESTABLISHED-6b7280">
+<img alt="Independent replication: not obtained" src="https://img.shields.io/badge/INDEPENDENT_REPLICATION-NOT_OBTAINED-6b7280">
 </p>
 
-**CAIN-42 is an AGI research and development platform:** for building, testing and advancing general intelligence and recursive self-improvement (RSI). It is pursuing AGI and has not achieved it.
+# CAIN-42: Governed AI Research and Experimental Recursive Self-Improvement System
+
+**CAIN-42 is a governed AI research system** for discovering useful computational
+improvements, testing whether they really improve, improving the process that discovers
+them, transferring and inheriting those improvements across generations, and producing
+publicly reproducible evidence. It is pursuing recursive self-improvement (RSI) and has
+**not** established it.
+
+> **Navigation** — [START HERE](#start-here) · [Research program](#7-main-research-repositories) ·
+> [RSI evidence](https://github.com/cainstudio/cain42-rsi-evidence-atlas) ·
+> [Reproducibility](#13-check-a-result-yourself) ·
+> [Open source](#14-main-research-repositories) ·
+> [Benchmarks](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/index.md) ·
+> [Independent replication](https://github.com/cainstudio/cain-43-independent-reproduction) ·
+> [Security and governance](#5-five-layers) · [Roadmap](#18-open-problems-and-next-milestones)
 
 | In 30 seconds | |
 |---|---|
@@ -58,7 +74,23 @@ Every CAIN-42 RSI claim (757, from 954 public repositories) in one registry, eac
 ## 1. Identity and mission
 CAIN-42 builds systems that search for programs, learn from what they find and pass it on. It then tests whether that really helped, against fair rivals, and publishes the answer either way.
 
-"AGI–RSI Super Organism" is the name of the goal, not a measured ability. [Our own audit of the name](https://github.com/cainstudio/cain-42-agi-rsi-claim-audit) found that the evidence does not support it as a claim. [More on the identity](docs/IDENTITY.md).
+The public identity is **CAIN-42: Governed AI Research and Experimental Recursive
+Self-Improvement System**. Four words are load-bearing:
+
+- **Governed** — changes run through an approval gate (MCPGate); agents propose, humans
+  decide, the system enforces. No unauthorized execution.
+- **AI Research** — the primary output is a public, inspectable research record, not a
+  product claim.
+- **Experimental** — RSI is the hypothesis under test, not a demonstrated ability.
+- **Recursive Self-Improvement System** — the object of study: can the system improve
+  the process that improves itself? This is not established.
+
+Open-source and proprietary are separated: public research evidence, benchmarks,
+verifiers, and the released engine scope are open; product code for MCPGate and the
+trust fabric remains private, with their evidence and checkers public. See
+`IP_EXPOSURE_REVIEW.md` in the Phase 1 forensic inventory for the boundary.
+
+"AGI–RSI Super Organism" is the name of a goal, not a measured ability. [Our own audit of the name](https://github.com/cainstudio/cain-42-agi-rsi-claim-audit) found that the evidence does not support it as a claim. [More on the identity](docs/IDENTITY.md).
 
 ## 2. Where the science stands
 
