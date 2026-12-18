@@ -5,7 +5,7 @@
 <img alt="RSI: experimental" src="https://img.shields.io/badge/RSI-EXPERIMENTAL-b45309">
 <img alt="Second-order RSI: not established" src="https://img.shields.io/badge/SECOND_ORDER_RSI-NOT_ESTABLISHED-6b7280">
 <img alt="Level E: not established" src="https://img.shields.io/badge/LEVEL_E-NOT_ESTABLISHED-6b7280">
-<img alt="Independent replication: not obtained" src="https://img.shields.io/badge/INDEPENDENT_REPLICATION-NOT_OBTAINED-6b7280">
+<img alt="Independent scientific replication: 0" src="https://img.shields.io/badge/INDEPENDENT_SCIENTIFIC_REPLICATION-0-6b7280">
 </p>
 
 # CAIN-42: Governed AI Research and Experimental Recursive Self-Improvement System
@@ -15,6 +15,14 @@ improvements, testing whether they really improve, improving the process that di
 them, transferring and inheriting those improvements across generations, and producing
 publicly reproducible evidence. It is pursuing recursive self-improvement (RSI) and has
 **not** established it.
+
+| First questions | Answer |
+|---|---|
+| **1. What is CAIN-42?** | A governed AI research system that searches for useful programs, tests whether they really improved against fair rivals, and publishes the answer either way. |
+| **2. What has it demonstrated?** | Bounded first-order improvements in narrow synthetic task families (e.g. [Stream V2](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/reruns/stream-v2-2026-12-17/) +0.15 solve rate at 0.67× compute) and [one evolved improver](https://github.com/cainstudio/cain42-improver-1-self-improvement-test) that improved solvers (+4.4) but did not demonstrate it improved itself. |
+| **3. What has it not demonstrated?** | Recursive self-improvement, second-order RSI, compounding gains, transfer beyond narrow domains, or AGI. All status labels below reflect this. |
+| **4. Where is the strongest evidence?** | The [RSI evidence atlas](https://github.com/cainstudio/cain42-rsi-evidence-atlas): every claim linked to source + commit, with raw results, verifiers, and corrections. |
+| **5. How can an outsider reproduce or challenge it?** | [Reproduce a result](#13-check-a-result-yourself), or read [every claim with the evidence against it](CLAIMS.md) and [report a disagreement](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/INDEPENDENT_RESEARCHER_START_HERE.md). |
 
 > **Navigation** — [START HERE](#start-here) · [Research program](#7-main-research-repositories) ·
 > [RSI evidence](https://github.com/cainstudio/cain42-rsi-evidence-atlas) ·
