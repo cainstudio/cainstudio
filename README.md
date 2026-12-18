@@ -14,6 +14,8 @@
 
 **Question:** can CAIN's improver make itself better at producing improvements, then use that to improve again, across generations G0 → G5, under equal-compute controls, on held-out task families it never trained on? **Where it stands, 18 December 2026:** the machinery is built and tested. **No level of the six-level ladder has been tested yet.** **[RSI-X evidence index →](https://github.com/cainstudio/cain43-rsi-improver-001/blob/rsi-x-full-scale/RSI_X_EVIDENCE_INDEX.md)**
 
+**New development, 18 December 2026 — [LSD-ENGINE](https://github.com/cainstudio/cain42-lsd-large-scale-discovery) (development, not the RSI-X improver engine):** a sibling engine that breaks the small-program limit with a *measured* L1–L4 complexity ladder, a discovery memory, and a three-level improver, run under 6 causal arms (3 generations × 3 seeds). Result: **L1 solver improvement via learning is demonstrated** (library-enabled arms solve 0.52–0.57 of held-out tasks vs 0.00–0.14 without the library, at equal compute), while the **recursive improver does not improve capability over the frozen default** (L2+ NOT ESTABLISHED). [Full report](https://github.com/cainstudio/cain42-lsd-large-scale-discovery/blob/main/REPORT.md) · [atlas R-15](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/RSI_EVIDENCE_REGISTER.md).
+
 | Research claim | Current status |
 |---|---|
 | RSI-X engineering: improver, self-modification, promotion gate, generation snapshots and change records, capability metrics | Implemented ([source](https://github.com/cainstudio/cain43-rsi-improver-001/tree/rsi-x-full-scale/engine)) |
