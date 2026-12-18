@@ -5,32 +5,9 @@
 <img alt="RSI: experimental" src="https://img.shields.io/badge/RSI-EXPERIMENTAL-b45309">
 <img alt="Second-order RSI: not established" src="https://img.shields.io/badge/SECOND_ORDER_RSI-NOT_ESTABLISHED-6b7280">
 <img alt="Level E: not established" src="https://img.shields.io/badge/LEVEL_E-NOT_ESTABLISHED-6b7280">
-<img alt="Independent scientific replication: NOT OBTAINED" src="https://img.shields.io/badge/INDEPENDENT_SCIENTIFIC_REPLICATION-NOT_OBTAINED-6b7280">
 </p>
 
-# CAIN-42: Governed AI Research and Experimental Recursive Self-Improvement System
-
-**CAIN-42 is a governed AI research system** for discovering useful computational
-improvements, testing whether they really improve, improving the process that discovers
-them, transferring and inheriting those improvements across generations, and producing
-publicly reproducible evidence. It is pursuing recursive self-improvement (RSI) and has
-**not** established it.
-
-| First questions | Answer |
-|---|---|
-| **1. What is CAIN-42?** | A governed AI research system that searches for useful programs, tests whether they really improved against fair rivals, and publishes the answer either way. |
-| **2. What has it demonstrated?** | Bounded first-order improvements in narrow synthetic task families (e.g. [Stream V2](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/reruns/stream-v2-2026-12-17/) +0.15 solve rate at 0.67× compute) and [one evolved improver](https://github.com/cainstudio/cain42-improver-1-self-improvement-test) that improved solvers (+4.4) but did not demonstrate it improved itself. |
-| **3. What has it not demonstrated?** | Recursive self-improvement, second-order RSI, compounding gains, transfer beyond narrow domains, or AGI. All status labels below reflect this. |
-| **4. Where is the strongest evidence?** | The [RSI evidence atlas](https://github.com/cainstudio/cain42-rsi-evidence-atlas): every claim linked to source + commit, with raw results, verifiers, and corrections. |
-| **5. How can an outsider reproduce or challenge it?** | [Reproduce a result](#13-check-a-result-yourself), or read [every claim with the evidence against it](CLAIMS.md) and [report a disagreement](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/INDEPENDENT_RESEARCHER_START_HERE.md). |
-
-> **Navigation** — [START HERE](#1-identity-and-mission) · [Research program](#14-main-research-repositories) ·
-> [RSI evidence](https://github.com/cainstudio/cain42-rsi-evidence-atlas) ·
-> [Reproducibility](#13-check-a-result-yourself) ·
-> [Open source](#14-main-research-repositories) ·
-> [Benchmarks](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/index.md) ·
-> [Independent replication](https://github.com/cainstudio/cain-43-independent-reproduction) ·
-> [Security and governance](#12-trust-and-safe-execution) · [Roadmap](#18-open-problems-and-next-milestones)
+**CAIN-42 is a governed AI research system and an experimental recursive self-improvement (RSI) program:** it builds systems that search for programs, tests whether they really improved, and publishes the answer either way. It is pursuing RSI and has not achieved it.
 
 | In 30 seconds | |
 |---|---|
@@ -44,7 +21,7 @@ publicly reproducible evidence. It is pursuing recursive self-improvement (RSI) 
 **[Run the demos](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/DEMOS.md) · [Business case](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/BUSINESS_CASE.md) · [12-month milestones](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/MILESTONES.md) · [Architecture](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/ARCHITECTURE.md) · [Our own audit](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT.md)**
 
 ### [RSI evidence atlas: start here](https://github.com/cainstudio/cain42-rsi-evidence-atlas)
-Every CAIN-42 RSI claim (757, from 954 public repositories) in one registry, each linked to its source and commit and placed in one of 7 classes (atlas v1.3.0, 17 Dec 2026).
+Every CAIN-42 RSI claim (814, from 956 public repositories) in one registry, each linked to its source and commit and placed in one of 7 classes (atlas v1.3.0, 17 Dec 2026). 57 of the 814 remain unclassified (a ledger defect under correction).
 
 **New (v1.3.0):** [RSI evidence dashboard](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/RSI_EVIDENCE_DASHBOARD.md) · [Start here: independent researcher guide](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/INDEPENDENT_RESEARCHER_START_HERE.md) · [Master evidence register](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/RSI_EVIDENCE_REGISTER.md) · [Research index](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/index.md) · [Corrections](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/SCIENTIFIC_CORRECTIONS.md)
 
@@ -53,7 +30,7 @@ Every CAIN-42 RSI claim (757, from 954 public repositories) in one registry, eac
 | Verified bounded RSI | **none** |
 | Partially verified | 2, after a blind second reading lowered three others ([why](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/SECOND_READING.md)). Strongest: [IMPROVER-1](https://github.com/cainstudio/cain42-improver-1-self-improvement-test), an evolved improver better at improving solvers, +4.4 points; not self-caused and not repeated |
 | Failed or contradicted | 184, all kept (latest: [GENESIS-INF-1](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY/blob/f886221f08445a07a221d2654d826ab9ae6da0fe/inf1/RESULTS.md), no gate passed; three scoring paths agree) |
-| Latest results | [KSR-147](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/KSR-147/): the R7 reliability method does not generalize (coverage 0.920 at ICC 0.5, bar 0.95); a methods correction, not RSI evidence. [SELFMOD-1](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/SELFMOD-1-RAW/): self-modification not established (+0.025, not significant); raw rows public. [Stream V2](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/reruns/stream-v2-2026-12-17/): +0.1500 solve rate (95% CI +0.1307 to +0.1693) at 0.6728× the human design's operations, re-run 90/90 identical; first-order only, same task families |
+| Latest results | [KSR-154](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/KSR-154/): second-order RSI not supported — a self-modified improver matched an original improver given the same edits. [KSR-153](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/KSR-153/): an engine rediscovers a reusable primitive, held-out solve 0.625 → 1.000 at ~11× less compute (human-placed composite). [KSR-151](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/KSR-151/): no estimator is both valid and powered at C≈100 clusters; the earlier "Bayesian valid" claim is retracted as a grid artifact. [Stream V2](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/research/reruns/stream-v2-2026-12-17/): +0.1500 solve rate (95% CI +0.1307 to +0.1693) at 0.6728× the human design's operations, re-run 90/90 identical; first-order only, same task families |
 | Outside verification | Darla Brown: signed reproduction of the frozen KSR-81R engine (14/14 main checks) · Amanda: signed paid offline review (165 checks, 100 repositories) · no independent scientific replication of an RSI result yet |
 | Check it yourself | `python3 -I tools/check_atlas.py`, then follow the [start-here guide](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/INDEPENDENT_RESEARCHER_START_HERE.md) or reproduce IMPROVER-1 with `./verify.sh rerun 5001` ([guide](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/SCIENTIST_REPRODUCTION_GUIDE.md)). Automated checks are written but not yet switched on ([ci/README.md](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/ci/README.md)) |
 
@@ -83,22 +60,13 @@ Every CAIN-42 RSI claim (757, from 954 public repositories) in one registry, eac
 CAIN-42 builds systems that search for programs, learn from what they find and pass it on. It then tests whether that really helped, against fair rivals, and publishes the answer either way.
 
 The public identity is **CAIN-42: Governed AI Research and Experimental Recursive
-Self-Improvement System**. Four words are load-bearing:
+Self-Improvement System** — "governed" because changes run through an approval gate,
+"experimental" because RSI is the hypothesis under test, not a demonstrated ability.
+Open-source and proprietary are separated: research evidence, benchmarks and verifiers
+are public; product code for MCPGate and the trust fabric is private, with its evidence
+and checkers public.
 
-- **Governed** — changes run through an approval gate (MCPGate); agents propose, humans
-  decide, the system enforces. No unauthorized execution.
-- **AI Research** — the primary output is a public, inspectable research record, not a
-  product claim.
-- **Experimental** — RSI is the hypothesis under test, not a demonstrated ability.
-- **Recursive Self-Improvement System** — the object of study: can the system improve
-  the process that improves itself? This is not established.
-
-Open-source and proprietary are separated: public research evidence, benchmarks,
-verifiers, and the released engine scope are open; product code for MCPGate and the
-trust fabric remains private, with their evidence and checkers public. See
-`IP_EXPOSURE_REVIEW.md` in the Phase 1 forensic inventory for the boundary.
-
-"AGI–RSI Super Organism" is the name of a goal, not a measured ability. [Our own audit of the name](https://github.com/cainstudio/cain-42-agi-rsi-claim-audit) found that the evidence does not support it as a claim. [More on the identity](docs/IDENTITY.md).
+"AGI–RSI Super Organism" is the name of the goal, not a measured ability. [Our own audit of the name](https://github.com/cainstudio/cain-42-agi-rsi-claim-audit) found that the evidence does not support it as a claim. [More on the identity](docs/IDENTITY.md).
 
 ## 2. Where the science stands
 
