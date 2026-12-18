@@ -10,6 +10,28 @@
 
 **CAIN-42 is a governed AI research system and an experimental recursive self-improvement (RSI) program:** it builds systems that search for programs, tests whether they really improved, and publishes the answer either way. It is pursuing RSI and has not achieved it.
 
+## RSI-X: CAN THE IMPROVER IMPROVE ITS OWN IMPROVEMENT? (current research priority)
+
+**Question:** can CAIN's improver make itself better at producing improvements, then use that to improve again, across generations G0 → G5, under equal-compute controls, on held-out task families it never trained on? **Where it stands, 18 December 2026:** the machinery is built and tested. **No level of the six-level ladder has been tested yet.** **[RSI-X evidence index →](https://github.com/cainstudio/cain43-rsi-improver-001/blob/rsi-x-full-scale/RSI_X_EVIDENCE_INDEX.md)**
+
+| Research claim | Current status |
+|---|---|
+| RSI-X engineering: improver, self-modification, promotion gate, generation snapshots and change records, capability metrics | Implemented ([source](https://github.com/cainstudio/cain43-rsi-improver-001/tree/rsi-x-full-scale/engine)) |
+| Campaign, export, metric and split-gate tests | 40/40, 10/10, 17/17, 22/22: rerun by two of our sessions on a fresh clone of [`9726055`](https://github.com/cainstudio/cain43-rsi-improver-001/commit/972605590cddb4adb08142110f53d8137fd247e7). Internal checks, not evidence for RSI |
+| Evidence verifier vs forged evidence | Round 1: v1 let 23 of 24 forged packages pass; v2 ([`d4afe4c`](https://github.com/cainstudio/cain43-rsi-improver-001/commit/d4afe4cfed1ff623affb2f6a98deb05ea1079059)) detects all 24. Round 2: **14 of 24 new forgeries detected, 10 still pass** (listed). A verifier PASS cannot yet tell invented raw data from real raw data ([details](https://github.com/cainstudio/cain43-rsi-improver-001/blob/rsi-x-full-scale/reviews/VERIFIER_V2_CHANGES_0aa395.md)) |
+| Preregistration | **DRAFT, not frozen.** Amendments A1–A3 approved by the owner ([folder](https://github.com/cainstudio/cain43-rsi-improver-001/tree/rsi-x-full-scale/preregistration)) |
+| Sealed held-out sets | RSX-2 final set sealed: 40 tasks, 37 families, rule published before probing ([commitment](https://github.com/cainstudio/cain43-rsi-improver-001/blob/rsi-x-full-scale/heldout/rsx2/COMMITMENT.md)). Gate batches for G1–G5: being built |
+| Development pilot | Small pilot stopped: 0 accepted changes, yield 0 ([record](https://github.com/cainstudio/cain43-rsi-improver-001/tree/rsi-x-full-scale/results/pilot_dev)). Full-scale pilot: **not run yet** |
+| Cloud server | **Not deployed yet.** Deployment tooling published ([cloud/](https://github.com/cainstudio/cain43-rsi-improver-001/tree/rsi-x-full-scale/cloud)); nothing has run on it |
+| L1 solver · L2 improver · L3 second-order · L4 generational · L5 compounding · L6 transfer | **NOT TESTED** (all six) |
+| AGI | **NOT ESTABLISHED** |
+| RSI | **EXPERIMENTAL** |
+| Second-order RSI | **NOT ESTABLISHED** |
+| Multi-generational compounding | **NOT ESTABLISHED** |
+| Independent scientific replication of an RSI result | **None yet**, open to anyone |
+
+Kinds of evidence, never mixed: engineering (exists) · development pilot (not run at full scale) · confirmatory results (none) · outside reproduction of RSI-X (none) · independent scientific replication (none yet). Check it yourself: `git clone -b rsi-x-full-scale https://github.com/cainstudio/cain43-rsi-improver-001 && cd cain43-rsi-improver-001 && python3 -I tools/verify_rsi_evidence.py --expect-commit <commit from this page>`.
+
 ## START HERE — INDEPENDENT VERIFICATION OF CAIN
 
 **In plain English:** CAIN-42 is a research system that searches for small programs, learns from what it found, and tests whether that learning really made it better. **CAIN-43** is the public package that lets anyone rerun one CAIN-42 experiment, KSR-81R, on their own computer. You do not have to trust us: every step below runs offline on your machine.
