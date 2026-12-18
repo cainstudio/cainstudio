@@ -49,7 +49,7 @@
 - **What it has shown:** in CAIN-42's own tests, engines that learn from their own finds solve more tasks than the same engines without that learning. Whether that repays the compute depends on the setting: it did in three studies and did not in four.
 - **What is unproven:** gains that keep compounding, general intelligence, and the superorganism itself.
 
-**The claim registry (atlas v1.3.0, 17 Dec 2026):** 757 claims across 954 public repositories, each in one of 7 classes.
+**The claim registry (atlas v1.3.0, 17 Dec 2026):** 814 claims across 956 public repositories. 757 are classified into one of 7 classes; 57 remain unclassified (a known ledger defect, tracked for correction).
 
 | Class | Count |
 |---|---|
@@ -69,6 +69,7 @@
 | Learning which experiments to try first (physics-law search) | Supported, +8.8 points | Did not repay its own practice cost |
 | A self-discovered library of parts improves Boolean-circuit search | Supported, +23.39 points | Worse on other domains; stricter per-family count fails |
 | Inheriting prior generations' finds (world unchanged) | Supported, +12.9 points | Advantage gone by generation 5 when the world changes |
+| An engine rediscovers a reusable primitive and solves previously-unsolvable tasks (KSR-153, 18 Dec 2026) | Supported: held-out solve 0.625 → 1.000, ~11× less compute than brute-force search | Human-placed composite; single task family; the search space is human-specified |
 
 ## What failed
 
@@ -76,6 +77,9 @@
 - **Feeding improvements back beats a frozen teacher:** not supported (−1.3 points).
 - **The recursive KSR engine beats a frozen improver at equal compute:** not supported (+0.0433, below the 0.05 bar; with a larger budget the lead vanished).
 - **Second-order self-improvement (KSR-143R, IMPROVER-1):** not supported. An improver got better at improving solvers, but improving itself was not the reason.
+- **Second-order self-improvement (KSR-154, 18 Dec 2026):** not supported. A self-modified improver exactly matched an original improver given the same edits (0.4083 vs 0.4083); the self-modification process added nothing beyond the configuration it selected.
+- **First-order self-improvement benchmark (KSR-152, 18 Dec 2026):** marginal. The adaptive change beat baseline (+0.054, z≈1.9) but a 2× search budget was larger — real but not compute-competitive.
+- **Reliability estimator (KSR-150/KSR-151, 18 Dec 2026):** no estimator is both valid (≥0.95 coverage) and powered at C≈100 clusters; the earlier "Bayesian valid" claim was a linear-grid artifact and is retracted.
 
 Full record: [negative results](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/NEGATIVE_RESULTS.md) · [corrections](https://github.com/cainstudio/cain42-rsi-evidence-atlas/blob/main/SCIENTIFIC_CORRECTIONS.md).
 
@@ -123,6 +127,7 @@ Release records and checksums are published per repository (e.g. `SHA256SUMS.txt
 
 - Almost all results are **internal studies**; the few external checks cover engine integrity and file statistics, not the scientific claims.
 - Results are narrow and synthetic; transfer across task families is poor.
+- 57 of 814 registry claims are unclassified, and 75 repositories lack a standard license — both under active correction.
 - This project does not claim AGI, proven RSI, or a self-improving superorganism.
 
 ## Who is behind it
