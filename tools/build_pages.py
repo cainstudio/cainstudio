@@ -92,6 +92,108 @@ def blocks(d):
         f"| {c['kind'].split()[-1]}. [{cell(c['exact_claim'])}](CLAIMS.md#{anchor(c['claim_id'])}) | {c['verdict'].capitalize()} | {cell(c['counter_evidence'])} |" for c in d["claims"] if c["area"] == "COLLECTIVE INTELLIGENCE"])
     return {"FINDINGS": table(FINDINGS, "The catch"), "FAILED": table(FAILED, "What happened"), "RSI-KINDS": kinds, "COLLECTIVE": coll}
 
+# The six evidence classes used by VERIFICATION_STATUS.md. They are computed from the registry and the
+# latest recorded recheck, never typed by hand, and the rule always gives the weaker class when in doubt.
+CLASSES = ["INDEPENDENTLY REPRODUCED", "INTERNALLY REPRODUCED", "PARTIALLY SUPPORTED", "NOT ESTABLISHED", "REFUTED", "NOT YET TESTED"]
+CLASS_RULES = [
+    ("INDEPENDENTLY REPRODUCED", "Supported, and a named outside person reran it and signed the result. Independence is as that person declared it. Rerunning the code is not an independent scientific replication."),
+    ("INTERNALLY REPRODUCED", "Supported, and its own checker passed on the latest recorded recheck from a clean checkout of the exact commit. Done by the CAIN-42 team."),
+    ("PARTIALLY SUPPORTED", "Verdict is partly supported; or it is supported but its checker did not pass, or could not be run, on the latest recheck."),
+    ("NOT ESTABLISHED", "Not supported, inconclusive or blocked, without a result in the opposite direction."),
+    ("REFUTED", "Not supported, and the whole 95% interval lies on the wrong side of zero: the opposite was found, in the setting tested."),
+    ("NOT YET TESTED", "No result yet."),
+]
+
+
+def latest_recheck():
+    folder = os.path.join(ROOT, "registry", "rechecks")
+    names = sorted(n for n in os.listdir(folder) if n.endswith(".json")) if os.path.isdir(folder) else []
+    if not names:
+        return None
+    with open(os.path.join(folder, names[-1]), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def recheck_rows(rc):
+    return {cid: r for r in (rc or {}).get("results", []) for cid in r["claims"]}
+
+
+def evidence_class(c, row, outside):
+    v = c["verdict"]
+    if v == "NOT TESTED":
+        return "NOT YET TESTED"
+    if v in ("NOT SUPPORTED", "INCONCLUSIVE", "BLOCKED"):
+        ci = re.search(r"\[\s*([+-−]?\d+(?:\.\d+)?)\s*,\s*([+-−]?\d+(?:\.\d+)?)\s*\]", c["effect"])
+        hi = float(ci[2].replace("−", "-")) if ci else None
+        return "REFUTED" if v == "NOT SUPPORTED" and hi is not None and hi < 0 else "NOT ESTABLISHED"
+    if v == "SUPPORTED" and c["kind"] == "reproduction" and any(c["external_reviewer_status"].startswith(p) for p in outside):
+        return "INDEPENDENTLY REPRODUCED"
+    if v == "SUPPORTED" and row and row.get("result") == "PASS":
+        return "INTERNALLY REPRODUCED"
+    return "PARTIALLY SUPPORTED"
+
+
+def verification_page(d, rc, wa):
+    rows = recheck_rows(rc)
+    outside = [e["person"] for e in d["status"]["external_checks"]]
+    out = [NOTE.replace("registry/claims.json", "registry/claims.json, registry/rechecks/ and registry/workflow_audit.json"),
+           "# CAIN-42 verification status", "", STATUS, "",
+           "What we last checked, how, and what it does and does not show. Every number on this page comes from a recorded run, "
+           "not from a summary. **All runs here were made by the CAIN-42 team. They are not independent.** "
+           "A passing checker shows that published files are intact and that a study's own code repeats its own numbers. "
+           "It does not show that the comparison was fair, that the claim is true, or anything about AGI.", ""]
+    if not rc:
+        out += ["**Claim checkers:** a full recheck from clean checkouts is running; its results will appear here when it ends.", ""]
+        rc = {"results": [], "pending": True}
+    env = rc.get("environment")
+    if env: out += [f"**Latest recheck:** {rc['run_at_utc']}, Python {env['python']}, {env['machine']}, {env['cpus']} CPUs, {env['limits']}. "
+            f"Each checker ran in an empty folder holding only the exact commit (no credentials, no caches). "
+            f"Rerun it yourself: `python3 tools/recheck_claims.py --workdir <empty folder>` and `--extras`. Raw record: "
+            f"[registry/rechecks/{rc['date']}.json](registry/rechecks/{rc['date']}.json).", ""]
+    if rc.get("pending"):
+        table_note = "not yet rechecked"
+    else:
+        table_note = "not runnable"
+    extras = [r for r in rc["results"] if not any(cid in {c["claim_id"] for c in d["claims"]} for cid in r["claims"])]
+    if extras:
+        out += ["## Entry checks", "", "| Check | Repository at commit | Command | Result | Seconds | Last line |", "|---|---|---|---|---:|---|"]
+        for r in extras:
+            name = r["repository"].rsplit("/", 1)[1]
+            out.append(f"| {r['claims'][0]} | [{name}@{r['commit'][:7]}]({r['repository']}/tree/{r['commit']}) | `{cell(r['command'])}` | "
+                       f"**{r['result']}** | {r.get('seconds', '—')} | `{cell(r.get('last_line', r.get('detail', '')))}` |")
+        out.append("")
+    counts = {k: 0 for k in CLASSES}
+    table = []
+    for c in d["claims"]:
+        r = rows.get(c["claim_id"])
+        k = evidence_class(c, r, outside)
+        counts[k] += 1
+        if r:
+            res, secs, last = f"**{r['result']}**", r.get("seconds", "—"), f"`{cell(r.get('last_line') or r.get('detail', ''))}`"
+        else:
+            res, secs, last = table_note, "—", cell(c["verification_package"])
+        table.append(f"| [{c['claim_id']}](CLAIMS.md#{anchor(c['claim_id'])}) | {k} | {c['verdict']} | {res} | {secs} | {last} |")
+    if not rc.get("pending"): out += ["## Claims by evidence class", "", "| " + " | ".join(CLASSES) + " |", "|" + "---:|" * len(CLASSES),
+            "| " + " | ".join(str(counts[k]) for k in CLASSES) + " |", "",
+            "| Class | Rule |", "|---|---|"] + [f"| {k} | {v} |" for k, v in CLASS_RULES] + ["",
+            "| Claim | Evidence class | Verdict | Checker on latest recheck | Seconds | Last line of output |", "|---|---|---|---|---:|---|"] + table + [""]
+    if wa:
+        repos = wa["repositories"]
+        none = [r for r in repos if not r["workflows"]]
+        pack = [r for r in repos if r["workflows"] and all(w["kind"] == "packaging only" for w in r["workflows"])]
+        out += ["## GitHub Actions", "",
+                f"Audited {wa['date']} with `{wa['how']}`. Of {len(repos)} repositories: {len(repos) - len(none) - len(pack)} run evidence checks in Actions, "
+                f"{len(pack)} run packaging checks only (required files, manifest hashes, their own unit tests), {len(none)} have no workflow. "
+                "**A green packaging check is not a scientific result.**", "",
+                "| Repository | What its workflow runs | Latest run | Tested the current head? |", "|---|---|---|---|"]
+        for r in repos:
+            l = r["latest_run"]
+            kinds = ", ".join(sorted({w["kind"] for w in r["workflows"]})) or "no workflow"
+            run = f"[{l['conclusion'] or l['status']}, {l['date'][:10]}]({l['url']}) ({l['workflow']})" if l else "never ran"
+            out.append(f"| [{r['repository'].rsplit('/', 1)[1]}]({r['repository']}) | {kinds} | {run} | {'yes' if l and l['tested_current_head'] else 'no'} |")
+        out.append("")
+    return "\n".join(out).rstrip() + "\n"
+
 
 def readme(d, text):
     for name, body in blocks(d).items():
@@ -108,7 +210,10 @@ def main():
     path = lambda n: os.path.join(ROOT, n)
     with open(path("README.md"), encoding="utf-8") as f:
         current = f.read()
-    pages = {"CLAIMS.md": claims_page(d), "RESEARCH_INDEX.md": index_page(d), "README.md": readme(d, current)}
+    wa_path = path("registry/workflow_audit.json")
+    wa = json.load(open(wa_path, encoding="utf-8")) if os.path.exists(wa_path) else None
+    pages = {"CLAIMS.md": claims_page(d), "RESEARCH_INDEX.md": index_page(d), "README.md": readme(d, current),
+             "VERIFICATION_STATUS.md": verification_page(d, latest_recheck(), wa)}
     stale = []
     for name, body in pages.items():
         old = open(path(name), encoding="utf-8").read() if os.path.exists(path(name)) else None

@@ -80,5 +80,5 @@ Two outside people have signed reports. Everything else on this page is internal
 
 | Who | Kind | What it covers |
 |---|---|---|
-| [Darla Brown](https://zenodo.org/records/25246277), 2026-12-15 | External reproduction | frozen KSR-81R engine only; 14 of 14 main checks; run output not public yet |
+| [Darla Brown](https://zenodo.org/records/25246277), 2026-12-15 | External reproduction | signed, self-declared independent; frozen KSR-81R engine only; 14 of 14 main checks; run output not public yet |
 | [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger), 2026-12-08 | External attestation | paid offline review of published files and statistics; 165 checks, 100 repositories; independence not established |

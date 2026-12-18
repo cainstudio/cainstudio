@@ -4,10 +4,44 @@
 <img alt="AGI: not established" src="https://img.shields.io/badge/AGI-NOT_ESTABLISHED-6b7280">
 <img alt="RSI: experimental" src="https://img.shields.io/badge/RSI-EXPERIMENTAL-b45309">
 <img alt="Second-order RSI: not established" src="https://img.shields.io/badge/SECOND_ORDER_RSI-NOT_ESTABLISHED-6b7280">
+<img alt="Multi-generational compounding: not established" src="https://img.shields.io/badge/COMPOUNDING-NOT_ESTABLISHED-6b7280">
 <img alt="Level E: not established" src="https://img.shields.io/badge/LEVEL_E-NOT_ESTABLISHED-6b7280">
 </p>
 
 **CAIN-42 is a governed AI research system and an experimental recursive self-improvement (RSI) program:** it builds systems that search for programs, tests whether they really improved, and publishes the answer either way. It is pursuing RSI and has not achieved it.
+
+## START HERE — INDEPENDENT VERIFICATION OF CAIN
+
+**In plain English:** CAIN-42 is a research system that searches for small programs, learns from what it found, and tests whether that learning really made it better. **CAIN-43** is the public package that lets anyone rerun one CAIN-42 experiment, KSR-81R, on their own computer. You do not have to trust us: every step below runs offline on your machine.
+
+| Status | Today |
+|---|---|
+| AGI | **NOT ESTABLISHED** |
+| RSI (recursive self-improvement) | **EXPERIMENTAL**: a hypothesis under test |
+| Second-order RSI (the improver improving how it improves) | **NOT ESTABLISHED** ([KSR-143R](CLAIMS.md#ksr143r), [IMPROVER-1](CLAIMS.md#improver1)) |
+| Multi-generational compounding | **NOT ESTABLISHED** ([V12](CLAIMS.md#v12-p2)) |
+| Level E | **NOT ESTABLISHED** |
+| Independent scientific replication of an RSI result | **None yet**, open to anyone ([how](https://github.com/cainstudio/cain-43-independent-reproduction/blob/main/docs/EXTERNAL_SUBMISSION.md)) |
+| Outside checks so far | [Darla Brown](https://zenodo.org/records/25246277): signed, self-declared independent rerun of the frozen KSR-81R engine, 14 of 14 main checks (run output not public yet) · [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger): signed paid offline review of published files |
+
+**Inspect the source → Build CAIN → Run CAIN → Reproduce the evidence → Challenge the results**
+
+| Step | Where | What it shows |
+|---|---|---|
+| 1. Inspect | [`cain/ksr81r/`](https://github.com/cainstudio/cain-43-independent-reproduction/tree/21158536b5c60cce155961cbc090fa7a5a5f2efd/cain/ksr81r): the frozen KSR-81R engine, six pure-Python files, no dependencies, no GPU, no network | Its hashes match the KSR-81R plan. Source-available under a non-commercial research licence, **not open source**. The production engine is private ([notice](https://github.com/cainstudio/cain-43-independent-reproduction/blob/main/NOTICE.md)) |
+| 2. Quick check, about 10 seconds | `./VERIFY_QUICK.sh` | Engine, sealed record and every shipped file match their SHA-256 hashes; missing or changed files fail. **Integrity only, not a reproduction** |
+| 3. Build and run, 12 to 14 minutes on 2 CPUs | `./VERIFY_FULL.sh` (standard library only; a [Dockerfile](https://github.com/cainstudio/cain-43-independent-reproduction/blob/main/environment/Dockerfile) is included) | Your machine regenerates all 40 seeds and an evaluator rescores them; verdict `REPRODUCED` needs 14 of 14 main claims. Our own clean-room Docker runs on 18 December (no network, 2 CPUs): `REPRODUCED`, 14/14 and 2/2, in 727 s and 841 s |
+| 4. Challenge | [Claims with the evidence against them](CLAIMS.md) · [verification status](VERIFICATION_STATUS.md) · [limits](https://github.com/cainstudio/cain-42-rsi-limitations) · [corrections](https://github.com/cainstudio/cain-42-rsi-corrections) · [bring your own target](docs/EXTERNAL_TARGET_PROTOCOL.md) | What would prove each claim wrong; tests on problems we did not write |
+
+```bash
+git clone https://github.com/cainstudio/cain-43-independent-reproduction && cd cain-43-independent-reproduction
+./VERIFY_QUICK.sh
+# expected last line: QUICK INTEGRITY CHECK: PASS (7/7 steps) — integrity only; run ./VERIFY_FULL.sh to execute the engine
+```
+Last checked by us: **18 December 2026**, commit [`2115853`](https://github.com/cainstudio/cain-43-independent-reproduction/commit/21158536b5c60cce155961cbc090fa7a5a5f2efd), fresh clone, Python 3.14, Linux x86_64, 2 CPUs: 7 of 7 in 10.8 s; changing one byte of a sealed file or deleting an engine file makes it fail (exit code 1). Step-by-step guide: [RESEARCHER_START_HERE.md](https://github.com/cainstudio/cain-43-independent-reproduction/blob/main/RESEARCHER_START_HERE.md). That was our own check, not an outside one. **What the rerun proves:** the code repeats its own numbers. Those numbers, after the [15 December correction](CLAIMS.md#ksr143r), show **no second-order gain at equal compute**.
+
+**Evidence:** [RSI evidence atlas](https://github.com/cainstudio/cain42-rsi-evidence-atlas) (every RSI claim, classified) · [Red-team kit](https://github.com/cainstudio/cain-42-verifier-redteam) (tampers with published bundles; their verifiers must reject) · [Outside review ledger](https://github.com/cainstudio/cain-42-external-review-ledger). **Report a finding:** [open an issue](https://github.com/cainstudio/cain-43-independent-reproduction/issues/new?template=external-reproduction-audit.md); security problems privately to security@cainstudio.online.
+
 
 | In 30 seconds | |
 |---|---|
@@ -267,7 +301,7 @@ git clone https://github.com/cainstudio/cain42-mert-3-feedback-study && cd cain4
 sha256sum -c SHA256SUMS RAW.sha256
 python3 analyze.py raw.tsv | diff - RESULTS.txt && echo "same results"
 ```
-The [README there](https://github.com/cainstudio/cain42-mert-3-feedback-study#check-it) shows how to rerun the whole experiment, in about 20 minutes. Every [claim record](CLAIMS.md) gives its own check, where one exists.
+The [README there](https://github.com/cainstudio/cain42-mert-3-feedback-study#check-it) shows how to rerun the whole experiment, in about 20 minutes. Every [claim record](CLAIMS.md) gives its own check, where one exists. [Verification status](VERIFICATION_STATUS.md) shows the latest result of every check, run from a clean copy of the exact commit.
 
 ## 14. Main research repositories
 

@@ -247,7 +247,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 - **Plan published first?:** See the correction page.
 - **Evidence files:** [cain42-agi-rsi-superorganism-evidence-2026-12-14](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/tree/6ba77f4cdd3bf6a8067cbe243da3ea4f1facdb2f)
 - **Check it:** https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/README.md#3-ksr-81r
-- **Checked by us:** Internal. The correction was read, not rerun.
+- **Checked by us:** Internal. Report only: we found no public code to rerun KSR-143R, so this correction cannot yet be rechecked from public files. The correction was read, not rerun.
 - **Checked by outsiders:** None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.
 - **Limits:** Constructed tasks
 - **What would change this:** A fresh run above the 0.05 bar with the library kept in both arms.
@@ -260,7 +260,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 **Verdict: SUPPORTED** (2026-12-15)
 
 - **Evidence for:** Darla Brown published a signed statement: 14 of 14 main checks reproduced on their own Android device.
-- **Evidence against:** Their run output is not public yet, so others cannot check the run. Six secondary differences were disclosed.
+- **Evidence against:** Their run output is not public yet, so others cannot check the run. Six secondary differences were disclosed. The reproduced results themselves, after the 15 December correction, show no second-order gain at equal compute (see KSR143R).
 - **Experiment:** External reproduction of KSR-81R
 - **Compared with:** Our published record
 - **Statistics:** 40 seeds
@@ -268,7 +268,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 - **Evidence files:** [cain-43-independent-reproduction](https://github.com/cainstudio/cain-43-independent-reproduction/tree/c65c37afa1ba1fd5d9639f6cc711c63335f06b90)
 - **Check it:** https://zenodo.org/records/25246277
 - **Checked by us:** Externally reproduced (signed; run output not public yet).
-- **Checked by outsiders:** Darla Brown, signed report, 15 December 2026. The signature is valid.
+- **Checked by outsiders:** Darla Brown, signed report, 15 December 2026, self-declared independent. The signature is valid; the run output is not public yet.
 - **Limits:** It repeats our own code; it does not test whether the original comparison was fair (see KSR143R); Covers KSR-81R only
 - **What would prove it wrong:** A rerun of the frozen kit that does not match.
 

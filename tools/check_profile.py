@@ -9,7 +9,7 @@ It checks that the pages are consistent with the registry. It cannot tell whethe
 import json, os, re, subprocess, sys, urllib.error, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = ["README.md", "CLAIMS.md", "RESEARCH_INDEX.md", "RESEARCHERS.md", "docs/IDENTITY.md", "reports/RECONNAISSANCE_2026-12-16.md"]
+PAGES = ["README.md", "CLAIMS.md", "RESEARCH_INDEX.md", "VERIFICATION_STATUS.md", "docs/EXTERNAL_TARGET_PROTOCOL.md", "RESEARCHERS.md", "docs/IDENTITY.md", "reports/RECONNAISSANCE_2026-12-16.md"]
 VERDICTS = {"SUPPORTED", "PARTIALLY SUPPORTED", "NOT SUPPORTED", "INCONCLUSIVE", "BLOCKED", "NOT TESTED"}
 FIELDS = ["claim_id", "area", "kind", "exact_claim", "verdict", "supporting_evidence", "counter_evidence", "experiment",
           "generation", "baseline", "effect", "compute", "preregistration", "statistical_analysis", "repository", "commit",

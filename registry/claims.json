@@ -18,7 +18,7 @@
    {
     "person": "Darla Brown",
     "kind": "external reproduction",
-    "scope": "frozen KSR-81R engine only; 14 of 14 main checks; run output not public yet",
+    "scope": "signed, self-declared independent; frozen KSR-81R engine only; 14 of 14 main checks; run output not public yet",
     "link": "https://zenodo.org/records/25246277",
     "date": "2026-12-15"
    },
@@ -329,7 +329,7 @@
    "repository": "https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14",
    "commit": "6ba77f4cdd3bf6a8067cbe243da3ea4f1facdb2f",
    "verification_package": "https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/README.md#3-ksr-81r",
-   "verification_status": "Internal. The correction was read, not rerun.",
+   "verification_status": "Internal. Report only: we found no public code to rerun KSR-143R, so this correction cannot yet be rechecked from public files. The correction was read, not rerun.",
    "external_reviewer_status": "None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.",
    "known_limitations": [
     "Constructed tasks"
@@ -345,7 +345,7 @@
    "exact_claim": "The frozen KSR-81R engine gives the same main results when an outside person runs it.",
    "verdict": "SUPPORTED",
    "supporting_evidence": "Darla Brown published a signed statement: 14 of 14 main checks reproduced on their own Android device.",
-   "counter_evidence": "Their run output is not public yet, so others cannot check the run. Six secondary differences were disclosed.",
+   "counter_evidence": "Their run output is not public yet, so others cannot check the run. Six secondary differences were disclosed. The reproduced results themselves, after the 15 December correction, show no second-order gain at equal compute (see KSR143R).",
    "experiment": "External reproduction of KSR-81R",
    "generation": "one recursive level",
    "baseline": "Our published record",
@@ -357,7 +357,7 @@
    "commit": "c65c37afa1ba1fd5d9639f6cc711c63335f06b90",
    "verification_package": "https://zenodo.org/records/25246277",
    "verification_status": "Externally reproduced (signed; run output not public yet).",
-   "external_reviewer_status": "Darla Brown, signed report, 15 December 2026. The signature is valid.",
+   "external_reviewer_status": "Darla Brown, signed report, 15 December 2026, self-declared independent. The signature is valid; the run output is not public yet.",
    "known_limitations": [
     "It repeats our own code; it does not test whether the original comparison was fair (see KSR143R)",
     "Covers KSR-81R only"

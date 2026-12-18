@@ -28,6 +28,22 @@ class ProfileTest(unittest.TestCase):
         self.assertEqual(self.pages["CLAIMS.md"], B.claims_page(self.d))
         self.assertEqual(self.pages["RESEARCH_INDEX.md"], B.index_page(self.d))
         self.assertEqual(self.pages["README.md"], B.readme(self.d, self.pages["README.md"]))
+        wa = json.loads(P.read("registry/workflow_audit.json"))
+        self.assertEqual(self.pages["VERIFICATION_STATUS.md"], B.verification_page(self.d, B.latest_recheck(), wa))
+
+    def test_evidence_class_never_upgrades(self):
+        outside = [e["person"] for e in self.d["status"]["external_checks"]]
+        sup = next(c for c in self.d["claims"] if c["verdict"] == "SUPPORTED" and c["kind"] != "reproduction")
+        self.assertEqual(B.evidence_class(sup, None, outside), "PARTIALLY SUPPORTED")
+        self.assertEqual(B.evidence_class(sup, {"result": "FAIL"}, outside), "PARTIALLY SUPPORTED")
+        self.assertEqual(B.evidence_class(sup, {"result": "TIMEOUT"}, outside), "PARTIALLY SUPPORTED")
+        self.assertEqual(B.evidence_class(sup, {"result": "PASS"}, outside), "INTERNALLY REPRODUCED")
+        self.assertEqual(B.evidence_class(dict(sup, kind="reproduction"), {"result": "PASS"}, outside), "INTERNALLY REPRODUCED")
+        bad = dict(sup, verdict="NOT SUPPORTED", effect="-1.3 points [-2.4, -0.2]")
+        self.assertEqual(B.evidence_class(bad, {"result": "PASS"}, outside), "REFUTED")
+        self.assertEqual(B.evidence_class(dict(bad, effect="+0.04 [+0.02, +0.07]"), None, outside), "NOT ESTABLISHED")
+        self.assertEqual(B.evidence_class(dict(bad, effect="-0.6 [-1.0, +0.1]"), None, outside), "NOT ESTABLISHED")
+        self.assertEqual(B.evidence_class(dict(sup, verdict="PARTIALLY SUPPORTED"), {"result": "PASS"}, outside), "PARTIALLY SUPPORTED")
 
     def test_registry_faults_are_caught(self):
         sup = next(i for i, c in enumerate(self.d["claims"]) if c["verdict"] == "SUPPORTED")
