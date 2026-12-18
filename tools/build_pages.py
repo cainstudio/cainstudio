@@ -147,7 +147,7 @@ def verification_page(d, rc, wa):
         rc = {"results": [], "pending": True}
     env = rc.get("environment")
     if env: out += [f"**Latest recheck:** {rc['run_at_utc']}, Python {env['python']}, {env['machine']}, {env['cpus']} CPUs, {env['limits']}. "
-            f"Each checker ran in an empty folder holding only the exact commit (no credentials, no caches). "
+            f"Each checker ran in an empty folder holding only the exact commit (no credentials, no caches). {rc.get('note', '')} "
             f"Rerun it yourself: `python3 tools/recheck_claims.py --workdir <empty folder>` and `--extras`. Raw record: "
             f"[registry/rechecks/{rc['date']}.json](registry/rechecks/{rc['date']}.json).", ""]
     if rc.get("pending"):
@@ -156,7 +156,8 @@ def verification_page(d, rc, wa):
         table_note = "not runnable"
     extras = [r for r in rc["results"] if not any(cid in {c["claim_id"] for c in d["claims"]} for cid in r["claims"])]
     if extras:
-        out += ["## Entry checks", "", "| Check | Repository at commit | Command | Result | Seconds | Last line |", "|---|---|---|---|---:|---|"]
+        out += ["## Entry checks", "", "The checks the [START HERE](README.md#start-here--independent-verification-of-cain) block sends visitors to, plus our own tamper test and the atlas checker.", "",
+                "| Check | Repository at commit | Command | Result | Seconds | Last line |", "|---|---|---|---|---:|---|"]
         for r in extras:
             name = r["repository"].rsplit("/", 1)[1]
             out.append(f"| {r['claims'][0]} | [{name}@{r['commit'][:7]}]({r['repository']}/tree/{r['commit']}) | `{cell(r['command'])}` | "
@@ -190,6 +191,8 @@ def verification_page(d, rc, wa):
             l = r["latest_run"]
             kinds = ", ".join(sorted({w["kind"] for w in r["workflows"]})) or "no workflow"
             run = f"[{l['conclusion'] or l['status']}, {l['date'][:10]}]({l['url']}) ({l['workflow']})" if l else "never ran"
+            if r.get("actions_enabled") is False:
+                run = "Actions turned off" + (f"; last run {l['conclusion']}, {l['date'][:10]}" if l else "")
             out.append(f"| [{r['repository'].rsplit('/', 1)[1]}]({r['repository']}) | {kinds} | {run} | {'yes' if l and l['tested_current_head'] else 'no'} |")
         out.append("")
     return "\n".join(out).rstrip() + "\n"

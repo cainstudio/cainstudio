@@ -20,14 +20,15 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOT_RUNNABLE = ("http", "See ", "None yet")
 # Checks that the START HERE block and VERIFICATION_STATUS.md point visitors to, beyond the claim checkers.
 EXTRAS = [
-    ("QUICK-KSR81R", "https://github.com/cainstudio/cain-43-independent-reproduction", "21158536b5c60cce155961cbc090fa7a5a5f2efd",
+    ("QUICK-KSR81R", "https://github.com/cainstudio/cain-43-independent-reproduction", "96d7f06a37d9faf884845b4f3979248e8bc5046f",
      "./VERIFY_QUICK.sh"),
-    ("TAMPER-KSR81R", "https://github.com/cainstudio/cain-43-independent-reproduction", "21158536b5c60cce155961cbc090fa7a5a5f2efd",
+    ("TAMPER-KSR81R", "https://github.com/cainstudio/cain-43-independent-reproduction", "96d7f06a37d9faf884845b4f3979248e8bc5046f",
      "printf ' ' >> data/sealed/KSR81R_RAW_RESULTS/seed_1000.json; if ./VERIFY_QUICK.sh >/dev/null; then echo TAMPER NOT DETECTED; exit 1; fi; "
      "git checkout -q -- data/sealed; rm cain/ksr81r/meta.py; if ./VERIFY_QUICK.sh >/dev/null; then echo MISSING FILE NOT DETECTED; exit 1; fi; "
      "echo REJECTED: changed sealed file and missing engine file"),
     ("REDTEAM", "https://github.com/cainstudio/cain-42-verifier-redteam", "a6f319b4e5063f53279ec377ddb251fcde335013", "python3 -I -B tamper.py"),
-    ("ATLAS", "https://github.com/cainstudio/cain42-rsi-evidence-atlas", "4924dc5c67b043061f53c29e1166948b62246d45", "python3 -I tools/check_atlas.py"),
+    ("ATLAS-MAIN", "https://github.com/cainstudio/cain42-rsi-evidence-atlas", "03e0cd712f3a5d23c97f66e418dd0f9010574535", "python3 -I -B tools/check_atlas.py"),
+    ("ATLAS-PR8", "https://github.com/cainstudio/cain42-rsi-evidence-atlas", "2af3f55680742aaef210d6cbfaa4895d665593d6", "python3 -I -B tools/check_atlas.py"),
 ]
 
 
@@ -38,7 +39,8 @@ def sh(cmd, cwd, timeout, env, wrap=()):
                             "bash", "-c", cmd], cwd=cwd, capture_output=True, text=True, timeout=timeout + 7200, env=env)
         rc, out = p.returncode, p.stdout + p.stderr
         wall = [l for l in out.splitlines() if l.startswith("__WALL_SECONDS=")]
-        out = "\n".join(l for l in out.splitlines() if not l.startswith("__WALL_SECONDS="))
+        out = "\n".join(l for l in out.splitlines()
+                         if not l.startswith(("__WALL_SECONDS=", "Command exited with non-zero status", "Command terminated by signal")))
         if rc == 124:
             rc = "TIMEOUT"
         if wall:  # time the checker itself, not the wait for the shared lock
@@ -78,7 +80,7 @@ def main():
         fetch = (f"git init -q . && git remote add origin {repo}.git && "
                  f"git -c protocol.version=2 fetch -q --depth 1 origin {commit} && git checkout -q FETCH_HEAD && git rev-parse HEAD")
         frc, _, fout = sh(fetch, dest, 600, env)  # fetch runs outside the lock
-        row = {"claims": ids, "repository": repo, "commit": commit, "command": cmd}
+        row = {"claims": ids, "repository": repo, "commit": commit, "command": cmd, "timeout_s": a.timeout}
         if frc != 0 or fout.strip().splitlines()[-1:] != [commit]:
             row.update(result="FETCH FAILED", detail=fout.strip()[-300:])
         else:
@@ -97,7 +99,7 @@ def main():
            "who": "CAIN-42 team (an AI agent session on the team's server); internal recheck, not independent",
            "environment": {"python": platform.python_version(), "machine": platform.machine(), "system": platform.platform(),
                            "cpus": os.cpu_count(), "network": "used only to fetch the pinned commit",
-                           "limits": f"timeout {a.timeout} s per checker; 600 MB memory cap; low priority"},
+                           "limits": "time limit per checker as recorded in each row (timeout_s); 600 MB memory cap; low priority"},
            "results": rows}
     out = os.path.join(ROOT, "registry", "rechecks", f"{rec['date']}.json")
     os.makedirs(os.path.dirname(out), exist_ok=True)

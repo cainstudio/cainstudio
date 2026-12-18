@@ -47,6 +47,7 @@ def main():
         rows.append({"repository": f"https://github.com/{r}", "default_branch": branch, "head": head,
                      "license": (meta.get("license") or {}).get("spdx_id"),
                      "has_security_md": gh(f"repos/{r}/contents/SECURITY.md") is not None,
+                     "actions_enabled": (gh(f"repos/{r}/actions/permissions") or {}).get("enabled"),
                      "workflows": wfs,
                      "latest_run": None if not last else {
                          "workflow": last["name"], "conclusion": last["conclusion"], "status": last["status"],

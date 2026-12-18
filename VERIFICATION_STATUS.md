@@ -5,15 +5,90 @@
 
 What we last checked, how, and what it does and does not show. Every number on this page comes from a recorded run, not from a summary. **All runs here were made by the CAIN-42 team. They are not independent.** A passing checker shows that published files are intact and that a study's own code repeats its own numbers. It does not show that the comparison was fair, that the claim is true, or anything about AGI.
 
-**Claim checkers:** a full recheck from clean checkouts is running; its results will appear here when it ends.
+**Latest recheck:** 2026-12-18T04:59:32Z, Python 3.14.4, x86_64, 2 CPUs, time limit per checker as recorded in each row (timeout_s); 600 MB memory cap; low priority. Each checker ran in an empty folder holding only the exact commit (no credentials, no caches).  Rerun it yourself: `python3 tools/recheck_claims.py --workdir <empty folder>` and `--extras`. Raw record: [registry/rechecks/2026-12-18.json](registry/rechecks/2026-12-18.json).
+
+## Entry checks
+
+The checks the [START HERE](README.md#start-here--independent-verification-of-cain) block sends visitors to, plus our own tamper test and the atlas checker.
+
+| Check | Repository at commit | Command | Result | Seconds | Last line |
+|---|---|---|---|---:|---|
+| QUICK-KSR81R | [cain-43-independent-reproduction@96d7f06](https://github.com/cainstudio/cain-43-independent-reproduction/tree/96d7f06a37d9faf884845b4f3979248e8bc5046f) | `./VERIFY_QUICK.sh` | **PASS** | 9.18 | `QUICK INTEGRITY CHECK: PASS (7/7 steps) — integrity only; run ./VERIFY_FULL.sh to execute the engine` |
+| TAMPER-KSR81R | [cain-43-independent-reproduction@96d7f06](https://github.com/cainstudio/cain-43-independent-reproduction/tree/96d7f06a37d9faf884845b4f3979248e8bc5046f) | `printf ' ' >> data/sealed/KSR81R_RAW_RESULTS/seed_1000.json; if ./VERIFY_QUICK.sh >/dev/null; then echo TAMPER NOT DETECTED; exit 1; fi; git checkout -q -- data/sealed; rm cain/ksr81r/meta.py; if ./VERIFY_QUICK.sh >/dev/null; then echo MISSING FILE NOT DETECTED; exit 1; fi; echo REJECTED: changed sealed file and missing engine file` | **PASS** | 14.2 | `REJECTED: changed sealed file and missing engine file` |
+| REDTEAM | [cain-42-verifier-redteam@a6f319b](https://github.com/cainstudio/cain-42-verifier-redteam/tree/a6f319b4e5063f53279ec377ddb251fcde335013) | `python3 -I -B tamper.py` | **PASS** | 7.69 | `8 bundles tested; 0 failures` |
+| ATLAS-PR8 | [cain42-rsi-evidence-atlas@2af3f55](https://github.com/cainstudio/cain42-rsi-evidence-atlas/tree/2af3f55680742aaef210d6cbfaa4895d665593d6) | `python3 -I -B tools/check_atlas.py` | **PASS** | 0.19 | `ATLAS CHECK PASS` |
+| ATLAS-MAIN | [cain42-rsi-evidence-atlas@03e0cd7](https://github.com/cainstudio/cain42-rsi-evidence-atlas/tree/03e0cd712f3a5d23c97f66e418dd0f9010574535) | `python3 -I -B tools/check_atlas.py` | **FAIL** | 0.35 | `ATLAS CHECK FAIL` |
+
+## Claims by evidence class
+
+| INDEPENDENTLY REPRODUCED | INTERNALLY REPRODUCED | PARTIALLY SUPPORTED | NOT ESTABLISHED | REFUTED | NOT YET TESTED |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 9 | 12 | 17 | 3 | 3 |
+
+| Class | Rule |
+|---|---|
+| INDEPENDENTLY REPRODUCED | Supported, and a named outside person reran it and signed the result. Independence is as that person declared it. Rerunning the code is not an independent scientific replication. |
+| INTERNALLY REPRODUCED | Supported, and its own checker passed on the latest recorded recheck from a clean checkout of the exact commit. Done by the CAIN-42 team. |
+| PARTIALLY SUPPORTED | Verdict is partly supported; or it is supported but its checker did not pass, or could not be run, on the latest recheck. |
+| NOT ESTABLISHED | Not supported, inconclusive or blocked, without a result in the opposite direction. |
+| REFUTED | Not supported, and the whole 95% interval lies on the wrong side of zero: the opposite was found, in the setting tested. |
+| NOT YET TESTED | No result yet. |
+
+| Claim | Evidence class | Verdict | Checker on latest recheck | Seconds | Last line of output |
+|---|---|---|---|---:|---|
+| [V12-P1](CLAIMS.md#v12-p1) | INTERNALLY REPRODUCED | SUPPORTED | **PASS** | 136.78 | `ALL PASS` |
+| [V12-P2](CLAIMS.md#v12-p2) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 136.78 | `ALL PASS` |
+| [MERT3-P2](CLAIMS.md#mert3-p2) | INTERNALLY REPRODUCED | SUPPORTED | **PASS** | 8.46 | `raw.tsv: OK` |
+| [ONJOB1-H](CLAIMS.md#onjob1-h) | INTERNALLY REPRODUCED | SUPPORTED | **PASS** | 69.85 | `OVERALL PASS` |
+| [ONJOB1-R1](CLAIMS.md#onjob1-r1) | REFUTED | NOT SUPPORTED | **PASS** | 69.85 | `OVERALL PASS` |
+| [ASCENT1-P2](CLAIMS.md#ascent1-p2) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 0.17 | `../freeze/launch.py: OK` |
+| [HIERCOMP2-LIB](CLAIMS.md#hiercomp2-lib) | INTERNALLY REPRODUCED | SUPPORTED | **PASS** | 40.63 | `OFFLINE VERIFICATION TOTAL: 8/8 PASS` |
+| [HIERCOMP2-H10](CLAIMS.md#hiercomp2-h10) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 40.63 | `OFFLINE VERIFICATION TOTAL: 8/8 PASS` |
+| [LINEAGE3](CLAIMS.md#lineage3) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 130.14 | `VERIFY: PASS (0 errors)` |
+| [LINEAGE2](CLAIMS.md#lineage2) | NOT ESTABLISHED | NOT SUPPORTED | not runnable | — | See the repository README |
+| [KSR143R](CLAIMS.md#ksr143r) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 0.13 | `SUMMARY: ALL CHECKS PASSED` |
+| [KSR81R-REPRO](CLAIMS.md#ksr81r-repro) | INDEPENDENTLY REPRODUCED | SUPPORTED | not runnable | — | https://zenodo.org/records/25246277 |
+| [V13-AUDIT](CLAIMS.md#v13-audit) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | **PASS** | 17.65 | `OVERALL PASS` |
+| [MERT2-AUDIT](CLAIMS.md#mert2-audit) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | **PASS** | 13.72 | `OVERALL PASS` |
+| [V14-P1](CLAIMS.md#v14-p1) | INTERNALLY REPRODUCED | SUPPORTED | **PASS** | 15.67 | `ALL PASS` |
+| [TARGETPOOL](CLAIMS.md#targetpool) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 1.8 | `ALL CHECKS PASSED` |
+| [RSE3](CLAIMS.md#rse3) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 0.35 | `VERIFIER 18/18` |
+| [RSE4](CLAIMS.md#rse4) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 0.53 | `VERIFIER 18/18` |
+| [SCI1-T1](CLAIMS.md#sci1-t1) | REFUTED | NOT SUPPORTED | **PASS** | 246.71 | `ALL CHECKS PASS` |
+| [SCI1-T3](CLAIMS.md#sci1-t3) | INTERNALLY REPRODUCED | SUPPORTED | **PASS** | 246.71 | `ALL CHECKS PASS` |
+| [SEQREC1-H1](CLAIMS.md#seqrec1-h1) | INTERNALLY REPRODUCED | SUPPORTED | **PASS** | 549.24 | `4 of 4 rejected` |
+| [SEQREC1-H2](CLAIMS.md#seqrec1-h2) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 549.24 | `4 of 4 rejected` |
+| [RSE2-H1](CLAIMS.md#rse2-h1) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 56.89 | `ALL CHECKS PASSED` |
+| [RSE2-FU1](CLAIMS.md#rse2-fu1) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | **PASS** | 56.89 | `ALL CHECKS PASSED` |
+| [RSE2-FU2](CLAIMS.md#rse2-fu2) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | **PASS** | 56.89 | `ALL CHECKS PASSED` |
+| [CHOOSER-1](CLAIMS.md#chooser-1) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 56.89 | `ALL CHECKS PASSED` |
+| [CIE1-T1](CLAIMS.md#cie1-t1) | INTERNALLY REPRODUCED | SUPPORTED | **PASS** | 895.24 | `PASS` |
+| [CIE1-T9](CLAIMS.md#cie1-t9) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 895.24 | `PASS` |
+| [IMPROVER1](CLAIMS.md#improver1) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 190.03 | `PASS` |
+| [PROOFOPT1-T1](CLAIMS.md#proofopt1-t1) | REFUTED | NOT SUPPORTED | not runnable | — | See the repository README |
+| [SEQREC2-T1T2](CLAIMS.md#seqrec2-t1t2) | NOT YET TESTED | NOT TESTED | not runnable | — | None yet |
+| [PROOF1](CLAIMS.md#proof1) | NOT YET TESTED | NOT TESTED | not runnable | — | None yet |
+| [COL-1](CLAIMS.md#col-1) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | **PASS** | 0.71 | `{"kit": "2.1.0", "mode": "full", "bundles": 1, "PASS": 1, "PARTIAL": 0, "UNSUPPORTED": 0, "BLOCKED": 0, "FAIL": 0, "verifiers_run_ok": 1, "ledger": "verified", "python": "3.14.4"}` |
+| [COL-2](CLAIMS.md#col-2) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | **PASS** | 3.45 | `{"kit": "2.1.0", "mode": "full", "bundles": 1, "PASS": 1, "PARTIAL": 0, "UNSUPPORTED": 0, "BLOCKED": 0, "FAIL": 0, "verifiers_run_ok": 1, "ledger": "verified", "python": "3.14.4"}` |
+| [COL-3](CLAIMS.md#col-3) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | **PASS** | 6.33 | `{"kit": "2.1.0", "mode": "full", "bundles": 1, "PASS": 1, "PARTIAL": 0, "UNSUPPORTED": 0, "BLOCKED": 0, "FAIL": 0, "verifiers_run_ok": 1, "ledger": "verified", "python": "3.14.4"}` |
+| [COL-4](CLAIMS.md#col-4) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | **PASS** | 1.04 | `{"kit": "2.1.0", "mode": "full", "bundles": 1, "PASS": 1, "PARTIAL": 0, "UNSUPPORTED": 0, "BLOCKED": 0, "FAIL": 0, "verifiers_run_ok": 1, "ledger": "verified", "python": "3.14.4"}` |
+| [COL-5](CLAIMS.md#col-5) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | **PASS** | 0.34 | `{"kit": "2.1.0", "mode": "full", "bundles": 1, "PASS": 1, "PARTIAL": 0, "UNSUPPORTED": 0, "BLOCKED": 0, "FAIL": 0, "verifiers_run_ok": 1, "ledger": "verified", "python": "3.14.4"}` |
+| [COL-6](CLAIMS.md#col-6) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | **PASS** | 0.48 | `{"kit": "2.1.0", "mode": "full", "bundles": 1, "PASS": 1, "PARTIAL": 0, "UNSUPPORTED": 0, "BLOCKED": 0, "FAIL": 0, "verifiers_run_ok": 1, "ledger": "verified", "python": "3.14.4"}` |
+| [COL-7](CLAIMS.md#col-7) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 0.29 | `{"kit": "2.1.0", "mode": "full", "bundles": 1, "PASS": 1, "PARTIAL": 0, "UNSUPPORTED": 0, "BLOCKED": 0, "FAIL": 0, "verifiers_run_ok": 1, "ledger": "verified", "python": "3.14.4"}` |
+| [COL-8](CLAIMS.md#col-8) | NOT YET TESTED | NOT TESTED | not runnable | — | None yet |
+| [TRUST-GATE](CLAIMS.md#trust-gate) | INTERNALLY REPRODUCED | SUPPORTED | **PASS** | 0.21 | `FINAL RESULT: VERIFIED` |
+| [TRUST-PBFT](CLAIMS.md#trust-pbft) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | not runnable | — | See each evidence folder |
+| [TRUST-TLA](CLAIMS.md#trust-tla) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | not runnable | — | See the repository README |
+| [NAME-AGI](CLAIMS.md#name-agi) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 0.12 | `PASS` |
+| [RSI-CENSUS](CLAIMS.md#rsi-census) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 0.14 | `16/16 checks passed` |
 
 ## GitHub Actions
 
-Audited 2026-12-18 with `python3 tools/audit_workflows.py (GitHub API, read only)`. Of 40 repositories: 1 run evidence checks in Actions, 17 run packaging checks only (required files, manifest hashes, their own unit tests), 22 have no workflow. **A green packaging check is not a scientific result.**
+Audited 2026-12-18 with `python3 tools/audit_workflows.py (GitHub API, read only)`. Of 39 repositories: 1 run evidence checks in Actions, 17 run packaging checks only (required files, manifest hashes, their own unit tests), 21 have no workflow. **A green packaging check is not a scientific result.**
 
 | Repository | What its workflow runs | Latest run | Tested the current head? |
 |---|---|---|---|
-| [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superorganism) | packaging only | [failure, 2026-12-06](https://github.com/cainstudio/CAIN-42-Superorganism/actions/runs/47670892815) (package checks) | no |
+| [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superorganism) | packaging only | Actions turned off; last run failure, 2026-12-06 | no |
 | [cain-42-agi-rsi-claim-audit](https://github.com/cainstudio/cain-42-agi-rsi-claim-audit) | packaging only | [success, 2026-12-16](https://github.com/cainstudio/cain-42-agi-rsi-claim-audit/actions/runs/49709009219) (package checks) | yes |
 | [cain-42-claim-governed-memory](https://github.com/cainstudio/cain-42-claim-governed-memory) | packaging only | [success, 2026-12-16](https://github.com/cainstudio/cain-42-claim-governed-memory/actions/runs/49730243771) (package checks) | yes |
 | [cain-42-claim-poison-boundary](https://github.com/cainstudio/cain-42-claim-poison-boundary) | packaging only | [success, 2026-12-16](https://github.com/cainstudio/cain-42-claim-poison-boundary/actions/runs/49718898713) (package checks) | yes |
@@ -29,13 +104,12 @@ Audited 2026-12-18 with `python3 tools/audit_workflows.py (GitHub API, read only
 | [cain-42-study-oel1r](https://github.com/cainstudio/cain-42-study-oel1r) | packaging only | [success, 2026-12-07](https://github.com/cainstudio/cain-42-study-oel1r/actions/runs/47934536307) (package checks) | yes |
 | [cain-42-verifier-kits](https://github.com/cainstudio/cain-42-verifier-kits) | packaging only | [success, 2026-12-16](https://github.com/cainstudio/cain-42-verifier-kits/actions/runs/49730887425) (package checks) | yes |
 | [cain-42-verifier-redteam](https://github.com/cainstudio/cain-42-verifier-redteam) | packaging only | [success, 2026-12-16](https://github.com/cainstudio/cain-42-verifier-redteam/actions/runs/49719362686) (package checks) | yes |
-| [cain-43-independent-reproduction](https://github.com/cainstudio/cain-43-independent-reproduction) | runs evidence checks | [success, 2026-12-16](https://github.com/cainstudio/cain-43-independent-reproduction/actions/runs/49786224983) (clean-room-smoke) | yes |
-| [cain42-agi-rsi-superorganism-evidence-2026-12-14](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14) | no workflow | [success, 2026-12-17](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/actions/runs/50175852885) (pages build and deployment) | no |
+| [cain-43-independent-reproduction](https://github.com/cainstudio/cain-43-independent-reproduction) | runs evidence checks | [success, 2026-12-18](https://github.com/cainstudio/cain-43-independent-reproduction/actions/runs/50222522215) (clean-room-smoke) | yes |
 | [cain42-ascent-1-frozen-study](https://github.com/cainstudio/cain42-ascent-1-frozen-study) | no workflow | never ran | no |
 | [cain42-cie-1-inheritance-study](https://github.com/cainstudio/cain42-cie-1-inheritance-study) | no workflow | never ran | no |
 | [cain42-hiercomp-2-inverse-rsi](https://github.com/cainstudio/cain42-hiercomp-2-inverse-rsi) | no workflow | never ran | no |
 | [cain42-improver-1-self-improvement-test](https://github.com/cainstudio/cain42-improver-1-self-improvement-test) | no workflow | never ran | no |
-| [cain42-ksr81r-evidence](https://github.com/cainstudio/cain42-ksr81r-evidence) | no workflow | never ran | no |
+| [cain42-ksr81r-evidence](https://github.com/cainstudio/cain42-ksr81r-evidence) | no workflow | Actions turned off | no |
 | [cain42-mert-3-feedback-study](https://github.com/cainstudio/cain42-mert-3-feedback-study) | no workflow | never ran | no |
 | [cain42-mert2-hiercomp-fair-baseline-audit](https://github.com/cainstudio/cain42-mert2-hiercomp-fair-baseline-audit) | no workflow | never ran | no |
 | [cain42-onjob-1-learning-study](https://github.com/cainstudio/cain42-onjob-1-learning-study) | no workflow | never ran | no |
@@ -52,4 +126,4 @@ Audited 2026-12-18 with `python3 tools/audit_workflows.py (GitHub API, read only
 | [cain42-superorganism-v14-answer-judgment](https://github.com/cainstudio/cain42-superorganism-v14-answer-judgment) | no workflow | never ran | no |
 | [cain42-target-pool-pilot](https://github.com/cainstudio/cain42-target-pool-pilot) | no workflow | never ran | no |
 | [cain42-v13-fair-baseline-audit](https://github.com/cainstudio/cain42-v13-fair-baseline-audit) | no workflow | never ran | no |
-| [cainstudio](https://github.com/cainstudio/cainstudio) | packaging only | [success, 2026-12-18](https://github.com/cainstudio/cainstudio/actions/runs/50201619301) (package checks) | yes |
+| [cainstudio](https://github.com/cainstudio/cainstudio) | packaging only | [success, 2026-12-18](https://github.com/cainstudio/cainstudio/actions/runs/50221556847) (package checks) | yes |

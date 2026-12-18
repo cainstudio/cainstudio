@@ -1,0 +1,487 @@
+{
+ "date": "2026-12-18",
+ "run_at_utc": "2026-12-18T04:59:32Z",
+ "who": "CAIN-42 team (an AI agent session on the team's server); internal recheck, not independent",
+ "environment": {
+  "python": "3.14.4",
+  "machine": "x86_64",
+  "system": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "cpus": 2,
+  "network": "used only to fetch the pinned commit",
+  "limits": "time limit per checker as recorded in each row (timeout_s); 600 MB memory cap; low priority"
+ },
+ "results": [
+  {
+   "claims": [
+    "V12-P1",
+    "V12-P2"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-superorganism-v12-compounding-study",
+   "commit": "76043cc1d42374fe90bf3925e10769ecaa94a9fb",
+   "command": "python3 -I -B verify.py",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 136.78,
+   "last_line": "ALL PASS",
+   "output_sha256": "aa5d0df6b42cb9ff10dd9af09e1c03c824ee4a693f072d1389f5eb8f413a07b0",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "MERT3-P2"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-mert-3-feedback-study",
+   "commit": "a659ba261b917ee8dd82a37e8a5b4b5b9c7fd144",
+   "command": "sha256sum -c SHA256SUMS RAW.sha256 && python3 analyze.py raw.tsv | diff - RESULTS.txt",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 8.46,
+   "last_line": "raw.tsv: OK",
+   "output_sha256": "cbcfca33e7d0fde56d29ff09c4d7641a7d53134a5edcaff98c0509ebf16bc314",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "ONJOB1-H",
+    "ONJOB1-R1"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-onjob-1-learning-study",
+   "commit": "41aee07f6873789cd6ab8fbb39165c4961b9e423",
+   "command": "python3 -B verify.py",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 69.85,
+   "last_line": "OVERALL PASS",
+   "output_sha256": "9b8b41d110d2b25048b7dcff560c54eacee5b80508c2159e90df434dba70be24",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "ASCENT1-P2"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-ascent-1-frozen-study",
+   "commit": "c38c6484c81ea0889ff0df6ccbc5241c23f4771e",
+   "command": "cd ascent && sha256sum -c ../freeze/FROZEN.sha256",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 0.17,
+   "last_line": "../freeze/launch.py: OK",
+   "output_sha256": "81d820b8ef4fde1cdc3716caf5fb8c087b1ee29d4f2d1d54cbb7ea5742579db0",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "HIERCOMP2-LIB",
+    "HIERCOMP2-H10"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-hiercomp-2-inverse-rsi",
+   "commit": "4aaa80f7655e846f4460416d59c2ef405237347f",
+   "command": "python3 -I -B verifier/verify_hiercomp2_offline.py",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 40.63,
+   "last_line": "OFFLINE VERIFICATION TOTAL: 8/8 PASS",
+   "output_sha256": "ac4eb245cacbc77dee96d82d0f17aeda96f9111c7a356366c20ec0d1a3d8dcc1",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "LINEAGE3"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-rsi-lineage3-2026-12-15",
+   "commit": "6213cff5e109541dc07e4aa8d1f744d9e31611b3",
+   "command": "cd CAIN42_RSI_LINEAGE3_2026-12-15 && python3 -I verify_lineage3_offline.py",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 130.14,
+   "last_line": "VERIFY: PASS (0 errors)",
+   "output_sha256": "803938c9da48df316e23de3a6e1f77a1bdab8012b74897105f5ba785914f766d",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "V13-AUDIT"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-v13-fair-baseline-audit",
+   "commit": "385d0d14722d72076bef87be87d4852c7a0858b9",
+   "command": "python3 -B verify.py",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 17.65,
+   "last_line": "OVERALL PASS",
+   "output_sha256": "b5d19384269e422da5cb997aea0542fdf419ec08000c5ae1079e447d6e576974",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "MERT2-AUDIT"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-mert2-hiercomp-fair-baseline-audit",
+   "commit": "4c766b8f7221a42f31d9790c130417b8df1c95d8",
+   "command": "python3 -B verify.py",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 13.72,
+   "last_line": "OVERALL PASS",
+   "output_sha256": "54a5cc59e93ec4dc1d5e0fefbe7f34c3e4a51c597cea50875e9f40f58c7dcc85",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "V14-P1"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-superorganism-v14-answer-judgment",
+   "commit": "faf571eca2d2f74e21138c6cf149da66007ca9fb",
+   "command": "python3 -B verify.py",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 15.67,
+   "last_line": "ALL PASS",
+   "output_sha256": "1f8052ffe0524438ebce7a8d90820b44770eae3aed8e7eaede7a47f766b46238",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "TARGETPOOL"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-target-pool-pilot",
+   "commit": "f4d22799a0ba91753b5d3b88a15b54940373049e",
+   "command": "bash verify.sh",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 1.8,
+   "last_line": "ALL CHECKS PASSED",
+   "output_sha256": "ecf1ea77e5c9cdbcdf4eb6980756c79ef1cf03bc405cdd322f3bea04e423d733",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "RSE3"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-rse-3-inverse-cv-study",
+   "commit": "2985542a12c2ba4db7b94338df5a2a8884082d55",
+   "command": "python3 verifier/verify_rse3_offline.py",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 0.35,
+   "last_line": "VERIFIER 18/18",
+   "output_sha256": "59393e9432a7b26a2e946683ede4ce2a911585cd06b86b75e4dd98572cec8c5e",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "RSE4"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-rse-4-exact-state-dp-study",
+   "commit": "4f0070a4d1dd961c7c4db1ac72b011af4747c31d",
+   "command": "python3 verifier/verify_rse4_offline.py",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 0.53,
+   "last_line": "VERIFIER 18/18",
+   "output_sha256": "944549d44bc5aa9856eb410a193f522f13922c61f5b70d76a4ca3ee4aeebfbbb",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "RSE2-H1",
+    "RSE2-FU1",
+    "RSE2-FU2",
+    "CHOOSER-1"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-rse-2-logiccirc-study",
+   "commit": "620d498066c3f594b07ffbc507ec4b00eb54e3b5",
+   "command": "bash verify.sh",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 56.89,
+   "last_line": "ALL CHECKS PASSED",
+   "output_sha256": "af9f449b8d50bc1450c4068a100d0c724fdf81834e4a2621601b622507896b44",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "IMPROVER1"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-improver-1-self-improvement-test",
+   "commit": "e3a298f2c0ca1c85c83fdb3740bd4047d5261433",
+   "command": "./verify.sh",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 190.03,
+   "last_line": "PASS",
+   "output_sha256": "acb6ffa6b86b6c1b8f5a98b496ac66c760653ddef536483ee77bfb8cce88afc6",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "COL-1"
+   ],
+   "repository": "https://github.com/cainstudio/cain-42-claim-governed-memory",
+   "commit": "ed8c34c5c015743681515e77f95867675c1d4593",
+   "command": "python3 verify_all.py --full e420m-division-of-labour-2026-11-27",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 0.71,
+   "last_line": "{\"kit\": \"2.1.0\", \"mode\": \"full\", \"bundles\": 1, \"PASS\": 1, \"PARTIAL\": 0, \"UNSUPPORTED\": 0, \"BLOCKED\": 0, \"FAIL\": 0, \"verifiers_run_ok\": 1, \"ledger\": \"verified\", \"python\": \"3.14.4\"}",
+   "output_sha256": "cc0e78a56ac16060ef152b88501abb3d83477e05090929bcb8ff03fcecf23fee",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "COL-2"
+   ],
+   "repository": "https://github.com/cainstudio/cain-42-claim-governed-memory",
+   "commit": "ed8c34c5c015743681515e77f95867675c1d4593",
+   "command": "python3 verify_all.py --full e419s-memory-scaling-law-2026-11-27",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 3.45,
+   "last_line": "{\"kit\": \"2.1.0\", \"mode\": \"full\", \"bundles\": 1, \"PASS\": 1, \"PARTIAL\": 0, \"UNSUPPORTED\": 0, \"BLOCKED\": 0, \"FAIL\": 0, \"verifiers_run_ok\": 1, \"ledger\": \"verified\", \"python\": \"3.14.4\"}",
+   "output_sha256": "86a350f9eef7e2f38aaed9ad91d4b85caac7616527197edb5ab9cdead2559a68",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "COL-3"
+   ],
+   "repository": "https://github.com/cainstudio/cain-42-claim-governed-memory",
+   "commit": "ed8c34c5c015743681515e77f95867675c1d4593",
+   "command": "python3 verify_all.py --full ksr28-persistent-governed-memory-rsi-2026-12-02",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 6.33,
+   "last_line": "{\"kit\": \"2.1.0\", \"mode\": \"full\", \"bundles\": 1, \"PASS\": 1, \"PARTIAL\": 0, \"UNSUPPORTED\": 0, \"BLOCKED\": 0, \"FAIL\": 0, \"verifiers_run_ok\": 1, \"ledger\": \"verified\", \"python\": \"3.14.4\"}",
+   "output_sha256": "ed34c1276d7350ab762f2b9b5722eef69eac46f2e8ba7a188069e805bfb68985",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "COL-4"
+   ],
+   "repository": "https://github.com/cainstudio/cain-42-study-oel1r",
+   "commit": "07f2971b1a12cb142973b54740c62ed921cc69c4",
+   "command": "python3 verify_all.py --full",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 1.04,
+   "last_line": "{\"kit\": \"2.1.0\", \"mode\": \"full\", \"bundles\": 1, \"PASS\": 1, \"PARTIAL\": 0, \"UNSUPPORTED\": 0, \"BLOCKED\": 0, \"FAIL\": 0, \"verifiers_run_ok\": 1, \"ledger\": \"verified\", \"python\": \"3.14.4\"}",
+   "output_sha256": "266efb8a2d3c3c152f16902edd8cf0b8eec1642fb72b29163e975a6dec7a620d",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "COL-5"
+   ],
+   "repository": "https://github.com/cainstudio/cain-42-claim-poison-boundary",
+   "commit": "ccf35fa9ec3ad588343fd720e58b4b94c4b44c85",
+   "command": "python3 verify_all.py --full e356-superorganism-name-2026-11-26",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 0.34,
+   "last_line": "{\"kit\": \"2.1.0\", \"mode\": \"full\", \"bundles\": 1, \"PASS\": 1, \"PARTIAL\": 0, \"UNSUPPORTED\": 0, \"BLOCKED\": 0, \"FAIL\": 0, \"verifiers_run_ok\": 1, \"ledger\": \"verified\", \"python\": \"3.14.4\"}",
+   "output_sha256": "dc74cfbadfa194b1167853e2573dd015a077f59c09e49cbd6f44340d67f73847",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "COL-6"
+   ],
+   "repository": "https://github.com/cainstudio/cain-42-study-e437r",
+   "commit": "7e4386305fe33037179d501d1a9fbd309a4d0d14",
+   "command": "python3 verify_all.py --full",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 0.48,
+   "last_line": "{\"kit\": \"2.1.0\", \"mode\": \"full\", \"bundles\": 1, \"PASS\": 1, \"PARTIAL\": 0, \"UNSUPPORTED\": 0, \"BLOCKED\": 0, \"FAIL\": 0, \"verifiers_run_ok\": 1, \"ledger\": \"verified\", \"python\": \"3.14.4\"}",
+   "output_sha256": "2790e567a13d7d96b61c543c90554fd432d2bacc3ef151ef71097ccd46fa8ac7",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "COL-7"
+   ],
+   "repository": "https://github.com/cainstudio/cain-42-claim-governed-memory",
+   "commit": "ed8c34c5c015743681515e77f95867675c1d4593",
+   "command": "python3 verify_all.py --full cic4-process-self-improvement-2026-11-29",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 0.29,
+   "last_line": "{\"kit\": \"2.1.0\", \"mode\": \"full\", \"bundles\": 1, \"PASS\": 1, \"PARTIAL\": 0, \"UNSUPPORTED\": 0, \"BLOCKED\": 0, \"FAIL\": 0, \"verifiers_run_ok\": 1, \"ledger\": \"verified\", \"python\": \"3.14.4\"}",
+   "output_sha256": "8a71c3e02ad1bc6a7c205053e8c644f656901a6a6f2b96f8c1eb8b29c27f9d9b",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "TRUST-GATE"
+   ],
+   "repository": "https://github.com/cainstudio/cain-42-mcpgate",
+   "commit": "21e91b8cec4ba55513f9ff7a1ee65ad42057318d",
+   "command": "cd evidence/mcpgate-live-2026-09-27 && python3 verifiers/cain_proof_verify.py .",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 0.21,
+   "last_line": "FINAL RESULT: VERIFIED",
+   "output_sha256": "3b3aac87b56ccb89c52de0b4d1d3d1839752ae1ab76ef217b97f76f63e1bf78b",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "NAME-AGI"
+   ],
+   "repository": "https://github.com/cainstudio/cain-42-agi-rsi-claim-audit",
+   "commit": "e162b12c15c84f37d4389192bef7f882a8a2db2f",
+   "command": "python3 verify_offline.py",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 0.12,
+   "last_line": "PASS",
+   "output_sha256": "59a82dc12ae7ef91a50c8ef946d11c6ed6022c2ac5b49c158262dd0418f517ea",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "RSI-CENSUS"
+   ],
+   "repository": "https://github.com/cainstudio/CAIN-42-Superorganism",
+   "commit": "fcb641eb3832c077ec4853e03d250e6aba89b688",
+   "command": "python3 evidence/rsi-census-2026-12-11/verify_rsi_census_offline.py",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 0.14,
+   "last_line": "16/16 checks passed",
+   "output_sha256": "66597ca2d292ef0298492636122cfabfd8fa9a2778a7605470781e13448864d0",
+   "timeout_s": 240
+  },
+  {
+   "claims": [
+    "KSR143R"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-rsi-evidence-atlas",
+   "commit": "ff4b528fbb1252ed35ad0b7793db9d1d7996b2d4",
+   "command": "python3 -I research/KSR-143R/verify_ksr143r_public.py research/KSR-143R",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 0.13,
+   "last_line": "SUMMARY: ALL CHECKS PASSED",
+   "output_sha256": "911f523372b6d3fbd1411cbb14114e44e64232a103e852f9a03702e806fd5353",
+   "timeout_s": 1200
+  },
+  {
+   "claims": [
+    "SCI1-T1",
+    "SCI1-T3"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-sci-1-physics-law-study",
+   "commit": "949dad8b98542c99afe1664e61dc50cfddca70c8",
+   "command": "bash verify.sh",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 246.71,
+   "last_line": "ALL CHECKS PASS",
+   "output_sha256": "dba27de025f57ee7fe2aa4362496b9bc4b02cd0a2bccad9ea91c972362cd4fac",
+   "timeout_s": 1200
+  },
+  {
+   "claims": [
+    "SEQREC1-H1",
+    "SEQREC1-H2"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-seqrec-1-self-training",
+   "commit": "1610a2938784d1e492ee2d72e8475b00c9b56eb4",
+   "command": "python3 -I -B verify.py ; python3 -I -B tamper_test.py",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 549.24,
+   "last_line": "4 of 4 rejected",
+   "output_sha256": "b1b35539dbc3c92ef395a897e4ceef09db186eaf0dc282373aca662a3208e8cf",
+   "timeout_s": 1200
+  },
+  {
+   "claims": [
+    "CIE1-T1",
+    "CIE1-T9"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-cie-1-inheritance-study",
+   "commit": "9c325586505c6f3e0a73f303c389846ba9795660",
+   "command": "./verify.sh",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 895.24,
+   "last_line": "PASS",
+   "output_sha256": "e177d3124f38785a20349dc6669565e3777f7c60c0483ea6665b24df67ecb53d",
+   "timeout_s": 1200
+  },
+  {
+   "claims": [
+    "QUICK-KSR81R"
+   ],
+   "repository": "https://github.com/cainstudio/cain-43-independent-reproduction",
+   "commit": "96d7f06a37d9faf884845b4f3979248e8bc5046f",
+   "command": "./VERIFY_QUICK.sh",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 9.18,
+   "last_line": "QUICK INTEGRITY CHECK: PASS (7/7 steps) \u2014 integrity only; run ./VERIFY_FULL.sh to execute the engine",
+   "output_sha256": "ab5698b52d965ea27f940a9c9178d13b7bf9031396ca149dee8cea6f090ce44a",
+   "timeout_s": 600
+  },
+  {
+   "claims": [
+    "TAMPER-KSR81R"
+   ],
+   "repository": "https://github.com/cainstudio/cain-43-independent-reproduction",
+   "commit": "96d7f06a37d9faf884845b4f3979248e8bc5046f",
+   "command": "printf ' ' >> data/sealed/KSR81R_RAW_RESULTS/seed_1000.json; if ./VERIFY_QUICK.sh >/dev/null; then echo TAMPER NOT DETECTED; exit 1; fi; git checkout -q -- data/sealed; rm cain/ksr81r/meta.py; if ./VERIFY_QUICK.sh >/dev/null; then echo MISSING FILE NOT DETECTED; exit 1; fi; echo REJECTED: changed sealed file and missing engine file",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 14.2,
+   "last_line": "REJECTED: changed sealed file and missing engine file",
+   "output_sha256": "416aeaa34c6cd2f0381b9025e94c6e65dcf920921701a212dc92b8af2665f5ee",
+   "timeout_s": 600
+  },
+  {
+   "claims": [
+    "REDTEAM"
+   ],
+   "repository": "https://github.com/cainstudio/cain-42-verifier-redteam",
+   "commit": "a6f319b4e5063f53279ec377ddb251fcde335013",
+   "command": "python3 -I -B tamper.py",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 7.69,
+   "last_line": "8 bundles tested; 0 failures",
+   "output_sha256": "09aea3d97cb3b9d87c64331246858d5db46b2509032a9077d9ee00b7383b593f",
+   "timeout_s": 600
+  },
+  {
+   "claims": [
+    "ATLAS-PR8"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-rsi-evidence-atlas",
+   "commit": "2af3f55680742aaef210d6cbfaa4895d665593d6",
+   "command": "python3 -I -B tools/check_atlas.py",
+   "result": "PASS",
+   "exit_code": 0,
+   "seconds": 0.19,
+   "last_line": "ATLAS CHECK PASS",
+   "output_sha256": "9a450af58fe022197c859e317c9b9a70a0f123cd138df97e40620a3d1b800a08",
+   "timeout_s": 300
+  },
+  {
+   "claims": [
+    "ATLAS-MAIN"
+   ],
+   "repository": "https://github.com/cainstudio/cain42-rsi-evidence-atlas",
+   "commit": "03e0cd712f3a5d23c97f66e418dd0f9010574535",
+   "command": "python3 -I -B tools/check_atlas.py",
+   "timeout_s": 300,
+   "result": "FAIL",
+   "exit_code": 1,
+   "seconds": 0.35,
+   "last_line": "ATLAS CHECK FAIL",
+   "output_sha256": "1c15966400ab92a76c741e3f3eaa25c620917c29b34ebca838f76bbe68b64ffe",
+   "tail": "PROBLEM: zero replication counter in research/KSR-163/KSR163_PROJECT_SINGULARITY_REPORT.md:5\nPROBLEM: zero replication counter in research/KSR-151/KSR151_KSR150_FORENSIC_RECONCILIATION.md:3\nPROBLEM: zero replication counter in research/KSR-151/KSR151_INDEPENDENT_REPRODUCTION.md:3\nPROBLEM: zero replication counter in research/KSR-152/KSR152_BENCHMARK.md:3\nPROBLEM: zero replication counter in research/GENESIS/GENESIS_EXECUTION_LOG.md:94\nPROBLEM: zero replication counter in research/KSR-161/KSR161_FINAL_REPORT.md:3\nchecked 504 files, 757 claims (VERIFIED BOUNDED RSI 0, PARTIALLY VERIFIED RSI 2, SUPPORTING RSI MECHANISM 203, RELATED BUT NOT RSI 147, INCONCLUSIVE 172, FAILED OR CONTRADICTED 184, UNTESTED OR BLOCKED 49)\nATLAS CHECK FAIL"
+  }
+ ]
+}

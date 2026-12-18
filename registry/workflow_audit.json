@@ -8,6 +8,7 @@
    "head": "67565ce811cc5ba1eb88e3dd1fa5b3b37f53754e",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": false,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -34,6 +35,7 @@
    "head": "e162b12c15c84f37d4389192bef7f882a8a2db2f",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -60,6 +62,7 @@
    "head": "ed8c34c5c015743681515e77f95867675c1d4593",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -86,6 +89,7 @@
    "head": "ccf35fa9ec3ad588343fd720e58b4b94c4b44c85",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -112,6 +116,7 @@
    "head": "9595674003fa9ab3fa546dacb378e55fb6e89bc9",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -138,6 +143,7 @@
    "head": "d74012e9bc9bdf4407e831060498285794105ae9",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -164,6 +170,7 @@
    "head": "730909e2b5df357e69a74b760d2ed452ddef01ad",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -190,6 +197,7 @@
    "head": "a5a1306f857f891e650d3db1498c42975c677143",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -216,6 +224,7 @@
    "head": "05621e7c87467dda46487a620318d17e420c8c2a",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -242,6 +251,7 @@
    "head": "98a0c7c80f511bb755e5dde72c8ef717cfbd7c4e",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -268,6 +278,7 @@
    "head": "a2010659d5c54241ffae8c3a8bb3342a5fadba72",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -294,6 +305,7 @@
    "head": "52ea882b5909618330010c5c318afbf2f08c4870",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -320,6 +332,7 @@
    "head": "7e4386305fe33037179d501d1a9fbd309a4d0d14",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -346,6 +359,7 @@
    "head": "07f2971b1a12cb142973b54740c62ed921cc69c4",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -372,6 +386,7 @@
    "head": "4b5c087ff8c18cda9cb04f14a35caf548eb86045",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -398,6 +413,7 @@
    "head": "a6f319b4e5063f53279ec377ddb251fcde335013",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -421,9 +437,10 @@
   {
    "repository": "https://github.com/cainstudio/cain-43-independent-reproduction",
    "default_branch": "main",
-   "head": "c65c37afa1ba1fd5d9639f6cc711c63335f06b90",
+   "head": "c3337e136080a500e71dcf68b1f429d8b344e697",
    "license": "Apache-2.0",
-   "has_security_md": false,
+   "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "clean-room.yml",
@@ -440,27 +457,10 @@
     "workflow": "clean-room-smoke",
     "conclusion": "success",
     "status": "completed",
-    "sha": "c65c37afa1ba1fd5d9639f6cc711c63335f06b90",
-    "date": "2026-12-16T11:29:45Z",
-    "url": "https://github.com/cainstudio/cain-43-independent-reproduction/actions/runs/49786224983",
+    "sha": "c3337e136080a500e71dcf68b1f429d8b344e697",
+    "date": "2026-12-18T04:09:26Z",
+    "url": "https://github.com/cainstudio/cain-43-independent-reproduction/actions/runs/50222522215",
     "tested_current_head": true
-   }
-  },
-  {
-   "repository": "https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14",
-   "default_branch": "main",
-   "head": "0551d3397c1dcc0790629acf2173c51974fb7b6b",
-   "license": "Apache-2.0",
-   "has_security_md": false,
-   "workflows": [],
-   "latest_run": {
-    "workflow": "pages build and deployment",
-    "conclusion": "success",
-    "status": "completed",
-    "sha": "8c930d1a5481ecd1f576f704be4adcddf3f287b5",
-    "date": "2026-12-17T22:43:55Z",
-    "url": "https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/actions/runs/50175852885",
-    "tested_current_head": false
    }
   },
   {
@@ -469,6 +469,7 @@
    "head": "c38c6484c81ea0889ff0df6ccbc5241c23f4771e",
    "license": "NOASSERTION",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -478,6 +479,7 @@
    "head": "9c325586505c6f3e0a73f303c389846ba9795660",
    "license": "Apache-2.0",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -487,6 +489,7 @@
    "head": "4aaa80f7655e846f4460416d59c2ef405237347f",
    "license": "MIT",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -496,6 +499,7 @@
    "head": "e3a298f2c0ca1c85c83fdb3740bd4047d5261433",
    "license": "Apache-2.0",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -505,6 +509,7 @@
    "head": "f1bf2806bceba9b5856f819fb33f1451cd2b0b42",
    "license": "NOASSERTION",
    "has_security_md": false,
+   "actions_enabled": false,
    "workflows": [],
    "latest_run": null
   },
@@ -514,6 +519,7 @@
    "head": "a659ba261b917ee8dd82a37e8a5b4b5b9c7fd144",
    "license": null,
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -523,6 +529,7 @@
    "head": "4c766b8f7221a42f31d9790c130417b8df1c95d8",
    "license": "MIT",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -532,6 +539,7 @@
    "head": "41aee07f6873789cd6ab8fbb39165c4961b9e423",
    "license": "MIT",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -541,6 +549,7 @@
    "head": "80a8d0fcb7c65c6f199d3836f27443dce2f0e651",
    "license": "MIT",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -550,6 +559,7 @@
    "head": "620d498066c3f594b07ffbc507ec4b00eb54e3b5",
    "license": "MIT",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -559,6 +569,7 @@
    "head": "2985542a12c2ba4db7b94338df5a2a8884082d55",
    "license": "MIT",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -568,15 +579,17 @@
    "head": "4f0070a4d1dd961c7c4db1ac72b011af4747c31d",
    "license": "MIT",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
   {
    "repository": "https://github.com/cainstudio/cain42-rsi-evidence-atlas",
    "default_branch": "main",
-   "head": "4924dc5c67b043061f53c29e1166948b62246d45",
+   "head": "03e0cd712f3a5d23c97f66e418dd0f9010574535",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -586,6 +599,7 @@
    "head": "ce1511fa86cc6875f9497d6d3646a2231f4e8527",
    "license": null,
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -595,6 +609,7 @@
    "head": "6213cff5e109541dc07e4aa8d1f744d9e31611b3",
    "license": null,
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -604,6 +619,7 @@
    "head": "949dad8b98542c99afe1664e61dc50cfddca70c8",
    "license": "MIT",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -613,6 +629,7 @@
    "head": "1610a2938784d1e492ee2d72e8475b00c9b56eb4",
    "license": null,
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -622,6 +639,7 @@
    "head": "76043cc1d42374fe90bf3925e10769ecaa94a9fb",
    "license": "MIT",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -631,6 +649,7 @@
    "head": "faf571eca2d2f74e21138c6cf149da66007ca9fb",
    "license": "MIT",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -640,6 +659,7 @@
    "head": "f4d22799a0ba91753b5d3b88a15b54940373049e",
    "license": "MIT",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
@@ -649,15 +669,17 @@
    "head": "385d0d14722d72076bef87be87d4852c7a0858b9",
    "license": "MIT",
    "has_security_md": false,
+   "actions_enabled": true,
    "workflows": [],
    "latest_run": null
   },
   {
    "repository": "https://github.com/cainstudio/cainstudio",
    "default_branch": "main",
-   "head": "e368088d366c01f30dbd6afd146c333649580814",
+   "head": "aec9cd82db5d99f9d3e19615f3ad599d7ff2fbc1",
    "license": "Apache-2.0",
    "has_security_md": true,
+   "actions_enabled": true,
    "workflows": [
     {
      "file": "package-checks.yml",
@@ -672,9 +694,9 @@
     "workflow": "package checks",
     "conclusion": "success",
     "status": "completed",
-    "sha": "e368088d366c01f30dbd6afd146c333649580814",
-    "date": "2026-12-18T01:30:04Z",
-    "url": "https://github.com/cainstudio/cainstudio/actions/runs/50201619301",
+    "sha": "aec9cd82db5d99f9d3e19615f3ad599d7ff2fbc1",
+    "date": "2026-12-18T04:01:54Z",
+    "url": "https://github.com/cainstudio/cainstudio/actions/runs/50221556847",
     "tested_current_head": true
    }
   }

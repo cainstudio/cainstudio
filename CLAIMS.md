@@ -245,9 +245,9 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 - **Compared with:** Frozen improver with its library kept
 - **Statistics:** 40 fresh seeds
 - **Plan published first?:** See the correction page.
-- **Evidence files:** [cain42-agi-rsi-superorganism-evidence-2026-12-14](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/tree/6ba77f4cdd3bf6a8067cbe243da3ea4f1facdb2f)
-- **Check it:** https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/README.md#3-ksr-81r
-- **Checked by us:** Internal. Report only: we found no public code to rerun KSR-143R, so this correction cannot yet be rechecked from public files. The correction was read, not rerun.
+- **Evidence files:** [cain42-rsi-evidence-atlas](https://github.com/cainstudio/cain42-rsi-evidence-atlas/tree/ff4b528fbb1252ed35ad0b7793db9d1d7996b2d4)
+- **Check it:** `python3 -I research/KSR-143R/verify_ksr143r_public.py research/KSR-143R`
+- **Checked by us:** Internal. Code, plan and reports published 18 December 2026 in the atlas (research/KSR-143R). The original per-seed rows were never committed; the published rows were regenerated on 18 December with the public engine and match the reported numbers. The earlier KSR-20 rerun (experiment A) is report only.
 - **Checked by outsiders:** None for this study. The two outside checks (Amanda: signed paid offline review of published files; Darla Brown: signed reproduction of KSR-81R only) did not cover it.
 - **Limits:** Constructed tasks
 - **What would change this:** A fresh run above the 0.05 bar with the library kept in both arms.
