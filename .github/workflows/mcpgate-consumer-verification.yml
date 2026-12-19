@@ -1,0 +1,77 @@
+name: MCPGate external consumer verification
+
+on:
+  push:
+    branches: [mcpgate-action-verification]
+
+permissions:
+  contents: read
+
+jobs:
+  allowed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+      - id: gate
+        uses: cainstudio/cain42-mcpgate-core@4dd12afc8637643c3c102c5830c62c17a2787e4a
+        with:
+          policy: examples/mcpgate-consumer/policy.json
+          request: '{"tool":"read_project_status","args":{"scope":"repository"}}'
+          receipts: artifacts/allowed.jsonl
+      - uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08 # v4
+        with:
+          name: mcpgate-allowed-receipts
+          path: artifacts/allowed.jsonl
+
+  denied:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+      - id: gate
+        continue-on-error: true
+        uses: cainstudio/cain42-mcpgate-core@4dd12afc8637643c3c102c5830c62c17a2787e4a
+        with:
+          policy: examples/mcpgate-consumer/policy.json
+          request: '{"tool":"shell","args":{"command":"synthetic-denied-operation"}}'
+          receipts: artifacts/denied.jsonl
+      - name: Assert denied behavior
+        env:
+          OUTCOME: ${{ steps.gate.outcome }}
+          DECISION: ${{ steps.gate.outputs.decision }}
+        run: |
+          test "$OUTCOME" = failure
+          test "$DECISION" = deny
+          test -s artifacts/denied.jsonl
+      - uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08 # v4
+        with:
+          name: mcpgate-denied-receipts
+          path: artifacts/denied.jsonl
+
+  invalid-policy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+      - id: gate
+        continue-on-error: true
+        uses: cainstudio/cain42-mcpgate-core@4dd12afc8637643c3c102c5830c62c17a2787e4a
+        with:
+          policy: examples/mcpgate-consumer/invalid-policy.json
+      - name: Assert invalid policy fails
+        env:
+          OUTCOME: ${{ steps.gate.outcome }}
+        run: test "$OUTCOME" = failure
+
+  evaluation-error:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
+      - id: gate
+        continue-on-error: true
+        uses: cainstudio/cain42-mcpgate-core@4dd12afc8637643c3c102c5830c62c17a2787e4a
+        with:
+          policy: examples/mcpgate-consumer/policy.json
+          request: '{"tool":'
+      - name: Assert evaluation error fails
+        env:
+          OUTCOME: ${{ steps.gate.outcome }}
+        run: test "$OUTCOME" = failure

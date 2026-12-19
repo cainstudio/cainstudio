@@ -1,0 +1,13 @@
+{
+  "version": "1",
+  "name": "consumer-verification",
+  "default": "deny",
+  "rules": [
+    {
+      "id": "allow-status",
+      "tool": "read_project_status",
+      "action": "allow",
+      "reason": "Synthetic read-only consumer test."
+    }
+  ]
+}

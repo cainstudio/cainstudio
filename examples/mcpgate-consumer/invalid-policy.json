@@ -1,0 +1,6 @@
+{
+  "version": "1",
+  "name": "invalid-consumer-policy",
+  "default": "not-a-decision",
+  "rules": []
+}
