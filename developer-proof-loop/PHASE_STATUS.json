@@ -1,0 +1,28 @@
+{
+  "phase": "CAIN-42 Flagship Launch",
+  "status": "LOCAL_RELEASE_CANDIDATE",
+  "publication": "NOT_PERFORMED",
+  "private_code_included": false,
+  "pypi_published": false,
+  "github_changes": false,
+  "cli_verified": true,
+  "workflow_stages": [
+    "PROOFLOOP",
+    "FALSEWORK",
+    "KEYSTONE",
+    "CAIN-42 VERIFICATION"
+  ],
+  "tests": {
+    "command": "PYTHONPATH=src pytest -q tests",
+    "result": "9 passed"
+  },
+  "scientific_disclosures": {
+    "AGI": "NOT ESTABLISHED",
+    "RSI": "EXPERIMENTAL"
+  },
+  "blocking_approvals": [
+    "Owner-approved license and publication decision",
+    "Legal review of package provenance and dependencies",
+    "Security review of GitHub Action and target-test execution model"
+  ]
+}

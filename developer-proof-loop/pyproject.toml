@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cain42-developer-proof-loop"
+version = "0.1.0"
+description = "Free local prove-find-fix-verify workflow for developer repositories."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "UNDECIDED - OWNER APPROVAL REQUIRED"}
+authors = [{name = "FIRME AI CORPORATION"}]
+dependencies = []
+
+[project.scripts]
+cain = "cain_proof_loop.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

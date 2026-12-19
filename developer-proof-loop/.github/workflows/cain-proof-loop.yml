@@ -1,0 +1,30 @@
+name: CAIN-42 Developer Proof Loop
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  proof-loop:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Run CAIN-42 proof loop
+        uses: ./.github/actions/cain-proof-loop
+      - name: Upload evidence receipt
+        uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08
+        with:
+          name: cain-proof-loop-receipt
+          path: .cain-proof-loop/*.json
+      - name: Publish summary
+        if: always()
+        shell: bash
+        run: |
+          echo "## CAIN-42 Developer Proof Loop" >> "$GITHUB_STEP_SUMMARY"
+          echo "Analysis-only workflow; no source modification, push, or merge." >> "$GITHUB_STEP_SUMMARY"

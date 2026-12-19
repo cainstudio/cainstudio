@@ -1,3 +1,25 @@
+# CAIN-42 DEVELOPER PROOF LOOP
+
+## PROVE → FIND → FIX → VERIFY
+
+### FREE DEVELOPER TOOLING
+
+**PROOFLOOP + FALSEWORK + KEYSTONE + CAIN-42**
+
+Establish a repository baseline, find actionable problems, prepare an approval-gated fix, and independently verify the result — locally, without uploading proprietary source code.
+
+**Start here:** [CAIN-42 Developer Proof Loop](./developer-proof-loop/) is the flagship free developer workflow.
+
+```bash
+cd developer-proof-loop
+python3 -m pip install -e .
+cain check .
+```
+
+The package is not yet published to PyPI. The default workflow is read-only: no automatic edits, pushes, merges, or cloud account are required. Read the [quickstart](./developer-proof-loop/QUICKSTART.md), [architecture](./developer-proof-loop/ARCHITECTURE.md), and [GitHub Action guide](./developer-proof-loop/GITHUB_ACTION.md).
+
+**AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.**
+
 # CAIN-42
 
 ## GOVERNED AI INFRASTRUCTURE
@@ -14,9 +36,9 @@ CAIN-42 builds governed infrastructure for AI agents, multi-agent systems, enter
 
 ## NO AUTHORIZATION → NO EXECUTION
 
-The portfolio below turns that operating model into inspectable evaluators, memory systems, policy controls, evidence primitives, and assurance tools. Product names and repository mappings are verified against the `cainstudio` organization as of 19 December 2026.
+The catalog below is the single authoritative directory of CAIN-42's open-core MVP products. Repository mappings were verified against the `cainstudio` organization on 19 December 2026.
 
-## Open-Core Product Portfolio
+## The 18 Products
 
 ### A. Governed Memory
 
@@ -32,95 +54,124 @@ The portfolio below turns that operating model into inspectable evaluators, memo
 |---:|---|---|---|
 | **04** | **Memory Poison IR** | Deterministically evaluates chain integrity, unsigned writes, authority grants, replays, overwrites, tenant leaks, containment, and timeline ordering. | [cain42-memory-poison-ir](https://github.com/cainstudio/cain42-memory-poison-ir) |
 | **05** | **Superorganism Efficiency** | Compares collective, isolated, fixed, and single-generalist baselines with efficiency and poison-governance checks. | [cain42-superorganism-efficiency](https://github.com/cainstudio/cain42-superorganism-efficiency) |
-| **06** | **OneMemory Vault** | Provides a privacy evaluator for the OneMemory Vault product concept. | [cain42-onememory-vault](https://github.com/cainstudio/cain42-onememory-vault) |
+| **06** | **Quorum Law Audit** | Evaluates whether agent actions are allowed, denied, or require approvals from specified roles. | [cain42-quorum-audit](https://github.com/cainstudio/cain42-quorum-audit) |
 
 ### C. Agent Execution and Trust
 
 | # | Product | What it does | Implementation |
 |---:|---|---|---|
-| **07** | **Quorum Law Audit** | Evaluates whether agent actions are allowed, denied, or require approvals from specified roles. | [cain42-quorum-audit](https://github.com/cainstudio/cain42-quorum-audit) |
-| **08** | **Action Receipts API** | Creates hash-chained, verifiable receipts for agent actions with an offline verifier and manifest checks. | [cain42-action-receipts](https://github.com/cainstudio/cain42-action-receipts) |
-| **09** | **Swarm Circuit Breaker** | Detects repeat loops, cost and depth ceiling trips, and missing halt or evidence conditions. | [cain42-swarm-circuit-breaker](https://github.com/cainstudio/cain42-swarm-circuit-breaker) |
+| **07** | **Action Receipts API** | Creates hash-chained, verifiable receipts for agent actions with an offline verifier and manifest checks. | [cain42-action-receipts](https://github.com/cainstudio/cain42-action-receipts) |
+| **08** | **Swarm Circuit Breaker** | Detects repeat loops, cost and depth ceiling trips, and missing halt or evidence conditions. | [cain42-swarm-circuit-breaker](https://github.com/cainstudio/cain42-swarm-circuit-breaker) |
+| **09** | **Multi-Agent Regression Lab** | Runs deterministic baseline-versus-candidate evaluation on aligned scenario outcomes with an exact McNemar-style test. | [cain42-multi-agent-regression-lab](https://github.com/cainstudio/cain42-multi-agent-regression-lab) |
 
 ### D. Testing and Enterprise Assurance
 
 | # | Product | What it does | Implementation |
 |---:|---|---|---|
-| **10** | **Multi-Agent Regression Lab** | Runs deterministic baseline-versus-candidate evaluation on aligned scenario outcomes with an exact McNemar-style test. | [cain42-multi-agent-regression-lab](https://github.com/cainstudio/cain42-multi-agent-regression-lab) |
-| **11** | **Vendor Due Diligence** | Scores vendor evidence across authority, evidence, containment, memory, and exit domains. | [cain42-vendor-due-diligence](https://github.com/cainstudio/cain42-vendor-due-diligence) |
-| **12** | **EU AI Act Evidence** | Produces technical evidence-readiness and evidence-gap signals mapped to selected EU AI Act articles; it is not legal compliance. | [cain42-eu-ai-act-evidence](https://github.com/cainstudio/cain42-eu-ai-act-evidence) |
+| **10** | **Vendor Due Diligence** | Scores vendor evidence across authority, evidence, containment, memory, and exit domains. | [cain42-vendor-due-diligence](https://github.com/cainstudio/cain42-vendor-due-diligence) |
+| **11** | **EU AI Act Evidence** | Produces technical evidence-readiness and evidence-gap signals mapped to selected EU AI Act articles; it is not legal compliance. | [cain42-eu-ai-act-evidence](https://github.com/cainstudio/cain42-eu-ai-act-evidence) |
+| **12** | **Underwriting API** | Produces a technical agent-risk score and tier from supplied metrics; it is not a binder, quote, or coverage decision. | [cain42-underwriting-api](https://github.com/cainstudio/cain42-underwriting-api) |
 
 ### E. Governance and Financial Systems
 
 | # | Product | What it does | Implementation |
 |---:|---|---|---|
-| **13** | **Underwriting API** | Produces a technical agent-risk score and tier from supplied metrics; it is not a binder, quote, or coverage decision. | [cain42-underwriting-api](https://github.com/cainstudio/cain42-underwriting-api) |
-| **14** | **Sovereign Trust Fabric** | Evaluates air-gap, BYOK, quorum, residency, offline verification, SBOM, update ceremony, latency, and cloud-dependency readiness. | [cain42-sovereign-trust-fabric](https://github.com/cainstudio/cain42-sovereign-trust-fabric) |
-| **15** | **Board Governance Pack** | Provides a deterministic evaluator for board-level agent governance controls. | [cain42-board-governance-pack](https://github.com/cainstudio/cain42-board-governance-pack) |
+| **13** | **Sovereign Trust Fabric** | Evaluates air-gap, BYOK, quorum, residency, offline verification, SBOM, update ceremony, latency, and cloud-dependency readiness. | [cain42-sovereign-trust-fabric](https://github.com/cainstudio/cain42-sovereign-trust-fabric) |
+| **14** | **Board Governance Pack** | Provides a deterministic evaluator for board-level agent governance controls. | [cain42-board-governance-pack](https://github.com/cainstudio/cain42-board-governance-pack) |
+| **15** | **Proof-Working AI Employee** | Provides a deterministic evaluator for proof-working AI employee workflows. | [cain42-proof-working-ai-employee](https://github.com/cainstudio/cain42-proof-working-ai-employee) |
 
 ### F. Provenance and Agent Applications
 
 | # | Product | What it does | Implementation |
 |---:|---|---|---|
-| **16** | **Proof-Working AI Employee** | Provides a deterministic evaluator for proof-working AI employee workflows. | [cain42-proof-working-ai-employee](https://github.com/cainstudio/cain42-proof-working-ai-employee) |
-| **17** | **Creator Provenance Studio** | Provides an evaluator for creator and content provenance workflows; it is not legal copyright advice. | [cain42-creator-provenance-studio](https://github.com/cainstudio/cain42-creator-provenance-studio) |
+| **16** | **Creator Provenance Studio** | Provides an evaluator for creator and content provenance workflows; it is not legal copyright advice. | [cain42-creator-provenance-studio](https://github.com/cainstudio/cain42-creator-provenance-studio) |
+| **17** | **OneMemory Vault** | Provides a privacy evaluator for the vault product concept. | [cain42-onememory-vault](https://github.com/cainstudio/cain42-onememory-vault) |
 | **18** | **AgentScam Shield** | Produces risk signals for agent-scam scenarios; it is not fraud adjudication or a guarantee. | [cain42-agentscam-shield](https://github.com/cainstudio/cain42-agentscam-shield) |
 
-## What Open Core Means
+## How Open Core Works
 
 - Selected CAIN-42 components are available for public inspection, testing, and development.
-- Each standalone repository governs its own license and contribution terms. The 16 audited standalone product repositories expose Apache-2.0 licensing; always read the repository's current `LICENSE` before reuse.
-- Open-core availability does **not** mean every CAIN-42 research system is open source.
-- Proprietary research engines, private infrastructure, and unreleased research implementations remain outside this product catalog unless explicitly authorized.
-- Public verification evidence does not automatically disclose proprietary implementation details.
+- Each standalone repository governs its own license and contribution terms. Read the repository's current `LICENSE` before reuse; no blanket license is applied to this catalog.
+- Hosted or managed services may provide capabilities beyond the public repositories.
+- Proprietary research engines, private infrastructure, and unreleased research implementations remain outside the public product catalog unless explicitly authorized.
+- Public scientific evidence and verification packages do not automatically disclose proprietary implementation details.
 
-## Explore the Ecosystem
+## CAIN-42 Ecosystem
 
-- [CAIN Studio](https://cainstudio.online) — the CAIN-42 product and platform home.
+- [CAIN Studio](https://cainstudio.online) — CAIN-42's platform and product home.
 - [MCPGate](https://mcpgate.online) — policy enforcement and governed tool execution.
 - [ClawX](https://clawx.click) — agent interface, approvals, and evidence-oriented workflows.
 - [CAIN-42 on Hugging Face](https://huggingface.co/spaces/vicentenoriega/CAIN-42) — the public CAIN-42 Space.
 
-## Research Status and Evidence
+## Architecture and Governance
 
-CAIN-42 preserves a clear distinction between engineering capability and scientific claims:
+CAIN-42 separates proposal, decision, enforcement, execution, and evidence. Agents may propose work, but policy gates determine whether actions are authorized. Governed memory records provenance and state transitions; execution controls constrain tools and workflows; action receipts and audit trails preserve what happened; multi-agent governance provides quorum, regression, and circuit-breaker checks.
 
-- **AGI:** not established.
-- **RSI:** experimental.
-- **Second-order RSI and multi-generational compounding:** not established.
-- **Independent scientific replication of an RSI result:** none verified in the current profile evidence.
+The retained research architecture below documents the five-layer model, the research loop, trust boundaries, and the distinction between engineering capability and scientific evidence.
 
-For the broader research record, start with the [CAIN-42 evidence index](https://github.com/cainstudio/cain42-rsi-evidence-atlas), the [independent reproduction project](https://github.com/cainstudio/cain-43-independent-reproduction), and the [investor and technology overview](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW).
+## 1. Identity and mission
+CAIN-42 builds systems that search for programs, learn from what they find and pass it on. It then tests whether that really helped, against fair rivals, and publishes the answer either way.
 
-## Developers and Contributors
+The public identity is **CAIN-42: Governed AI Research and Experimental Recursive
+Self-Improvement System** — "governed" because changes run through an approval gate,
+"experimental" because RSI is the hypothesis under test, not a demonstrated ability.
+Open-source and proprietary are separated: research evidence, benchmarks and verifiers
+are public; product code for MCPGate and the trust fabric is private, with its evidence
+and checkers public.
 
-Start with any approved product repository above. Each standalone repository exposes its own README, source tree, tests, `CONTRIBUTING.md`, and license. Use the documented quickstart, run the repository's own tests, and open issues in the repository where you found the problem. Local test presence is not a claim of CI verification, production readiness, certification, or independent validation.
+"AGI–RSI Super Organism" is the name of the goal, not a measured ability. [Our own audit of the name](https://github.com/cainstudio/cain-42-agi-rsi-claim-audit) found that the evidence does not support it as a claim. [More on the identity](docs/IDENTITY.md).
 
-## Safety and Scope
+## 2. Where the science stands
 
-The open-core catalog is designed to make governance, authorization, evidence, and evaluation inspectable. It does not grant permission to access private systems, production data, credentials, proprietary research, or third-party infrastructure.
+| Question | Answer today |
+|---|---|
+| Is it general intelligence? | Not established. Its best engine solved 10 of 400 and 0 of 120 public reasoning puzzles ([ledger](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md#outside-tests-run-with-no-language-model), [audit](CLAIMS.md#name-agi)) |
+| Is it recursive self-improvement? | Experimental. None of our 452 study entries counted as verified RSI, and 4 as partly verified ([census](CLAIMS.md#rsi-census)) |
+| Do its gains keep compounding? | Not shown. They level off after a few rounds ([V12](CLAIMS.md#v12-p2)) |
+| Is the superorganism real? | Not established. Parts of it work in small puzzles we built ([section 11](#11-collective-intelligence-and-shared-memory)) |
+| Has anyone outside checked? | In part. [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of one engine, KSR-81R (14 of 14 main checks; run output not public yet). [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of published files in 100 repositories |
 
----
+All other results here are internal studies.
 
-## Existing CAIN-42 Research Profile
+## 3. The superorganism vision
+The goal is a group of engines in which each discovery is checked, recorded and reused by the others, so that the group learns faster than any member. It should survive losing members, reject false contributions and improve its own way of doing research.
 
-<p align="center"><img src="assets/cain42-platform-banner.svg" alt="CAIN-42: Governed AI Research and Experimental Recursive Self-Improvement System, by FIRME AI CORPORATION" width="100%"></p>
+Agents sharing a memory would not be enough to show that. We set [eight testable conditions](#11-collective-intelligence-and-shared-memory), and each one can fail.
 
-<h1 align="center">CAIN-42</h1>
-<p align="center"><strong>GOVERNED AI INFRASTRUCTURE · 18 OPEN-CORE PRODUCTS</strong></p>
+## 4. Five layers
+```mermaid
+flowchart TB
+  A["A. Research: asks questions, plans tests"] --> B["B. Discovery engine: searches, learns, invents parts"]
+  B --> C["C. Collective: engines share checked finds"]
+  C --> E["E. Scientific memory: plans, data, failures, corrections"]
+  E -->|next question| A
+  D["D. Trust and execution: permits, signs, blocks"] -.-> B
+  D -.-> C
+  D -.-> E
+```
 
-<p align="center">
-<a href="https://cainstudio.online">CAIN Studio</a> · <a href="https://mcpgate.online">MCPGate</a> · <a href="https://clawx.click">ClawX</a> · <a href="https://huggingface.co/spaces/vicentenoriega/CAIN-42">Hugging Face Space</a>
-</p>
+| Layer | What exists today | What is missing |
+|---|---|---|
+| **A. Research** | People and AI agents, mainly Claude, choose the questions and write the plans | An engine that does this itself |
+| **B. Discovery engine** | Program-search engines that learn and find reusable parts | Gains that keep compounding or carry over widely |
+| **C. Collective** | Small studies of shared memory and exchange | Tests outside puzzles we built |
+| **D. Trust and execution** | [MCPGate](https://github.com/cainstudio/cain-42-mcpgate) and [a design for servers that co-sign records](https://github.com/cainstudio/cain-42-pbft-cluster) | An outside security review |
+| **E. Scientific memory** | Public plans, raw data, failures and corrections | Outside checks of most studies |
 
-<p align="center">
-<img alt="AGI: not established" src="https://img.shields.io/badge/AGI-NOT_ESTABLISHED-6b7280">
-<img alt="RSI: experimental" src="https://img.shields.io/badge/RSI-EXPERIMENTAL-b45309">
-<img alt="Open-core products" src="https://img.shields.io/badge/OPEN--CORE_PRODUCTS-18-2563eb">
-<img alt="License: per-repo" src="https://img.shields.io/badge/LICENSE-PER_REPO-4b5563">
-</p>
+Not every study uses every layer. MERT-3, V12, SEQREC-1 and ONJOB-1 ran as standalone programs, without MCPGate. [More diagrams](docs/IDENTITY.md#diagrams).
 
-> **CAIN-42 builds governed infrastructure for AI agents, multi-agent systems, enterprise memory, authorization, execution evidence, and operational trust.**
+## 5. How the research loop works
+```mermaid
+flowchart LR
+  P[Problem] --> H[Plan and pass mark] --> S[Engine searches] --> F[Finds]
+  F --> T[Fair test at equal compute] --> V[Recheck] --> R[Publish, pass or fail]
+  F -.->|learned parts| S
+  R -.->|next question| P
+```
+
+- **Plan first.** For our main recent studies, the plan was public before the final run. Where it was not, the [claim record](CLAIMS.md) says so.
+- **Fair rivals.** New methods face frozen earlier versions, and increasingly a rival given the same compute to search directly.
+- **Credit where due.** AI agents, mainly Claude, design and run much of this research and write the engines. That is their work, not proof of CAIN-42's ability. We credit CAIN-42 only with what its engines find.
 
 **Core operating model**
 
@@ -323,8 +374,6 @@ Every candidate CAIN-42 RSI claim (757, from 956 public repositories; 57 duplica
 | [Generations compared on two axes](https://cainstudio.github.io/CAIN42-GENERATIONAL-RSI/) | Solving: 13.1% to 30.4% in eight generations | Growth slowed. Improving is measured in IMPROVER-1 only |
 | [An improver that improves itself](https://github.com/cainstudio/cain42-improver-1-self-improvement-test) | Better at improving solvers: +4.4 and +5.1 points in two scorings | Improving itself was not the reason. The main test, making better improvers, narrowly failed |
 
-**Products:** [CAIN Studio](https://cainstudio.online/) (platform; [try the local lab preview](https://github.com/cainstudio/cain-studio-lab)) · [MCPGate](https://mcpgate.online/) (enforcement) · [ClawX](https://clawx.click/evidence/) (agent interface and approvals; today mainly an evidence registry)
-
 <br>
 
 ### The science in short
@@ -336,69 +385,6 @@ Every candidate CAIN-42 RSI claim (757, from 956 public repositories; 57 duplica
 
 **[Research](RESEARCH_INDEX.md) · [RSI](RESEARCH_INDEX.md#rsi) · [Collective intelligence](RESEARCH_INDEX.md#collective-intelligence) · [Trust and safety](RESEARCH_INDEX.md#trust-and-safety) · [Scientific evidence](CLAIMS.md) · [Take part](RESEARCHERS.md)**
 
-## 1. Identity and mission
-CAIN-42 builds systems that search for programs, learn from what they find and pass it on. It then tests whether that really helped, against fair rivals, and publishes the answer either way.
-
-The public identity is **CAIN-42: Governed AI Research and Experimental Recursive
-Self-Improvement System** — "governed" because changes run through an approval gate,
-"experimental" because RSI is the hypothesis under test, not a demonstrated ability.
-Open-source and proprietary are separated: research evidence, benchmarks and verifiers
-are public; product code for MCPGate and the trust fabric is private, with its evidence
-and checkers public.
-
-"AGI–RSI Super Organism" is the name of the goal, not a measured ability. [Our own audit of the name](https://github.com/cainstudio/cain-42-agi-rsi-claim-audit) found that the evidence does not support it as a claim. [More on the identity](docs/IDENTITY.md).
-
-## 2. Where the science stands
-
-| Question | Answer today |
-|---|---|
-| Is it general intelligence? | Not established. Its best engine solved 10 of 400 and 0 of 120 public reasoning puzzles ([ledger](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/evolution/capabilities/README.md#outside-tests-run-with-no-language-model), [audit](CLAIMS.md#name-agi)) |
-| Is it recursive self-improvement? | Experimental. None of our 452 study entries counted as verified RSI, and 4 as partly verified ([census](CLAIMS.md#rsi-census)) |
-| Do its gains keep compounding? | Not shown. They level off after a few rounds ([V12](CLAIMS.md#v12-p2)) |
-| Is the superorganism real? | Not established. Parts of it work in small puzzles we built ([section 11](#11-collective-intelligence-and-shared-memory)) |
-| Has anyone outside checked? | In part. [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of one engine, KSR-81R (14 of 14 main checks; run output not public yet). [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of published files in 100 repositories |
-
-All other results here are internal studies.
-
-## 3. The superorganism vision
-The goal is a group of engines in which each discovery is checked, recorded and reused by the others, so that the group learns faster than any member. It should survive losing members, reject false contributions and improve its own way of doing research.
-
-Agents sharing a memory would not be enough to show that. We set [eight testable conditions](#11-collective-intelligence-and-shared-memory), and each one can fail.
-
-## 4. Five layers
-```mermaid
-flowchart TB
-  A["A. Research: asks questions, plans tests"] --> B["B. Discovery engine: searches, learns, invents parts"]
-  B --> C["C. Collective: engines share checked finds"]
-  C --> E["E. Scientific memory: plans, data, failures, corrections"]
-  E -->|next question| A
-  D["D. Trust and execution: permits, signs, blocks"] -.-> B
-  D -.-> C
-  D -.-> E
-```
-
-| Layer | What exists today | What is missing |
-|---|---|---|
-| **A. Research** | People and AI agents, mainly Claude, choose the questions and write the plans | An engine that does this itself |
-| **B. Discovery engine** | Program-search engines that learn and find reusable parts | Gains that keep compounding or carry over widely |
-| **C. Collective** | Small studies of shared memory and exchange | Tests outside puzzles we built |
-| **D. Trust and execution** | [MCPGate](https://github.com/cainstudio/cain-42-mcpgate) and [a design for servers that co-sign records](https://github.com/cainstudio/cain-42-pbft-cluster) | An outside security review |
-| **E. Scientific memory** | Public plans, raw data, failures and corrections | Outside checks of most studies |
-
-Not every study uses every layer. MERT-3, V12, SEQREC-1 and ONJOB-1 ran as standalone programs, without MCPGate. [More diagrams](docs/IDENTITY.md#diagrams).
-
-## 5. How the research loop works
-```mermaid
-flowchart LR
-  P[Problem] --> H[Plan and pass mark] --> S[Engine searches] --> F[Finds]
-  F --> T[Fair test at equal compute] --> V[Recheck] --> R[Publish, pass or fail]
-  F -.->|learned parts| S
-  R -.->|next question| P
-```
-
-- **Plan first.** For our main recent studies, the plan was public before the final run. Where it was not, the [claim record](CLAIMS.md) says so.
-- **Fair rivals.** New methods face frozen earlier versions, and increasingly a rival given the same compute to search directly.
-- **Credit where due.** AI agents, mainly Claude, design and run much of this research and write the engines. That is their work, not proof of CAIN-42's ability. We credit CAIN-42 only with what its engines find.
 
 ## 6. What CAIN-42 can do today
 - **Find programs** that fit examples: lists, text, grids, logic circuits and number sequences.
