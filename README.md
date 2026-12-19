@@ -1,22 +1,39 @@
-# CAIN-42 DEVELOPER PROOF LOOP
+# CAIN STUDIO
 
-## PROVE → FIND → FIX → VERIFY
+Building practical security and governance infrastructure for AI agents.
 
-### FREE DEVELOPER TOOLING
+## START HERE: MCPGATE CORE
 
-**PROOFLOOP + FALSEWORK + KEYSTONE + CAIN-42**
+[MCPGate](https://github.com/cainstudio/cain42-mcpgate-core) is a deny-by-default policy gate for AI agent tool calls.
 
-Establish a repository baseline, find actionable problems, prepare an approval-gated fix, and independently verify the result — locally, without uploading proprietary source code.
+**AGENT PROPOSES → MCPGATE EVALUATES → POLICY DECIDES → SYSTEM EXECUTES → RECEIPT RECORDS**
 
-**Start here:** [CAIN-42 Developer Proof Loop](./developer-proof-loop/) is the flagship free developer workflow.
+Install it, run the deterministic demo, inspect the `ALLOW` or `DENY` decision, and verify the JSONL receipt:
 
 ```bash
-cd developer-proof-loop
-python3 -m pip install -e .
-cain check .
+# After the first approved package release:
+python3 -m pip install cain42-mcpgate-core
+mcpgate demo
 ```
 
-The package is not yet published to PyPI. The default workflow is read-only: no automatic edits, pushes, merges, or cloud account are required. Read the [quickstart](./developer-proof-loop/QUICKSTART.md), [architecture](./developer-proof-loop/ARCHITECTURE.md), and [GitHub Action guide](./developer-proof-loop/GITHUB_ACTION.md).
+The package is currently a release candidate and has **not** been published to PyPI. Use the [local wheel installation instructions](https://github.com/cainstudio/cain42-mcpgate-core/blob/main/MCPGATE_INSTALLATION.md) until publication is approved.
+
+| Start | Resource |
+|---|---|
+| Source code | [MCPGate Core](https://github.com/cainstudio/cain42-mcpgate-core) |
+| Quickstart | [Installation and demo](https://github.com/cainstudio/cain42-mcpgate-core/blob/main/MCPGATE_INSTALLATION.md) |
+| Security model | [Threat model](https://github.com/cainstudio/cain42-mcpgate-core/blob/main/MCPGATE_THREAT_MODEL.md) |
+| Live product site | [mcpgate.online](https://mcpgate.online) |
+
+MCPGate is a local policy engine and MCP-style stdio filter, not a complete MCP transport implementation or universal security boundary. Only requests routed through its proxy are evaluated. **NO AUTHORIZATION → NO EXECUTION.**
+
+### Supporting ecosystem
+
+- [Action Receipts](https://github.com/cainstudio/cain42-action-receipts) — verifiable execution evidence.
+- [FALSEWORK](./developer-proof-loop/) — deterministic engineering checks.
+- [Keystone](./developer-proof-loop/KEYSTONE_GUIDE.md) — approval-gated remediation workflow.
+- [Proofloop](./developer-proof-loop/) — baseline, repair, and independent verification.
+- [Policy and verification tools](#the-18-products) — additional CAIN-42 developer infrastructure.
 
 **AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.**
 
