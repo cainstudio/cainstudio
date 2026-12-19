@@ -106,16 +106,129 @@ The open-core catalog is designed to make governance, authorization, evidence, a
 
 <p align="center"><img src="assets/cain42-platform-banner.svg" alt="CAIN-42: Governed AI Research and Experimental Recursive Self-Improvement System, by FIRME AI CORPORATION" width="100%"></p>
 
+<h1 align="center">CAIN-42</h1>
+<p align="center"><strong>GOVERNED AI INFRASTRUCTURE · 18 OPEN-CORE PRODUCTS</strong></p>
+
+<p align="center">
+<a href="https://cainstudio.online">CAIN Studio</a> · <a href="https://mcpgate.online">MCPGate</a> · <a href="https://clawx.click">ClawX</a> · <a href="https://huggingface.co/spaces/vicentenoriega/CAIN-42">Hugging Face Space</a>
+</p>
+
 <p align="center">
 <img alt="AGI: not established" src="https://img.shields.io/badge/AGI-NOT_ESTABLISHED-6b7280">
 <img alt="RSI: experimental" src="https://img.shields.io/badge/RSI-EXPERIMENTAL-b45309">
-<img alt="Second-order RSI: not established" src="https://img.shields.io/badge/SECOND_ORDER_RSI-NOT_ESTABLISHED-6b7280">
-<img alt="Multi-generational compounding: not established" src="https://img.shields.io/badge/COMPOUNDING-NOT_ESTABLISHED-6b7280">
-<img alt="Level E: not established" src="https://img.shields.io/badge/LEVEL_E-NOT_ESTABLISHED-6b7280">
+<img alt="Open-core products" src="https://img.shields.io/badge/OPEN--CORE_PRODUCTS-18-2563eb">
+<img alt="License: per-repo" src="https://img.shields.io/badge/LICENSE-PER_REPO-4b5563">
 </p>
 
-**CAIN-42 is a governed AI research system and an experimental recursive self-improvement (RSI) program:** it builds systems that search for programs, tests whether they really improved, and publishes the answer either way. It is pursuing RSI and has not achieved it.
+> **CAIN-42 builds governed infrastructure for AI agents, multi-agent systems, enterprise memory, authorization, execution evidence, and operational trust.**
 
+**Core operating model**
+
+```text
+AGENT PROPOSES
+  → CAIN DECIDES
+    → MCPGATE ENFORCES
+      → SYSTEM EXECUTES
+        → EVIDENCE REMEMBERS
+```
+
+**Principle:** `NO AUTHORIZATION → NO EXECUTION`
+
+## The 18 Open-Core Product Portfolio
+
+CAIN-42's 2027 portfolio is presented as 18 product entries. **16 have verified standalone public repositories** in this organization. **2 are shared-implementation/demo entries** (no standalone repo). Each product is an MVP/demo-rule evaluator or open-core component — **not claimed as production-certified**. See each repository's README/tests for verified scope.
+
+### A. Governed Memory
+
+| # | Product | Purpose (verified scope) | Repository / Status |
+|---:|---|---|---|
+| 01 | **Memory Mesh** | Deterministic evaluator for governed shared-memory checks (shared store, signed/hash-chained writes, isolation, poison refusal, revocation, visibility). | [cain42-governed-memory](https://github.com/cainstudio/cain42-governed-memory) · `MVP` |
+| 02 | **MCC** (Memory Conformance Certificate) | Conformance/certification concept represented by governed-memory + conformance rules. | **SHARED IMPLEMENTATION / DEMO** (no standalone repo) |
+| 03 | **State Reconciliation** | Merge/conflict-reconciliation concept represented by the 2027 product demo. | **SHARED IMPLEMENTATION / DEMO** (no standalone repo) |
+
+### B. Memory Security & Efficiency
+
+| # | Product | Purpose (verified scope) | Repository / Status |
+|---:|---|---|---|
+| 04 | **Memory Poison IR** | Deterministic incident evaluator for memory-poison signals (unsigned writes, authority grants, replays, overwrites, tenant leaks, containment). | [cain42-memory-poison-ir](https://github.com/cainstudio/cain42-memory-poison-ir) · `MVP` |
+| 05 | **Superorganism Efficiency** | Deterministic evaluator comparing collective vs isolated/fixed/single baselines with efficiency/poison-governance checks. | [cain42-superorganism-efficiency](https://github.com/cainstudio/cain42-superorganism-efficiency) · `MVP` |
+| 17 | **OneMemory Vault** | Deterministic privacy evaluator for owner control, consent, minimization, expiry, forget, export, and memory-authority boundaries. | [cain42-onememory-vault](https://github.com/cainstudio/cain42-onememory-vault) · `MVP` |
+
+### C. Agent Execution & Trust
+
+| # | Product | Purpose (verified scope) | Repository / Status |
+|---:|---|---|---|
+| 06 | **Quorum Law Audit** | Deterministic quorum evaluator (n>2m, independence, sample size, audit quorum, portfolio coverage). | [cain42-quorum-audit](https://github.com/cainstudio/cain42-quorum-audit) · `MVP` |
+| 07 | **Action Receipts API** | Hash-chained action receipts + offline verification, plus C42-2027-07 demo-rule evaluator. | [cain42-action-receipts](https://github.com/cainstudio/cain42-action-receipts) · `MVP` |
+| 08 | **Swarm Circuit Breaker** | Deterministic evaluator for repeat loops, cost/depth ceilings, halt budget, and evidence preservation. | [cain42-swarm-circuit-breaker](https://github.com/cainstudio/cain42-swarm-circuit-breaker) · `MVP` |
+
+### D. Testing & Enterprise Assurance
+
+| # | Product | Purpose (verified scope) | Repository / Status |
+|---:|---|---|---|
+| 09 | **Multi-Agent Regression Lab** | Deterministic baseline-vs-candidate evaluator with aligned scenarios and exact McNemar-style p-value. | [cain42-multi-agent-regression-lab](https://github.com/cainstudio/cain42-multi-agent-regression-lab) · `MVP` |
+| 10 | **Vendor Due Diligence** | Deterministic vendor evidence evaluator across authority/evidence/containment/memory/exit domains. | [cain42-vendor-due-diligence](https://github.com/cainstudio/cain42-vendor-due-diligence) · `MVP` |
+| 11 | **EU AI Act Evidence** | Deterministic **evidence-readiness** evaluator (Art. 12/14/72 mapping). Not legal compliance/certification. | [cain42-eu-ai-act-evidence](https://github.com/cainstudio/cain42-eu-ai-act-evidence) · `MVP` |
+
+### E. Governance & Financial Systems
+
+| # | Product | Purpose (verified scope) | Repository / Status |
+|---:|---|---|---|
+| 12 | **Underwriting API** | Deterministic technical risk score/tier evaluator from supplied metrics. Not a binder/quote/coverage decision. | [cain42-underwriting-api](https://github.com/cainstudio/cain42-underwriting-api) · `MVP` |
+| 13 | **Sovereign Trust Fabric** | Deterministic readiness evaluator (air-gap, BYOK, quorum, residency, offline verifier, SBOM, latency, no-cloud dependency). | [cain42-sovereign-trust-fabric](https://github.com/cainstudio/cain42-sovereign-trust-fabric) · `MVP` |
+| 14 | **Board Governance Pack** | Deterministic governance/attestation evaluator for agent inventory, ownership, evidence coverage, high-risk gating. | [cain42-board-governance-pack](https://github.com/cainstudio/cain42-board-governance-pack) · `MVP` |
+
+### F. Provenance & Agent Applications
+
+| # | Product | Purpose (verified scope) | Repository / Status |
+|---:|---|---|---|
+| 15 | **Proof-Working AI Employee** | Deterministic evaluator for proofed tasks, approvals, cost/value, and human review controls. | [cain42-proof-working-ai-employee](https://github.com/cainstudio/cain42-proof-working-ai-employee) · `MVP` |
+| 16 | **Creator Provenance Studio** | Deterministic provenance evaluator (source hashes, disclosure, human contribution ratio, chain/license). | [cain42-creator-provenance-studio](https://github.com/cainstudio/cain42-creator-provenance-studio) · `MVP` |
+| 18 | **AgentScam Shield** | Deterministic risk-signal evaluator (identity, authority escalation, payment, domain mismatch, urgency). Not fraud adjudication. | [cain42-agentscam-shield](https://github.com/cainstudio/cain42-agentscam-shield) · `MVP` |
+
+<details>
+<summary><strong>Quick links: all 16 standalone repositories</strong></summary>
+
+1. [cain42-governed-memory](https://github.com/cainstudio/cain42-governed-memory)
+2. [cain42-memory-poison-ir](https://github.com/cainstudio/cain42-memory-poison-ir)
+3. [cain42-superorganism-efficiency](https://github.com/cainstudio/cain42-superorganism-efficiency)
+4. [cain42-quorum-audit](https://github.com/cainstudio/cain42-quorum-audit)
+5. [cain42-action-receipts](https://github.com/cainstudio/cain42-action-receipts)
+6. [cain42-swarm-circuit-breaker](https://github.com/cainstudio/cain42-swarm-circuit-breaker)
+7. [cain42-multi-agent-regression-lab](https://github.com/cainstudio/cain42-multi-agent-regression-lab)
+8. [cain42-vendor-due-diligence](https://github.com/cainstudio/cain42-vendor-due-diligence)
+9. [cain42-eu-ai-act-evidence](https://github.com/cainstudio/cain42-eu-ai-act-evidence)
+10. [cain42-underwriting-api](https://github.com/cainstudio/cain42-underwriting-api)
+11. [cain42-sovereign-trust-fabric](https://github.com/cainstudio/cain42-sovereign-trust-fabric)
+12. [cain42-board-governance-pack](https://github.com/cainstudio/cain42-board-governance-pack)
+13. [cain42-proof-working-ai-employee](https://github.com/cainstudio/cain42-proof-working-ai-employee)
+14. [cain42-creator-provenance-studio](https://github.com/cainstudio/cain42-creator-provenance-studio)
+15. [cain42-onememory-vault](https://github.com/cainstudio/cain42-onememory-vault)
+16. [cain42-agentscam-shield](https://github.com/cainstudio/cain42-agentscam-shield)
+
+</details>
+
+## What Open Core Means
+
+- **Selected CAIN-42 components are available for public inspection and development.** The 16 repositories above are public open-core MVPs.
+- **Product-specific licensing is governed by each repository's LICENSE file.** Do not assume one blanket license applies to every CAIN-42 repository.
+- **Open-core availability does not mean all CAIN-42 systems are open source.** Proprietary research engines, private infrastructure, and unreleased research implementations remain outside this public product catalog unless explicitly authorized.
+- **Public verification evidence does not automatically disclose proprietary implementation details.**
+
+## Ecosystem Links
+
+- [CAIN Studio](https://cainstudio.online) — hosted control plane / product surface for CAIN-42.
+- [MCPGate](https://mcpgate.online) — enforcement boundary for MCP tool calls (authorization before execution).
+- [ClawX](https://clawx.click) — public evidence/agent security surface and verifiable records.
+- [CAIN-42 Hugging Face Space](https://huggingface.co/spaces/vicentenoriega/CAIN-42) — public demo/research space.
+
+## Explore, Test, Contribute
+
+- Pick a repo, read its README, run its local tests (`pytest -q` in most repos), and open issues/PRs.
+- Report security issues privately via [SECURITY.md](SECURITY.md) / security@cainstudio.online.
+- Product status labels in this README are portfolio-level (`MVP`, `SHARED IMPLEMENTATION / DEMO`) and not production/security/compliance certifications.
+
+---
 ## RSI-X: CAN THE IMPROVER IMPROVE ITS OWN IMPROVEMENT? (current research priority)
 
 **Question:** can CAIN's improver make itself better at producing improvements, then use that to improve again, across generations G0 → G5, under equal-compute controls, on held-out task families it never trained on? **Where it stands, 18 December 2026:** the machinery is built and tested. **No level of the six-level ladder has been tested yet.** **[RSI-X evidence index →](https://github.com/cainstudio/cain43-rsi-improver-001/blob/rsi-x-full-scale/RSI_X_EVIDENCE_INDEX.md)**
