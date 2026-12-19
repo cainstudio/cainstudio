@@ -1,5 +1,5 @@
 name: CAIN-42 Developer Proof Loop
-description: Run local-only Proofloop, Falsework, Keystone planning, and CAIN-42 verification.
+description: Run the local CAIN-42 proof loop in read-only mode.
 inputs:
   path:
     description: Repository path to inspect.
@@ -9,7 +9,7 @@ runs:
   using: composite
   steps:
     - shell: bash
-      run: python3 -m pip install --no-deps .
+      run: python3 -m pip install --no-deps ./developer-proof-loop
     - shell: bash
       run: |
         mkdir -p .cain-proof-loop
