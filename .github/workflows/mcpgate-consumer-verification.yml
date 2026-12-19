@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
       - id: gate
-        uses: cainstudio/cain42-mcpgate-core@4dd12afc8637643c3c102c5830c62c17a2787e4a
+        uses: cainstudio/cain42-mcpgate-core@bfb14fba9c209af8593b0638b8b56069c0c5119d
         with:
           policy: examples/mcpgate-consumer/policy.json
           request: '{"tool":"read_project_status","args":{"scope":"repository"}}'
@@ -29,7 +29,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
       - id: gate
         continue-on-error: true
-        uses: cainstudio/cain42-mcpgate-core@4dd12afc8637643c3c102c5830c62c17a2787e4a
+        uses: cainstudio/cain42-mcpgate-core@bfb14fba9c209af8593b0638b8b56069c0c5119d
         with:
           policy: examples/mcpgate-consumer/policy.json
           request: '{"tool":"shell","args":{"command":"synthetic-denied-operation"}}'
@@ -53,7 +53,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
       - id: gate
         continue-on-error: true
-        uses: cainstudio/cain42-mcpgate-core@4dd12afc8637643c3c102c5830c62c17a2787e4a
+        uses: cainstudio/cain42-mcpgate-core@bfb14fba9c209af8593b0638b8b56069c0c5119d
         with:
           policy: examples/mcpgate-consumer/invalid-policy.json
       - name: Assert invalid policy fails
@@ -67,7 +67,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4
       - id: gate
         continue-on-error: true
-        uses: cainstudio/cain42-mcpgate-core@4dd12afc8637643c3c102c5830c62c17a2787e4a
+        uses: cainstudio/cain42-mcpgate-core@bfb14fba9c209af8593b0638b8b56069c0c5119d
         with:
           policy: examples/mcpgate-consumer/policy.json
           request: '{"tool":'
