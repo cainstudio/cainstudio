@@ -37,6 +37,55 @@ MCPGate is a local policy engine and MCP-style stdio filter, not a complete MCP 
 
 **AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.**
 
+## CAIN-42 Open-Core Product Portfolio
+
+**Ten independent open-core agent-safety products. One shared mission: make AI agent actions governed, observable, constrained, and verifiable.**
+
+**Operating principle:** `NO AUTHORIZATION → NO EXECUTION`
+
+The open-core editions are publicly available through GitHub (source code + install instructions in each repository). Pro/Team and Enterprise offerings below are **proposed** (not active subscriptions/billing unless explicitly stated in a product repository).
+
+| Product | Open Core | Pro / Team (Proposed) | Enterprise (Proposed) | Repository |
+|---|---:|---:|---:|---|
+| Action Gate Core (A75-024) | Free | $49/mo | $499/mo + SSO/audit exports | [cain42-action-gate-core](https://github.com/cainstudio/cain42-action-gate-core) |
+| Containment Core (A75-019/020/062) | Free | $49/mo | $499/mo | [cain42-containment-core](https://github.com/cainstudio/cain42-containment-core) |
+| CredScope Core (A75-021) | Free | $39/mo | $399/mo | [cain42-credscope-core](https://github.com/cainstudio/cain42-credscope-core) |
+| Context Guard Core (A75-014/015/016) | Free | $49/mo | $499/mo | [cain42-context-guard-core](https://github.com/cainstudio/cain42-context-guard-core) |
+| ToolDef Review Core (A75-049) | Free | $39/mo | $399/mo | [cain42-tooldef-review-core](https://github.com/cainstudio/cain42-tooldef-review-core) |
+| Agent Lease Core (A75-027/071) | Free | $39/mo | $399/mo | Repository publication pending |
+| Chat Approval Core (A75-063) | Free | $49/mo | $499/mo | Repository publication pending |
+| Agent Inventory Core (A75-064) | Free | $29/mo | $299/mo | Repository publication pending |
+| Wallet/Mandate Core (A75-022/048) | Free | $79/mo | $799/mo | Repository publication pending |
+| Vuln-to-Patch Proof Core (A75-023) | Free | $59/mo | $599/mo | Repository publication pending |
+
+*Pricing is proposed, not a validated rate and not an active commercial offer. Enterprise features (SSO/audit exports/managed hosting) are proposed unless verified in a product repository.*
+
+### CAIN Agent Safety Core Pack (Proposed Bundle)
+
+| Offering | Proposed Price |
+|---|---:|
+| Team Bundle — all 10 products | $199/month |
+| Enterprise Bundle — all 10 products | $1,990/month |
+
+*Proposed bundle only; not an active subscription product.*
+
+### Integration and Assessment Services (Proposed)
+
+Proposed engagement range: **$2,500–$7,500 per engagement** (scope, deliverables, availability, and pricing require an agreed engagement).
+
+### What “Open Core” means
+
+- Public source code is available under each repository’s stated license (Apache-2.0 where noted).
+- Users can inspect, install, and evaluate the published software.
+- Each published product includes installation instructions and stated limitations.
+- Proposed commercial tiers do **not** imply paid features already exist.
+- Enterprise features must be treated as **proposed/planned** unless verified as implemented in the repository.
+
+**Status note:** Repositories marked “Repository publication pending” are planned/open-core candidates, not released software. No unverified security certification, customer deployment, or production SLA is claimed.
+
+
+---
+
 # CAIN-42
 
 ## GOVERNED AI INFRASTRUCTURE
