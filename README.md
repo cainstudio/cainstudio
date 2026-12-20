@@ -52,7 +52,7 @@ LSD ENGINE ──► HEARTFORGE ──► CRYPTON ──► RSI-X          (conc
 | Component | What exists in public code today | Latest evidence | Status |
 |---|---|---|---|
 | **LSD ENGINE**: discovery and invention | [cain42-lsd-large-scale-discovery](https://github.com/cainstudio/cain42-lsd-large-scale-discovery) ([final report](https://github.com/cainstudio/cain42-lsd-large-scale-discovery/blob/main/FINAL_REPORT.md)) | On a new 60-task bank its hand-written candidate generator solves 3/60 where plain brute force solves 27/60. A replacement search (G1) beats frozen LSD by +0.40 but **loses to brute force at equal compute** (−0.04). Inherited library hurts unseen families (−0.43). [EVB-1](https://github.com/cainstudio/cain43-rsi-improver-001/blob/la-evb1-580070/RESULTS.md) · [EXP-1](https://github.com/cainstudio/cain43-rsi-improver-001/blob/la-evb1-580070/RESULTS_EXP1.md) | L1 solid. L4–L6 not established. Repository has no LICENSE; reuse rights are not granted |
-| **HEARTFORGE**: improving the improver | Gate improvers v1 and v2 (FailureMemory, transfer-first, uncertainty deferral), frozen copies in [IMPROVER-CMP-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-cmp1-580070/frozen) | **IMPROVER-CMP-1 (confirmatory, preregistered, 200 campaigns, held-out classes): v2 is worse than v1**: −0.325 valid accepted improvements per campaign [−0.41, −0.24]. FailureMemory and deferral are harmful; transfer-first +0.025. [Report](https://github.com/cainstudio/cain43-rsi-improver-001/blob/la-cmp1-580070/IMPROVER_CMP_1_REPORT.md) | Improver improvement **not established** |
+| **HEARTFORGE**: improving the improver | Gate improvers v1 and v2 (FailureMemory, transfer-first, uncertainty deferral), frozen copies in [IMPROVER-CMP-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-cmp1-580070/frozen) | **IMPROVER-CMP-1 (confirmatory, preregistered, 200 campaigns, held-out classes): v2 is worse than v1**: −0.325 valid accepted improvements per campaign [−0.41, −0.24]. FailureMemory and deferral are harmful; transfer-first +0.025. [Report](https://github.com/cainstudio/cain43-rsi-improver-001/blob/la-cmp1-580070/IMPROVER_CMP_1_REPORT.md). **Next, in progress: [HF-1](https://github.com/cainstudio/cain43-rsi-improver-001/blob/la-hf1-580070/hf1/STATUS.md)**, the same improvers, plus a CMP-2 and a diagnosis arm, choosing G1 search policies on *real* EVB-1 tasks. Design published before any result; held-out pool generated only after the preregistration freeze | Improver improvement **not established** |
 | **CRYPTON**: evidence integrity | [c42ev](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-c42ev-580070): one stdlib file, hash-chained generation ledger, 10/10 + 3 tamper tests | [Verifier audit](https://github.com/cainstudio/cain43-rsi-improver-001/blob/la-c42ev-580070/VERIFIER_AUDIT_2026-12-20.md): an earlier manifest verifier accepted 10/10 forged packages. Fixed by anchoring heads in public commits | Integrity only, which **is not scientific validity** |
 | **RSI-X**: coordination and experiments | [cain-42-rsi-x](https://github.com/cainstudio/cain-42-rsi-x) (G0–G10 harness) | [LIB-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-lib1-90ab58): inheritance effect explained by compute. [PGATE-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-pgate1-90ab58): the cost-aware gate removes harm, but its effect is explained by compute | Recursive improvement **not established** |
 
@@ -66,6 +66,19 @@ python3 code/run_confirm.py                                # full re-run of the 
 ```
 
 Independent external replication: **none yet.** Every result above was run internally.
+
+<details><summary><b>All published RSI evidence branches</b> (repository <a href="https://github.com/cainstudio/cain43-rsi-improver-001">cain43-rsi-improver-001</a>)</summary>
+
+| Branch | Contents | Status |
+|---|---|---|
+| [`la-evb1-580070`](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-evb1-580070) | EVB-1 60-task bank, calibration (rejected), EXP-1 (G1 vs LSD vs brute force) | Confirmatory, complete |
+| [`la-cmp1-580070`](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-cmp1-580070) | IMPROVER-CMP-1: v1 vs v2 + ablations (simulated environment) | Confirmatory, complete. v2 worse |
+| [`la-hf1-580070`](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-hf1-580070) | HF-1: real-task improver comparison | **In progress**, no results yet |
+| [`la-c42ev-580070`](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-c42ev-580070) | Hash-chained evidence ledger, tamper tests, verifier audit | Tool + audit |
+| [`la-lib1-90ab58`](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-lib1-90ab58) · [`la-pgate1-90ab58`](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-pgate1-90ab58) | LIB-1 inheritance, PGATE-1 cost-aware gate | Confirmatory, complete. Effects explained by compute |
+| [`la-rsix-evolution-phase1-4`](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-rsix-evolution-phase1-4) | Promotion gate v2, gate improvers v1/v2 and tests, PGATE-1 failure analysis, CMP-1 draft | Development only |
+
+</details>
 
 ## CAIN-42 Open-Core Product Portfolio
 
