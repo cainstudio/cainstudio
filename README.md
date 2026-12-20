@@ -37,6 +37,36 @@ MCPGate is a local policy engine and MCP-style stdio filter, not a complete MCP 
 
 **AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL.**
 
+## CAIN-42 RSI RESEARCH: EVIDENCE FRONT DOOR
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · BOUNDED RSI: NOT ESTABLISHED**
+
+CAIN-42 studies whether a system can improve the mechanisms that produce its own improvements. Every experiment below was preregistered before it ran, and **failures are published alongside successes**.
+
+```
+LSD ENGINE ──► HEARTFORGE ──► CRYPTON ──► RSI-X          (conceptual flow — no tested
+ discovery      improver of    evidence    coordination    integration between the
+ & invention    improvers      integrity                   four exists yet)
+```
+
+| Component | What exists in public code today | Latest evidence | Status |
+|---|---|---|---|
+| **LSD ENGINE**: discovery and invention | [cain42-lsd-large-scale-discovery](https://github.com/cainstudio/cain42-lsd-large-scale-discovery) ([final report](https://github.com/cainstudio/cain42-lsd-large-scale-discovery/blob/main/FINAL_REPORT.md)) | On a new 60-task bank its hand-written candidate generator solves 3/60 where plain brute force solves 27/60. A replacement search (G1) beats frozen LSD by +0.40 but **loses to brute force at equal compute** (−0.04). Inherited library hurts unseen families (−0.43). [EVB-1](https://github.com/cainstudio/cain43-rsi-improver-001/blob/la-evb1-580070/RESULTS.md) · [EXP-1](https://github.com/cainstudio/cain43-rsi-improver-001/blob/la-evb1-580070/RESULTS_EXP1.md) | L1 solid. L4–L6 not established. Repository has no LICENSE; reuse rights are not granted |
+| **HEARTFORGE**: improving the improver | Gate improvers v1 and v2 (FailureMemory, transfer-first, uncertainty deferral), frozen copies in [IMPROVER-CMP-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-cmp1-580070/frozen) | **IMPROVER-CMP-1 (confirmatory, preregistered, 200 campaigns, held-out classes): v2 is worse than v1**: −0.325 valid accepted improvements per campaign [−0.41, −0.24]. FailureMemory and deferral are harmful; transfer-first +0.025. [Report](https://github.com/cainstudio/cain43-rsi-improver-001/blob/la-cmp1-580070/IMPROVER_CMP_1_REPORT.md) | Improver improvement **not established** |
+| **CRYPTON**: evidence integrity | [c42ev](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-c42ev-580070): one stdlib file, hash-chained generation ledger, 10/10 + 3 tamper tests | [Verifier audit](https://github.com/cainstudio/cain43-rsi-improver-001/blob/la-c42ev-580070/VERIFIER_AUDIT_2026-12-20.md): an earlier manifest verifier accepted 10/10 forged packages. Fixed by anchoring heads in public commits | Integrity only, which **is not scientific validity** |
+| **RSI-X**: coordination and experiments | [cain-42-rsi-x](https://github.com/cainstudio/cain-42-rsi-x) (G0–G10 harness) | [LIB-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-lib1-90ab58): inheritance effect explained by compute. [PGATE-1](https://github.com/cainstudio/cain43-rsi-improver-001/tree/la-pgate1-90ab58): the cost-aware gate removes harm, but its effect is explained by compute | Recursive improvement **not established** |
+
+**Verify it yourself** (Python 3, stdlib only, offline after clone):
+
+```bash
+git clone -b la-cmp1-580070 https://github.com/cainstudio/cain43-rsi-improver-001 cmp1 && cd cmp1
+python3 evidence/c42ev.py verify evidence/ledger.jsonl .   # integrity of results (seconds)
+python3 tests/test_cmp1.py                                 # harness + frozen-input tests
+python3 code/run_confirm.py                                # full re-run of the experiment (~2 min)
+```
+
+Independent external replication: **none yet.** Every result above was run internally.
+
 ## CAIN-42 Open-Core Product Portfolio
 
 **Ten independent open-core agent-safety products. One shared mission: make AI agent actions governed, observable, constrained, and verifiable.**
