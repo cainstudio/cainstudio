@@ -8,6 +8,10 @@ FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improv
 
 > Experimental research. AGI: NOT ESTABLISHED. Full RSI: NOT ESTABLISHED. Universal governance enforcement: NOT ESTABLISHED. Independent external replications: 0.
 
+## Now running: Stage 20
+
+**Status, 22 December 2026: in development, not frozen, no result.** Stage 20 tests whether a later CAIN-42 improver makes better improvers than an earlier one, on the same starting systems with the same compute. The design pilot is running; the confirmatory experiment has not started. Synthetic tasks only; no external replication. [Branch and draft protocol](https://github.com/cainstudio/cain-42-rsi-x/tree/campaign-governed-rsi-stage20-2026-12-22/experiments/stage_20)
+
 ## What CAIN-42 is
 
 CAIN-42 / RSI-X investigates whether AI systems can discover weaknesses in their own capabilities, propose and implement improvements, evaluate them under controlled conditions, retain/reject with evidence, and carry verified improvements into subsequent cycles — under explicit authorization and fail-closed controls.
