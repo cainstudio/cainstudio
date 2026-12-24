@@ -78,7 +78,7 @@ These are related but distinct components. Architectural positioning is not proo
 
 MCPGate provides policy/approval/control surfaces for agent actions (self-hosted). It is part of the FIRME AI ecosystem, but the primary research identity is CAIN-42 governed recursive improvement.
 
-- Repo: [cainstudio/mcpgate-core](https://github.com/cainstudio/mcpgate-core)
+- Repo: [cainstudio/cain42-mcpgate-core](https://github.com/cainstudio/cain42-mcpgate-core)
 - Website: [mcpgate.online](https://mcpgate.online/)
 
 ## Public links
