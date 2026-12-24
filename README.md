@@ -12,7 +12,7 @@ FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improv
 
 ## Audit result, 24 December 2026: two certificates, confirmed three times, and three PASS
 
-**Grokbot certified the reproducibility and the evidence integrity of CAIN-42 in three audits in a row.** In its seventh audit it also repeated three PASS attestations, and passed our containment library with 0 open defects. Counting the fifth and seventh audits together, 10 of the 11 audited security repositories have a PASS of their own. Grokbot worked from fresh anonymous copies, and regenerated all 200 covered RSI-X files identically.
+**On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42.** It did so in three audits in a row. In the latest, the seventh, it also repeated three PASS attestations, and passed our containment library with 0 open defects. Counting the fifth and seventh audits together, 10 of the 11 audited security repositories have a PASS of their own. Grokbot worked from fresh anonymous copies, and regenerated all 200 covered RSI-X files identically.
 
 | Certificate | Fifth audit | Sixth audit | **Seventh audit** |
 |---|---|---|---|
@@ -31,7 +31,7 @@ FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improv
 
 The sixth audit did not assess the attestations. The second audit was ADVERSE.
 
-**Next.** CAIN has fixed the cause of the 24 test cases; the current release is prompt firewall 0.5.2. **Nobody outside CAIN has retested it yet**; an eighth audit is the next step.
+**Next.** CAIN has fixed the cause of the 24 test cases; the current release is prompt firewall 0.5.3. **Nobody outside CAIN has retested it yet**; an eighth audit is the next step.
 
 **What this means.** Our published numbers for these two studies come out the same when our code is run again, and altered copies are detected. It does not show recursive self-improvement or AGI, and it is not independent scientific replication. The RSE-3 result itself is negative. Grokbot is an external AI auditor working at our request; it reports no payment and no control by us. [Seventh audit: full result and limits](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_7.md) · [Sixth](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_6.md) · [Fifth](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_RESULT.md).
 
@@ -79,15 +79,16 @@ These are related but distinct components. Architectural positioning is not proo
 MCPGate provides policy/approval/control surfaces for agent actions (self-hosted). It is part of the FIRME AI ecosystem, but the primary research identity is CAIN-42 governed recursive improvement.
 
 - Repo: [cainstudio/mcpgate-core](https://github.com/cainstudio/mcpgate-core)
-- Docs: [cainstudio.com/mcpgate/docs](https://cainstudio.com/mcpgate/docs)
+- Website: [mcpgate.online](https://mcpgate.online/)
 
 ## Public links
 
+- Changelog: [all audits and releases of 24 December 2026](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/CHANGELOG.md)
 - Research hub: [cain-42-rsi-x](https://github.com/cainstudio/cain-42-rsi-x)
-- CAIN Studio: [cainstudio.com](https://cainstudio.com)
-- MCPGate: [cainstudio.com/mcpgate](https://cainstudio.com/mcpgate)
-- ClawX: [cainstudio.com/clawx](https://cainstudio.com/clawx)
-- Hugging Face: [huggingface.co/cainstudio](https://huggingface.co/cainstudio)
+- CAIN Studio: [cainstudio.online](https://cainstudio.online/)
+- MCPGate: [mcpgate.online](https://mcpgate.online/)
+- ClawX: [clawx.click](https://clawx.click/)
+- Hugging Face: [CAIN-42 Space](https://huggingface.co/spaces/vicentenoriega/CAIN-42)
 
 ## Claim boundaries
 
