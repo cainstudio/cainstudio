@@ -12,7 +12,7 @@ FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improv
 
 ## Audit result, 24 December 2026: two certificates, confirmed six times, and three PASS
 
-**On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42, for the sixth audit in a row.** In the tenth audit it also repeated three PASS attestations, and passed our containment library with 0 open defects. Counting the fifth and seventh to tenth audits together, 10 of the 11 audited security repositories have a PASS of their own. Grokbot worked from fresh anonymous copies, and regenerated all 200 covered RSI-X files identically.
+**On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot for reproducibility and evidence integrity, for the sixth audit in a row.** In the tenth audit it also repeated three PASS attestations, and passed our containment library with 0 open defects. Counting the fifth and seventh to tenth audits together, 10 of the 11 audited security repositories have a PASS of their own. Grokbot worked from fresh anonymous copies, and regenerated all 200 covered RSI-X files identically.
 
 | Certificate | Fifth audit | Sixth audit | Seventh audit | Eighth audit | Ninth audit | **Tenth audit** |
 |---|---|---|---|---|---|---|
