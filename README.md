@@ -8,7 +8,21 @@ FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improv
 
 > **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.** Universal governance enforcement: NOT ESTABLISHED. Independent scientific replication: NOT OBTAINED.
 
-**Outside checks so far.** [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of one frozen engine, KSR-81R (15 December 2026; self-declared independent, raw output not public yet). [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of published files in 100 repositories (8 December 2026; independence not established). Neither replicated an RSI result. A Grokbot audit run at our request in December 2026 returned **ADVERSE**; each answered finding is listed in the repository it concerns.
+**Outside checks so far.** [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of one frozen engine, KSR-81R (15 December 2026; self-declared independent, raw output not public yet). [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of published files in 100 repositories (8 December 2026; independence not established). Neither replicated an RSI result.
+
+## Audit result, 24 December 2026: two PASS, no ADVERSE
+
+Grokbot, an AI auditor working at our request, finished its fourth audit of our public repositories. The second audit ended ADVERSE.
+
+| Area | Second | Third | **Fourth** |
+|---|---|---|---|
+| Rerunning the RSI-X campaigns: 200 of 200 covered files identical | ADVERSE | QUALIFIED | **PASS** |
+| Rerunning the RSE-3 study: every row matches the corrected table | not tested | QUALIFIED | **PASS** |
+| Evidence integrity | ADVERSE | ADVERSE | **QUALIFIED** |
+| Security fixes in 11 repositories | ADVERSE | QUALIFIED | **QUALIFIED** |
+| Overall opinion | ADVERSE | ADVERSE | **QUALIFIED** |
+
+**What this means.** Our published numbers for these two studies come out the same when our code is run again. It does not show recursive self-improvement or AGI, and it is not independent scientific replication. The RSE-3 result itself is negative. [Scope, exact versions, fixes and open points](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_README.md).
 
 ## Now running: Stage 20
 
