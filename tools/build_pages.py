@@ -156,7 +156,7 @@ def verification_page(d, rc, wa):
         table_note = "not runnable"
     extras = [r for r in rc["results"] if not any(cid in {c["claim_id"] for c in d["claims"]} for cid in r["claims"])]
     if extras:
-        out += ["## Entry checks", "", "The checks the [START HERE](README.md#start-here--independent-verification-of-cain) block sends visitors to, plus our own tamper test and the atlas checker.", "",
+        out += ["## Entry checks", "", "The entry checks for outside visitors, plus our own tamper test and the atlas checker.", "",
                 "| Check | Repository at commit | Command | Result | Seconds | Last line |", "|---|---|---|---|---:|---|"]
         for r in extras:
             name = r["repository"].rsplit("/", 1)[1]
@@ -199,7 +199,10 @@ def verification_page(d, rc, wa):
 
 
 def readme(d, text):
+    """Fill the generated blocks that the page has. Since 20 December 2026 README.md is written by hand and may have none."""
     for name, body in blocks(d).items():
+        if f"GEN:{name} " not in text:
+            continue
         pattern = re.compile(rf"(<!-- GEN:{name} -->\n).*?(<!-- /GEN:{name} -->)", re.S)
         text, n = pattern.subn(lambda m: m[1] + body + "\n" + m[2], text)
         if n != 1:

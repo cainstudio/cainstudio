@@ -6,11 +6,13 @@ FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improv
 
 **Core principle:** `NO AUTHORIZATION → NO EXECUTION.`
 
-> Experimental research. AGI: NOT ESTABLISHED. Full RSI: NOT ESTABLISHED. Universal governance enforcement: NOT ESTABLISHED. Independent external replications: 0.
+> **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.** Universal governance enforcement: NOT ESTABLISHED. Independent scientific replication: NOT OBTAINED.
+
+**Outside checks so far.** [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of one frozen engine, KSR-81R (15 December 2026; self-declared independent, raw output not public yet). [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of published files in 100 repositories (8 December 2026; independence not established). Neither replicated an RSI result. A Grokbot audit run at our request in December 2026 returned **ADVERSE**; each answered finding is listed in the repository it concerns.
 
 ## Now running: Stage 20
 
-**Status, 22 December 2026: in development, not frozen, no result.** Stage 20 tests whether a later CAIN-42 improver makes better improvers than an earlier one, on the same starting systems with the same compute. The design pilot is running; the confirmatory experiment has not started. Synthetic tasks only; no external replication. [Branch and draft protocol](https://github.com/cainstudio/cain-42-rsi-x/tree/campaign-governed-rsi-stage20-2026-12-22/experiments/stage_20)
+**Status, 22 December 2026: in development, not frozen, no result.** Stage 20 tests whether a later CAIN-42 improver makes better improvers than an earlier one, on the same starting systems with the same compute. The design pilot is running; the confirmatory experiment has not started. Synthetic tasks only. [Branch and draft protocol](https://github.com/cainstudio/cain-42-rsi-x/tree/campaign-governed-rsi-stage20-2026-12-22/experiments/stage_20)
 
 ## What CAIN-42 is
 

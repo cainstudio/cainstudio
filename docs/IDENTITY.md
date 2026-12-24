@@ -9,7 +9,7 @@ CAIN-42 is an AGI research and development platform by FIRME AI CORPORATION: an 
 
 | Word | What we mean | What we do not mean |
 |---|---|---|
-| **Superorganism** | The goal, tested through [eight conditions](../README.md#11-collective-intelligence-and-shared-memory) | Several agents sharing a memory |
+| **Superorganism** | The goal, tested through [eight conditions](../CLAIMS.md) (COL-1 to COL-8) | Several agents sharing a memory |
 | **Recursive self-improvement** | An improved version makes the next improvement better, at equal compute | Any system that learns |
 | **Supported** | The exact sentence passed its test, in the setting tested | Proven, or true everywhere |
 | **Internal** | Checked by us, including by a second AI session | Independently confirmed |

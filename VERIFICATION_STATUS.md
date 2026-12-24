@@ -9,7 +9,7 @@ What we last checked, how, and what it does and does not show. Every number on t
 
 ## Entry checks
 
-The checks the [START HERE](README.md#start-here--independent-verification-of-cain) block sends visitors to, plus our own tamper test and the atlas checker.
+The entry checks for outside visitors, plus our own tamper test and the atlas checker.
 
 | Check | Repository at commit | Command | Result | Seconds | Last line |
 |---|---|---|---|---:|---|

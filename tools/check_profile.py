@@ -17,7 +17,6 @@ FIELDS = ["claim_id", "area", "kind", "exact_claim", "verdict", "supporting_evid
           "supersedes_or_superseded_by", "date"]
 MAY_BE_EMPTY = {"supporting_evidence", "counter_evidence", "repository", "commit", "statistical_analysis", "supersedes_or_superseded_by"}
 STATUS = ["AGI: NOT ESTABLISHED", "RSI: EXPERIMENTAL", "LEVEL E: NOT ESTABLISHED"]
-SECTIONS = 20
 # Wording that the evidence does not allow. The first group is matched anywhere, in any case.
 BANNED = [r"\b(?:AGI|superorganism|level e)\b[^.\n|]{0,20}\b(?:is|was|has been) (?:now )?(?:established|achieved|proven)",
           r"\b(?:world'?s first|unprecedented|revolutionary|breakthrough|state[- ]of[- ]the[- ]art|superhuman)\b",
@@ -93,9 +92,6 @@ def check_pages(pages, d):
                 bad.append(f"{n}: broken link {link}")
             elif frag and target.endswith(".md") and frag not in (heads.get(target) or anchors(read(target))):
                 bad.append(f"{n}: no such heading {link}")
-    nums = [int(x) for x in re.findall(r"^## (\d+)\. ", pages["README.md"], flags=re.M)]
-    if nums != list(range(1, SECTIONS + 1)):
-        bad.append(f"README.md: sections should run 1 to {SECTIONS}, found {nums}")
     for e in d["status"]["external_checks"]:
         for n in ("README.md", "RESEARCH_INDEX.md"):
             if e["person"] not in pages[n] or e["link"] not in pages[n]:
