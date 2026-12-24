@@ -10,18 +10,18 @@ FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improv
 
 **Outside checks so far.** [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of one frozen engine, KSR-81R (15 December 2026; self-declared independent, raw output not public yet). [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of published files in 100 repositories (8 December 2026; independence not established). Neither replicated an RSI result.
 
-## Audit result, 24 December 2026: two certificates, confirmed five times, and three PASS
+## Audit result, 24 December 2026: two certificates, confirmed six times, and three PASS
 
-**On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42, for the fifth audit in a row.** In the ninth audit it also repeated three PASS attestations, and passed our containment library with 0 open defects. Counting the fifth and seventh to ninth audits together, 10 of the 11 audited security repositories have a PASS of their own. Grokbot worked from fresh anonymous copies, and regenerated all 200 covered RSI-X files identically.
+**On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42, for the sixth audit in a row.** In the tenth audit it also repeated three PASS attestations, and passed our containment library with 0 open defects. Counting the fifth and seventh to tenth audits together, 10 of the 11 audited security repositories have a PASS of their own. Grokbot worked from fresh anonymous copies, and regenerated all 200 covered RSI-X files identically.
 
-| Certificate | Fifth audit | Sixth audit | Seventh audit | Eighth audit | **Ninth audit** |
-|---|---|---|---|---|---|
-| Reproducibility | CERTIFIED | CERTIFIED | CERTIFIED | CERTIFIED | **CERTIFIED** |
-| Evidence and release integrity | CERTIFIED | CERTIFIED | CERTIFIED | CERTIFIED | **CERTIFIED** |
-| Security of the public libraries | NOT CERTIFIED: 11 open test cases | NOT CERTIFIED: 16 open test cases | NOT CERTIFIED: 24 open test cases | NOT CERTIFIED: 50 open test cases | **NOT CERTIFIED:** 125 open test cases, all in the prompt firewall |
-| Overall public release | NOT CERTIFIED | NOT CERTIFIED | NOT CERTIFIED | NOT CERTIFIED | **NOT CERTIFIED:** blocked only by the line above |
+| Certificate | Fifth audit | Sixth audit | Seventh audit | Eighth audit | Ninth audit | **Tenth audit** |
+|---|---|---|---|---|---|---|
+| Reproducibility | CERTIFIED | CERTIFIED | CERTIFIED | CERTIFIED | CERTIFIED | **CERTIFIED** |
+| Evidence and release integrity | CERTIFIED | CERTIFIED | CERTIFIED | CERTIFIED | CERTIFIED | **CERTIFIED** |
+| Security of the public libraries | NOT CERTIFIED: 11 open test cases | NOT CERTIFIED: 16 open test cases | NOT CERTIFIED: 24 open test cases | NOT CERTIFIED: 50 open test cases | NOT CERTIFIED: 125 open test cases | **NOT CERTIFIED:** 125 open test cases, all in the prompt firewall |
+| Overall public release | NOT CERTIFIED | NOT CERTIFIED | NOT CERTIFIED | NOT CERTIFIED | NOT CERTIFIED | **NOT CERTIFIED:** blocked only by the line above |
 
-| Attestation | Third | Fourth | Fifth, seventh, eighth | **Ninth** |
+| Attestation | Third | Fourth | Fifth, seventh to ninth | **Tenth** |
 |---|---|---|---|---|
 | Rerunning the RSI-X campaigns: 200 of 200 covered files identical | QUALIFIED | PASS | PASS | **PASS** |
 | Evidence integrity: every one of 64 forged copies rejected | ADVERSE | QUALIFIED | PASS | **PASS** |
@@ -31,9 +31,9 @@ FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improv
 
 The sixth audit did not assess the attestations. The second audit was ADVERSE.
 
-**Next.** CAIN has fixed every kind of disguise reported among the 125 test cases, in [prompt firewall 0.5.5](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.5). **Nobody outside CAIN has retested it yet**; a tenth audit is the next step.
+**Next.** CAIN is working on the 125 test cases, which are open in the current prompt firewall release, 0.5.5.
 
-**What this means.** Our published numbers for these two studies come out the same when our code is run again, and altered copies are detected. It does not show recursive self-improvement or AGI, and it is not independent scientific replication. The RSE-3 result itself is negative. Grokbot is an external AI auditor working at our request; it reports no payment and no control by us. [Ninth audit: full result and limits](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_9.md) · [Eighth](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_8.md) · [Seventh](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_7.md) · [Sixth](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_6.md) · [Fifth](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_RESULT.md).
+**What this means.** Our published numbers for these two studies come out the same when our code is run again, and altered copies are detected. It does not show recursive self-improvement or AGI, and it is not independent scientific replication. The RSE-3 result itself is negative. Grokbot is an external AI auditor working at our request; it reports no payment and no control by us. [Tenth audit: full result and limits](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_10.md) · [Ninth](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_9.md) · [Eighth](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_8.md) · [Seventh](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_7.md) · [Sixth](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_6.md) · [Fifth](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_RESULT.md).
 
 ## Now running: Stage 20
 
