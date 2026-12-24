@@ -31,7 +31,7 @@ FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improv
 
 The sixth audit did not assess the attestations. The second audit was ADVERSE.
 
-**Next.** CAIN is working on the 125 test cases, which are open in the current prompt firewall release, 0.5.5.
+**Final audit.** The tenth audit concludes this series, and no further one is planned. Its 125 new cases remain open in prompt firewall 0.5.5, which should not be relied on as a security control.
 
 **What this means.** Our published numbers for these two studies come out the same when our code is run again, and altered copies are detected. It does not show recursive self-improvement or AGI, and it is not independent scientific replication. The RSE-3 result itself is negative. Grokbot is an external AI auditor working at our request; it reports no payment and no control by us. [Tenth audit: full result and limits](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_10.md) · [Ninth](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_9.md) · [Eighth](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_8.md) · [Seventh](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_7.md) · [Sixth](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_6.md) · [Fifth](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_RESULT.md).
 
