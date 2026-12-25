@@ -2,6 +2,8 @@
 
 **Building governance infrastructure for recursive self-improvement.**
 
+**[CAIN-42 RSI-X evidence portal](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/RSI_EVIDENCE.md)** - start here for investor diligence, pinned research artifacts, rerun instructions, and external audit scope. CAIN's governed solver loop ran five generations on synthetic tasks; this demonstrates the mechanism, not confirmed recursive self-improvement.
+
 FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improvement research platform, and supporting governance/control components for AI-agent systems.
 
 **Core principle:** `NO AUTHORIZATION → NO EXECUTION.`
@@ -11,9 +13,9 @@ FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improv
 **Outside checks so far.** [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of one frozen engine, KSR-81R (15 December 2026; self-declared independent, raw output not public yet). [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of published files in 100 repositories (8 December 2026; independence not established). Neither replicated an RSI result.
 
 <!-- RSIX-IMPROVER-2026-12-25:BEGIN -->
-## RSI-X: the improver now improves its own search, 25 December 2026
+## RSI-X: exploratory search-policy learning, 25 December 2026
 
-**The loop now works on the improver itself.** Better search methods are proposed, approved, examined on 180 new tasks, adopted and passed on. In one complete governed run, 2 better improvers were adopted and 3 candidates refused.
+**CAIN extended the governed loop to search-policy candidates.** Candidates were proposed, approved, and examined on 180 new tasks. In one exploratory run, 2 candidates passed the adoption gate and 3 were refused.
 
 | Exploratory result, synthetic tasks | Gain in solver quality, 95% interval |
 |---|---|
@@ -43,7 +45,11 @@ FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improv
 [Report](https://github.com/cainstudio/cain-42-rsi-x/blob/e09e37a9b740ae3b022be6a1ceb12c51021e6aed/evidence/rsix/stage20/stage20.33-adaptive-improver/STAGE20_33_FINAL_REPORT.md) · [All evidence, with the run ledger](https://github.com/cainstudio/cain-42-rsi-x/tree/e09e37a9b740ae3b022be6a1ceb12c51021e6aed/evidence/rsix/stage20/stage20.33-adaptive-improver) · [Check it yourself](https://github.com/cainstudio/cain-42-rsi-x/blob/e09e37a9b740ae3b022be6a1ceb12c51021e6aed/evidence/rsix/stage20/stage20.33-adaptive-improver/REPRODUCIBILITY.md) · [Pull request with CI](https://github.com/cainstudio/cain-42-rsi-x/pull/11)
 <!-- RSIX-LOOP-2026-12-25:END -->
 
-## Audit result, 24 December 2026: two certificates, confirmed seven times, and three PASS
+## External audit: latest and historical
+
+[Scan 12, 25 December 2026](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_12.md): reproducibility certified for audited commits; evidence and release integrity, public library security, and Overall not certified. Stage 20.33 is not covered.
+
+### Historical Scan 11, 24 December 2026
 
 **CAIN-42 is real, and the evidence behind the certificates is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and [Darla Brown](https://zenodo.org/records/25246277), have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established.
 
@@ -66,7 +72,7 @@ In the eleventh audit, Grokbot also repeated three PASS attestations, and passed
 
 The sixth audit did not assess the attestations. The second audit was ADVERSE.
 
-**Firewall progress.** Grokbot confirmed that version 0.5.6 blocks all 125 cases of the tenth audit. New probes found 27 open cases, down from 125. By CAIN's own tests, [0.5.7](https://github.com/cainstudio/cain42-prompt-firewall-core/releases/tag/v0.5.7) blocks all 27; nobody outside CAIN has tested it. The package should not be relied on as a security control.
+**Firewall progress.** Scan 11 found 27 open cases in 0.5.6. Scan 12 reported that 0.5.7 closed those 27 but had 68 new in-scope findings. The package should not be relied on as a security control.
 
 **What this means.** Our published numbers for these two studies come out the same when our code is run again, and altered copies are detected. It does not show recursive self-improvement or AGI, and it is not independent scientific replication. The RSE-3 result itself is negative. Grokbot is an external AI auditor working at our request; it reports no payment and no control by us. [Eleventh audit: full result and limits](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_11.md) · [Tenth](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_10.md) · [Ninth](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_9.md) · [Eighth](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_8.md) · [Seventh](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_7.md) · [Sixth](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/AUDIT_SCAN_6.md) · [Fifth](https://github.com/cainstudio/cain-42-rsi-x/blob/main/FIFTH_SCAN_RESULT.md).
 
