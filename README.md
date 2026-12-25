@@ -2,7 +2,7 @@
 
 **Building governance infrastructure for recursive self-improvement.**
 
-**[CAIN-42 RSI-X evidence portal](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/RSI_EVIDENCE.md)** - start here for investor diligence, pinned research artifacts, rerun instructions, and external audit scope. CAIN's governed solver loop ran five generations on synthetic tasks; this demonstrates the mechanism, not confirmed recursive self-improvement.
+**Christmas Day, December 25, 2026: FIRME AI CORPORATION published evidence of a closed, governed improvement loop.** CAIN-42 RSI-X ran five generations on synthetic tasks, with signed approvals, three solver adoptions, and inheritance across generations. The [CAIN-42 RSI-X evidence portal](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/RSI_EVIDENCE.md) links the public ledger, rerun instructions, and audit scope. This demonstrates the governed loop, not confirmed recursive self-improvement.
 
 FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improvement research platform, and supporting governance/control components for AI-agent systems.
 
