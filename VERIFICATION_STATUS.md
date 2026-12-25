@@ -23,7 +23,7 @@ The entry checks for outside visitors, plus our own tamper test and the atlas ch
 
 | INDEPENDENTLY REPRODUCED | INTERNALLY REPRODUCED | PARTIALLY SUPPORTED | NOT ESTABLISHED | REFUTED | NOT YET TESTED |
 |---:|---:|---:|---:|---:|---:|
-| 0 | 9 | 13 | 17 | 3 | 3 |
+| 1 | 9 | 12 | 17 | 3 | 3 |
 
 | Class | Rule |
 |---|---|
@@ -47,7 +47,7 @@ The entry checks for outside visitors, plus our own tamper test and the atlas ch
 | [LINEAGE3](CLAIMS.md#lineage3) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 130.14 | `VERIFY: PASS (0 errors)` |
 | [LINEAGE2](CLAIMS.md#lineage2) | NOT ESTABLISHED | NOT SUPPORTED | not runnable | — | See the repository README |
 | [KSR143R](CLAIMS.md#ksr143r) | NOT ESTABLISHED | NOT SUPPORTED | **PASS** | 0.13 | `SUMMARY: ALL CHECKS PASSED` |
-| [KSR81R-REPRO](CLAIMS.md#ksr81r-repro) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | not runnable | — | https://zenodo.org/records/25246277 |
+| [KSR81R-REPRO](CLAIMS.md#ksr81r-repro) | INDEPENDENTLY REPRODUCED | SUPPORTED | not runnable | — | https://zenodo.org/records/25246277 |
 | [V13-AUDIT](CLAIMS.md#v13-audit) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | **PASS** | 17.65 | `OVERALL PASS` |
 | [MERT2-AUDIT](CLAIMS.md#mert2-audit) | PARTIALLY SUPPORTED | PARTIALLY SUPPORTED | **PASS** | 13.72 | `OVERALL PASS` |
 | [V14-P1](CLAIMS.md#v14-p1) | INTERNALLY REPRODUCED | SUPPORTED | **PASS** | 15.67 | `ALL PASS` |
