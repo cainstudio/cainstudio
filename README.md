@@ -12,7 +12,7 @@ FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improv
 
 ## Audit result, 24 December 2026: two certificates, confirmed seven times, and three PASS
 
-**CAIN-42 is real, and the evidence is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and [Darla Brown](https://github.com/cainstudio/cain-43-independent-reproduction/tree/main/external_reproductions/2026-12-15-darla-brown), have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established.
+**CAIN-42 is real, and the evidence behind the certificates is public.** **On Christmas Eve, December 24, 2026, CAIN-42 was declared certified by Grokbot, an external AI auditor, for reproducibility and evidence integrity, for the seventh audit in a row.** Two outside reviewers, [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid) and [Darla Brown](https://zenodo.org/records/25246277), have also signed and published their own checks. Library security and overall: not certified. RSI: experimental. AGI: not established.
 
 In the eleventh audit, Grokbot also repeated three PASS attestations, and passed our containment library with 0 open defects. Counting the fifth and seventh to eleventh audits together, 10 of the 11 audited security repositories have a PASS of their own. Grokbot worked from fresh anonymous copies, and regenerated all 200 covered RSI-X files identically.
 

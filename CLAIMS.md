@@ -9,7 +9,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 
 | SUPPORTED | PARTIALLY SUPPORTED | NOT SUPPORTED | INCONCLUSIVE | BLOCKED | NOT TESTED |
 |---:|---:|---:|---:|---:|---:|
-| 10 | 12 | 20 | 0 | 0 | 3 |
+| 9 | 13 | 20 | 0 | 0 | 3 |
 
 ## RSI
 
@@ -26,7 +26,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 | [LINEAGE3](#lineage3): A search strategy can be inherited and improved across generations. | NOT SUPPORTED |
 | [LINEAGE2](#lineage2): Generation 2 beats generation 1 because it inherits from it. | NOT SUPPORTED |
 | [KSR143R](#ksr143r): The recursive KSR engine beats a frozen improver at equal compute. | NOT SUPPORTED |
-| [KSR81R-REPRO](#ksr81r-repro): The frozen KSR-81R engine gives the same main results when an outside person runs it. | SUPPORTED |
+| [KSR81R-REPRO](#ksr81r-repro): The frozen KSR-81R engine gives the same main results when an outside person runs it. | PARTIALLY SUPPORTED |
 | [V13-AUDIT](#v13-audit): V13's gains hold against a baseline that also removes duplicate programs. | PARTIALLY SUPPORTED |
 | [MERT2-AUDIT](#mert2-audit): The gains reported by MERT-2 and HIERCOMP-1 hold against fair baselines. | PARTIALLY SUPPORTED |
 | [V14-P1](#v14-p1): Combining program cost with agreement among its own programs tells right answers from wrong ones better than cost alone. | SUPPORTED |
@@ -257,7 +257,7 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 
 **The frozen KSR-81R engine gives the same main results when an outside person runs it.**
 
-**Verdict: SUPPORTED** (2026-12-15)
+**Verdict: PARTIALLY SUPPORTED** (2026-12-15)
 
 - **Evidence for:** Darla Brown published a signed statement: 14 of 14 main checks reproduced on their own Android device.
 - **Evidence against:** Their run output is not public yet, so others cannot check the run. Six secondary differences were disclosed. The reproduced results themselves, after the 15 December correction, show no second-order gain at equal compute (see KSR143R).
@@ -265,11 +265,11 @@ Every major claim, with the evidence for it, the evidence against it and what wo
 - **Compared with:** Our published record
 - **Statistics:** 40 seeds
 - **Plan published first?:** Not applicable: a rerun of frozen code
-- **Evidence files:** [cain-43-independent-reproduction](https://github.com/cainstudio/cain-43-independent-reproduction/tree/c65c37afa1ba1fd5d9639f6cc711c63335f06b90)
+- **Evidence files:** not public
 - **Check it:** https://zenodo.org/records/25246277
 - **Checked by us:** Externally reproduced (signed; run output not public yet).
 - **Checked by outsiders:** Darla Brown, signed report, 15 December 2026, self-declared independent. The signature is valid; the run output is not public yet.
-- **Limits:** It repeats our own code; it does not test whether the original comparison was fair (see KSR143R); Covers KSR-81R only
+- **Limits:** It repeats our own code; it does not test whether the original comparison was fair (see KSR143R); The repository with the kit has not been public since 25 December 2026, so nobody outside can repeat the run now; Covers KSR-81R only
 - **What would prove it wrong:** A rerun of the frozen kit that does not match.
 
 ### V13-AUDIT
