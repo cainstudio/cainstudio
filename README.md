@@ -1,6 +1,6 @@
 # FIRME AI
 
-CAIN-42 is an AGI research and development platform by FIRME AI CORPORATION.
+CAIN-42 is an experimental research platform for governed recursive self-improvement, by FIRME AI Corporation.
 
 **Building governance infrastructure for recursive self-improvement.**
 
