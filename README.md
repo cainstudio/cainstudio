@@ -46,7 +46,7 @@ FIRME AI CORPORATION develops CAIN-42, an experimental governed recursive-improv
 
 **[RSI-X front page](https://github.com/cainstudio/cain-42-rsi-x#readme)** · **[complete evidence catalogue: all 112 branches and the related studies](https://github.com/cainstudio/cain-42-rsi-x/blob/main/RSIX_COMPLETE_EVIDENCE.md)** · [PR 13, authorization](https://github.com/cainstudio/cain-42-rsi-x/pull/13) · [PR 12, learned improvers](https://github.com/cainstudio/cain-42-rsi-x/pull/12) · [PR 11, closed loop](https://github.com/cainstudio/cain-42-rsi-x/pull/11)
 
-Our own work on synthetic tasks; approver and witness ran on the same machine. The Grokbot certificates do not cover Stage 20.33 and later. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. Outside replications: 0.
+Our own work on synthetic tasks; approver and witness ran on the same machine. The Grokbot certificates do not cover Stage 20.33 and later. AGI: NOT ESTABLISHED. RSI: EXPERIMENTAL. Nobody outside the project has repeated these results yet.
 <!-- RSIX-RESULTS-2026-12-25:END -->
 
 <!-- RSIX-LOOP-2026-12-25:BEGIN -->
