@@ -1,5 +1,7 @@
 # FIRME AI
 
+CAIN-42 is an AGI research and development platform by FIRME AI CORPORATION.
+
 **Building governance infrastructure for recursive self-improvement.**
 
 **Christmas Day, December 25, 2026: FIRME AI CORPORATION published evidence of a closed, governed improvement loop.** CAIN-42 RSI-X ran five generations on synthetic tasks, with signed approvals, three solver adoptions, and inheritance across generations. The [CAIN-42 RSI-X evidence portal](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/RSI_EVIDENCE.md) links the public ledger, rerun instructions, and audit scope. This demonstrates the governed loop, not confirmed recursive self-improvement.
