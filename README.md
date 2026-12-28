@@ -1,5 +1,7 @@
 # FIRME AI CORPORATION
 
+> **Our goal for 2027: to lead the world in governed, closed-loop RSI, with evidence anyone can check.**
+
 ### BUILDING THE GOVERNANCE INFRASTRUCTURE FOR RECURSIVE SELF-IMPROVEMENT.
 
 **CAIN-42 RSI-X is an experimental AI system that writes, tests and replaces its own search programs under recorded rules. 3,584 generations are on record, failures included, and anyone can check them.**
