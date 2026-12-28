@@ -11,9 +11,9 @@
 | What we build, what works today, what is missing and which results would change the picture | Data, methods, effect sizes, negative results and commands to check them |
 | **[Open the investor page →](INVESTORS.md)** | **[Open the science page →](SCIENTISTS.md)** |
 
-### CAIN STUDIO: #1 IN PUBLIC RSI EVIDENCE FILES ON GITHUB, OF 277 PROJECTS COUNTED
+### CAIN STUDIO: #1 IN EVIDENCE FILES FROM RSI REPOSITORIES, OF 267 GITHUB ACCOUNTS COUNTED
 
-**15,175 result files. [Count them yourself.](https://github.com/cainstudio/cain-42-public-evidence/tree/main/github-evidence-count)** Counted on 28 December 2026: our whole account against 276 other RSI and agent projects found by search. This is quantity, not strength, and we may have missed projects: [method and limits](https://github.com/cainstudio/cain-42-public-evidence/tree/main/github-evidence-count#readme).
+**13,307 result files. [Count them yourself.](https://github.com/cainstudio/cain-42-public-evidence/tree/main/github-evidence-count)** Counted on 28 December 2026 in public repositories that match our RSI keywords. Counting whole accounts, we are second (15,213 files) after SalesforceAIResearch (15,510). This is quantity, not strength, and we may have missed accounts: [method and limits](https://github.com/cainstudio/cain-42-public-evidence/tree/main/github-evidence-count#readme).
 
 ## RSI 2027: the evidence so far
 
