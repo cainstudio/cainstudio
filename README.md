@@ -31,7 +31,7 @@
 
 **Status:** RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED. LEVEL E: NOT ESTABLISHED. We are not the first with such a loop: [earlier work](https://github.com/cainstudio/cain-42-public-evidence/blob/main/PRIOR_WORK.md).
 
-**Audit.** **CAIN-42's work is real, and its open studies reproduce.** That is the finding of Scan 14 by Grokbot, an external AI auditor working at our request, on December 28, 2026. Overall verdict: **QUALIFIED**. Recursive self-improvement is not shown, and the engine, approval gate and firewall are private, so they could not be audited. Library security and the overall release are not certified. Earlier certificates apply only to the releases audited at the time. RSI: experimental. AGI: not established. Independent scientific replications: 0.
+**Audit.** **CAIN-42's work is real, and its open studies reproduce.** That is the finding of Scan 14 by Grokbot, an external AI auditor working at our request, on December 28, 2026. Overall verdict: **QUALIFIED**. Recursive self-improvement is not shown, and the engine, approval gate and firewall are private, so they could not be audited. Library security and the overall release are not certified. Earlier certificates apply only to the releases audited at the time. RSI: experimental. AGI: not established. **Signed verifications: 3** (Amanda, paid review; Darla Brown, signed engine run; Grokbot, commissioned AI audit). These checks were paid, commissioned or self-declared as unaffiliated, so they are counted separately from independent scientific replications, which remain 0.
 
 ## Check it in one minute
 
