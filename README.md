@@ -6,7 +6,9 @@
 
 **[Check our numbers](https://github.com/cainstudio/cain-42-public-evidence)** · [Follow one closed loop](#4-closed-rsi-x-research) · [Tools](#6-technology-ecosystem) · [Portal](https://cainstudio.github.io/cain-42-agi-rsi-portal/) · [Website](https://cainstudio.online/) · [Hugging Face](https://huggingface.co/spaces/vicentenoriega/CAIN-42) · [Challenge us](#9-research-participation)
 
-**The largest public RSI evidence collection we could find on GitHub: 15,175 result files.** Among 276 other RSI and agent projects counted on 28 December 2026, none had more. This is quantity, not strength: [count, method and limits](https://github.com/cainstudio/cain-42-public-evidence/tree/main/github-evidence-count).
+### CAIN STUDIO: #1 IN PUBLIC RSI EVIDENCE FILES ON GITHUB, OF 277 PROJECTS COUNTED
+
+**15,175 result files. [Count them yourself.](https://github.com/cainstudio/cain-42-public-evidence/tree/main/github-evidence-count)** Counted on 28 December 2026: our whole account against 276 other RSI and agent projects found by search. This is quantity, not strength, and we may have missed projects: [method and limits](https://github.com/cainstudio/cain-42-public-evidence/tree/main/github-evidence-count#readme).
 
 `NO AUTHORIZATION → NO EXECUTION`
 
