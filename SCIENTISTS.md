@@ -50,6 +50,8 @@ One recorded run, Stage 20.33, five generations on synthetic tasks (1 is the bes
 | Learned search against the original, equal computing, new kinds of tasks | +0.0146 [+0.0104, +0.0187] | better |
 | Same, against twice the computing | -0.0051 [-0.0092, -0.0009] | **worse** |
 | Improver that improves itself against a fixed one, 16 runs | +0.0018 [-0.0008, +0.0044] | **not shown** |
+| Separate open program: improved improver against the first one, twelve lines, plan fixed first | +0.147 points [+0.015, +0.280], p = 0.127 after correction | [**not shown**](https://github.com/cainstudio/cain-42-public-evidence/blob/main/improver-lines-2026-12-28/README.md) |
+| Same program: twice the computing against the first improver | +0.657 points [+0.583, +0.730] | much better than the improved improver |
 | First engine on a kind of task it had never seen | -0.0141 [-0.0257, -0.0025] | **worse** |
 
 [Tables and calculation](https://github.com/cainstudio/cain-42-public-evidence#results). All tasks were made by us; there is no result on an outside benchmark. The run ledger itself is not public yet.
@@ -110,7 +112,9 @@ The engine writes new search programs. The ledger demands a signed approval for 
 ## Known weaknesses
 
 - The auditor found four ways around the approval check. All of them need control of the machine or an old or changed copy.
+- In a run without a second checker, invented scores can still be adopted. This is known and not repaired.
 - An owner's stolen key would look genuine.
+- Findings from older audits, each with its state: [status](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SUPERORGANISM_STATUS.md#known-audit-findings).
 - Nobody outside the project has repeated an experiment with their own code and tasks.
 
 ## Repeat it, or prove us wrong
