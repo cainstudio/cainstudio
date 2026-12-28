@@ -31,7 +31,7 @@
 
 **Status:** RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED. LEVEL E: NOT ESTABLISHED. We are not the first with such a loop: [earlier work](https://github.com/cainstudio/cain-42-public-evidence/blob/main/PRIOR_WORK.md).
 
-**Audit.** Certified by Grokbot, an external AI auditor working at our request, on December 24, 2026, for reproducibility and evidence integrity, for the sixth audit in a row. Library security and the overall release are not certified. A later audit on December 25 certified reproducibility only; evidence integrity was not certified, because the main version changed during the audit.
+**Audit.** Latest audit: Scan 14 by Grokbot, an external AI auditor working at our request, 28 December 2026. Verdict: QUALIFIED. It recomputed the published numbers of our open studies and they matched; one study, repeated with new seeds, again showed a first-order gain. All of this is on our own synthetic tasks. It does not show what the private engine did, recursive self-improvement, or security against an attacker. Grokbot's certificates of 24 December 2026 cover only the versions audited then and are superseded. Signed checks: 3 (Amanda, paid; Darla Brown; Grokbot, at our request). Independent external replications: 0.
 
 ## Check it in one minute
 
