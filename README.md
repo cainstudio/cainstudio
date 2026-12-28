@@ -11,9 +11,9 @@
 | What we build, what works today, what is missing and which results would change the picture | Data, methods, effect sizes, negative results and commands to check them |
 | **[Open the investor page →](INVESTORS.md)** | **[Open the science page →](SCIENTISTS.md)** |
 
-### CAIN STUDIO: #1 IN PUBLIC RSI EVIDENCE FILES ON GITHUB, OF 277 PROJECTS COUNTED
+### CAIN STUDIO: #1 IN EVIDENCE FILES FROM RSI REPOSITORIES, OF 267 GITHUB ACCOUNTS COUNTED
 
-**15,175 result files. [Count them yourself.](https://github.com/cainstudio/cain-42-public-evidence/tree/main/github-evidence-count)** Counted on 28 December 2026: our whole account against 276 other RSI and agent projects found by search. This is quantity, not strength, and we may have missed projects: [method and limits](https://github.com/cainstudio/cain-42-public-evidence/tree/main/github-evidence-count#readme).
+**13,307 result files. [Count them yourself.](https://github.com/cainstudio/cain-42-public-evidence/tree/main/github-evidence-count)** Counted on 28 December 2026 in public repositories that match our RSI keywords. Counting whole accounts, we are second (15,213 files) after SalesforceAIResearch (15,510). This is quantity, not strength, and we may have missed accounts: [method and limits](https://github.com/cainstudio/cain-42-public-evidence/tree/main/github-evidence-count#readme).
 
 ## RSI 2027: the evidence so far
 
@@ -23,9 +23,11 @@
 | Do the programs get better? | **Yes:** 477 of 3,024 scored generations improved on tasks kept aside | [generation history](https://github.com/cainstudio/cain-42-public-evidence/blob/main/generation-history-2026-12-28/README.md) |
 | Do they improve again after inheriting an improvement? | **Sometimes:** 111 generations | [generation history](https://github.com/cainstudio/cain-42-public-evidence/blob/main/generation-history-2026-12-28/README.md) |
 | Does improvement compound? | **No.** After the first gain, the next is about nine times less likely | [the numbers](https://github.com/cainstudio/cain-42-public-evidence/blob/main/generation-history-2026-12-28/README.md#does-it-compound) |
-| Does the improver get better at improving? | **Not shown** | [comparisons](SCIENTISTS.md#does-the-improver-get-better-at-improving) |
+| Does the improver get better at improving? | **Not shown**, newest test on 28 December: twelve separate lines | [the study](https://github.com/cainstudio/cain-42-public-evidence/blob/main/improver-lines-2026-12-28/README.md), [all comparisons](SCIENTISTS.md#does-the-improver-get-better-at-improving) |
 | Is the loop fully governed? | **Not yet.** Approver and checker are not independent, and known weaknesses are open | [weaknesses](SCIENTISTS.md#known-weaknesses) |
 | Has anyone outside repeated it? | **Not yet: 0** | [try it](SCIENTISTS.md#repeat-it-or-prove-us-wrong) |
+
+**Where everything stands, open audit findings included:** [status](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SUPERORGANISM_STATUS.md) · [every claim with its evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/CLAIM_REGISTRY.md) · [map of our 795 public repositories](https://github.com/cainstudio/cain-42-public-evidence/blob/main/FIRME_AI_REPOSITORY_MAP.md)
 
 **Status:** RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED. LEVEL E: NOT ESTABLISHED. We are not the first with such a loop: [earlier work](https://github.com/cainstudio/cain-42-public-evidence/blob/main/PRIOR_WORK.md).
 
@@ -46,8 +48,8 @@ It needs only Python and none of our software. It shows that the published numbe
 
 | Tool | What it does |
 |---|---|
-| [FALSEWORK](https://github.com/cainstudio/cain42-falsework) | finds tests that always pass and faked checks |
-| [PROOFLOOP](https://github.com/cainstudio/cain42-proofloop) | proves a fix: the test fails before and passes after |
+| [FALSEWORK](https://github.com/cainstudio/cain42-falsework) | finds common kinds of tests that cannot fail |
+| [PROOFLOOP](https://github.com/cainstudio/cain42-proofloop) | records that a test failed before a fix and passed after it |
 | [Flight Recorder](https://github.com/cainstudio/cain42-flight-recorder) | records and compares agent runs |
 | [Quorum Audit](https://github.com/cainstudio/cain42-quorum-audit) | rules for approvals by several parties |
 | [Governed Memory](https://github.com/cainstudio/cain42-governed-memory) | agent memory with write rules and a log |
