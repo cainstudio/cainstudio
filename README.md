@@ -85,7 +85,7 @@ About 91% of the gain comes in the first three generations. The chain ends when 
 | **Second** | how the system improves itself | one step supported, not established in general | [E172](https://github.com/cainstudio/cain-42-e150-174-evidence/tree/HEAD/bundles/e172-self-improved-process-2026-11-24) |
 | Second, compounding | better improvers make better improvers | not established | [second-order evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SECOND_ORDER.md) |
 | **Third** | how the system improves its way of improving | **not established.** One small test, L3: 2 of 8 runs against 0 of 8, with 3.9 times the computing; this could be luck | [L3](https://github.com/cainstudio/cain-42-public-evidence/blob/main/rule-search-2026-12-18/README.md) |
-| Third, over three generations | the same, passed on and improved again | **not tested yet**; a test is being prepared | [status](https://github.com/cainstudio/cain-42-public-evidence/blob/main/THIRD_ORDER.md) |
+| Third, over three generations | the same, passed on and improved again | **not tested**: the test was stopped, and small trials showed no sign of it | [status](https://github.com/cainstudio/cain-42-public-evidence/blob/main/THIRD_ORDER.md) |
 | Repeated by others | | **0** | [try it](#check-it-or-prove-us-wrong) |
 
 **Third order is not the same as third generation.** E181 reached six generations of first-order gains. That says nothing about the third order.
@@ -121,7 +121,7 @@ About 91% of the gain comes in the first three generations. The chain ends when 
 
 **Another engine stopped early too.** One fresh internal run of RSI-X on 29 December: G1 +0.071 and G2 +0.078, then nothing in G3, G4 and G5. Its changed search policy was not better than the first one at equal computing (-0.0016, range -0.0388 to +0.0370). [L1 to L6 of RSI-X: what exists, what ran, what was shown](https://github.com/cainstudio/cain-42-public-evidence/blob/main/rsix-levels-2026-12-29/README.md)
 
-**The new five-generation campaign (Directive 78) has not started.** Small trials found a fault in its design: the part that improves the improver had no room to get better. The design is being corrected before the plan is frozen. G1 to G5 will appear here with their failures, once they exist.
+**The planned five-generation test (Directive 78) was stopped before it began: verdict E, not enough evidence.** In six small trial chains the system got better one to three times, never five times in a row. One plain search with far less computing did as well or better, so this design could not have shown compounding. [All trial results](https://github.com/cainstudio/cain-42-public-evidence/blob/main/five-generation-trials-2026-12-29/README.md)
 
 ## Governance and audit
 
