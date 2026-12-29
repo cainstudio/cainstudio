@@ -20,13 +20,13 @@
 
 | Shown, on our own synthetic tasks | Not shown |
 |---|---|
-| A complete loop: proposal, approval, test, decision, next generation | Improvement that compounds: our data speak against it so far |
-| 477 of 3,024 scored generations improved on tasks kept aside | An improver that gets better at improving |
+| A complete loop: proposal, approval, test, decision, next generation | Compounding in our main engine: it levels off after the first gain |
+| 477 of 3,024 scored generations improved on tasks kept aside | Improvers that keep making better improvers (second-order compounding) |
 | A learned search beats the original at equal computing | An advantage over simply doubling the computing: there it does worse |
 | Published numbers that anyone can recalculate | Results on an outside benchmark |
-| Five open-source tools that can be used today | A repeat by an independent team |
+| One step of [second-order improvement](README.md#second-order-does-cain-get-better-at-improving) (E172) and six improving generations in a row (E181), both in small worlds we built; five open-source tools | A repeat by an independent team |
 
-**Audit.** **CAIN-42's published numbers and test suites reproduce.** That is the finding of Scan 15 by Grokbot, an external AI auditor working at our request, on December 28, 2026. Overall verdict: **QUALIFIED**. Recursive self-improvement is not shown, and the engine, approval gate and firewall are private, so they were not tested. Library security and the overall release are not certified. Earlier certificates apply only to the releases audited at the time. RSI: experimental. AGI: not established. **Signed verifications: 3** (Amanda, paid review; Darla Brown, [signed engine run](https://zenodo.org/records/25246277), run output not public; Grokbot, commissioned AI audit). These checks were paid, commissioned or self-declared as unaffiliated, so they are counted separately from independent scientific replications, which remain 0.
+**Audit.** **CAIN-42's published numbers and test suites reproduce.** That is the finding of [Scan 16](https://github.com/cainstudio/cain-42-public-evidence#external-ai-audit-scan-16-28-december-2026) by Grokbot, an external AI auditor working at our request, on December 28, 2026. Overall verdict: **QUALIFIED**, not a PASS. Recursive self-improvement is not shown, and the engine, approval gate and firewall are private, so they were not tested. Library security and the overall release are not certified. Earlier certificates apply only to the releases audited at the time. RSI: experimental. AGI: not established. **Signed verifications: 3** (Amanda, paid review; Darla Brown, [signed engine run](https://zenodo.org/records/25246277), run output not public; Grokbot, commissioned AI audit). These checks were paid, commissioned or self-declared as unaffiliated, so they are counted separately from independent scientific replications, which remain 0.
 
 ## Products
 
@@ -69,7 +69,7 @@
 
 ## Due diligence
 
-1. Run the [one-minute check](README.md#check-it-in-one-minute).
+1. Run the [one-minute check](README.md#check-it-or-prove-us-wrong).
 2. Read the [scoreboard](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SCOREBOARD.md): fifteen measures, each with its main limit.
 3. Read the [failures](https://github.com/cainstudio/cain-42-public-evidence/blob/main/REGISTRY.md) and the [audit certificates](https://github.com/cainstudio/cain-42-public-evidence/tree/main/audit-scan-13).
 4. Ask for a private technical review through the [website](https://cainstudio.online/). The engine's source code is not public.
