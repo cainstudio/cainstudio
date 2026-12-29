@@ -1,6 +1,6 @@
 # CAIN-42 RSI-X for scientists
 
-**First-order improvement is measurable on our synthetic tasks. It does not compound, and second-order improvement has not been shown.** Data and check programs are public; the engine is not.
+**First-order improvement is measurable on our synthetic tasks. In our main engine it levels off after the first gain; in small built worlds up to six generations in a row improved. Second-order improvement is supported for one step in one test (E172) and not established in general.** [All tests, wins and losses](README.md#second-order-does-cain-get-better-at-improving). Data and check programs are public; the engine is not.
 
 [Front page](README.md) · [Investor page](INVESTORS.md) · [All evidence](https://github.com/cainstudio/cain-42-public-evidence) · [Registry of every experiment](https://github.com/cainstudio/cain-42-public-evidence/blob/main/REGISTRY.md)
 
@@ -38,12 +38,12 @@ One recorded run, Stage 20.33, five generations on synthetic tasks (1 is the bes
 |---|---|
 | A. The system can run a complete governed cycle | shown on synthetic tasks; approver not independent |
 | B. A candidate improves a measure fixed beforehand | shown on synthetic tasks |
-| C. The system improves its own way of improving | **not shown** |
+| C. The system improves its own way of improving | one step supported in a separate small test (E172); **not shown in this engine** |
 | D. Improvement goes on over generations and others can repeat it | **not established** |
 
 ## Does the improver get better at improving?
 
-**Not shown.**
+**One step in one test (E172); not established in general.** Tests of the main engine and the open program are below; [all tests are on the front page](README.md#second-order-does-cain-get-better-at-improving).
 
 | Comparison | Difference | Reading |
 |---|---|---|
@@ -119,7 +119,7 @@ The engine writes new search programs. The ledger demands a signed approval for 
 
 ## Repeat it, or prove us wrong
 
-The commands are in the [one-minute check](README.md#check-it-in-one-minute). The [open archive study](https://github.com/cainstudio/cain-42-public-evidence/tree/main/archive-study-2026-12-28) contains its complete code and can be run again without us. **An independent repeat with your own code and tasks would be the most valuable result for us, whatever it shows.**
+The commands are in the [one-minute check](README.md#check-it-or-prove-us-wrong). The [open archive study](https://github.com/cainstudio/cain-42-public-evidence/tree/main/archive-study-2026-12-28) contains its complete code and can be run again without us. **An independent repeat with your own code and tasks would be the most valuable result for us, whatever it shows.**
 
 **Prove us wrong.** [Open an issue](https://github.com/cainstudio/cain-42-public-evidence/issues) if a number does not follow from its table, if our wording says more than the data, or if we missed earlier work. Tell us there too if you want to repeat an experiment or connect your own system. Please do not put details of a security hole into a public issue; ask there for a private contact.
 
