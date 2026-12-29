@@ -1,6 +1,6 @@
 # CAIN-42 RSI-X for scientists
 
-**First-order improvement is measurable on our synthetic tasks. In our main engine it levels off after the first gain; in small built worlds up to six generations in a row improved. Second-order improvement is supported for one step in one test (E172) and not established in general.** [All tests, wins and losses](README.md#second-order-does-cain-get-better-at-improving). Data and check programs are public; the engine is not.
+**First-order improvement is measurable on our synthetic tasks. In our main engine it levels off after the first gain; in small built worlds up to six generations in a row improved. Second-order improvement is supported for one step in one test (E172) and not established in general.** [The tests, wins and losses](README.md#second-order-does-cain-get-better-at-improving). Data and check programs are public; the engine is not.
 
 [Front page](README.md) · [Investor page](INVESTORS.md) · [All evidence](https://github.com/cainstudio/cain-42-public-evidence) · [Registry of every experiment](https://github.com/cainstudio/cain-42-public-evidence/blob/main/REGISTRY.md)
 
@@ -43,7 +43,7 @@ One recorded run, Stage 20.33, five generations on synthetic tasks (1 is the bes
 
 ## Does the improver get better at improving?
 
-**One step in one test (E172); not established in general.** Tests of the main engine and the open program are below; [all tests are on the front page](README.md#second-order-does-cain-get-better-at-improving).
+**One step in one test (E172); not established in general.** Tests of the main engine and the open program are below; [more tests are on the front page](README.md#second-order-does-cain-get-better-at-improving).
 
 | Comparison | Difference | Reading |
 |---|---|---|

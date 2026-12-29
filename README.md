@@ -4,7 +4,7 @@
 
 CAIN-42 is an experimental research platform for governed recursive self-improvement (RSI) by **FIRME AI Corporation**. We test whether an AI system can get better, get better **at getting better**, and pass that on to the next generation, under recorded rules.
 
-> **CAIN's search changed its own improvement process, and the new process made better improvements on new problems: +0.067 on a scale from 0 to 1, better in 39 of 40 test campaigns, and again in a repeat (+0.077, 20 of 20).** [E172, raw data](https://github.com/cainstudio/cain-42-e150-174-evidence/tree/HEAD/bundles/e172-self-improved-process-2026-11-24)
+> **CAIN's search changed its own improvement process, and the new process made better improvements on new problems: +0.067 on a scale from 0 to 1, better in 39 of 40 test campaigns, and again in a repeat (+0.077, 20 of 20).** Nearly all of the gain is in one of three wordings of the tasks; on the wording it had never seen, the gain is zero. [E172, raw data](https://github.com/cainstudio/cain-42-e150-174-evidence/tree/HEAD/bundles/e172-self-improved-process-2026-11-24)
 >
 > **In a separate test, six generations in a row each beat their parent, in all three chains.** [E181, raw data](https://github.com/cainstudio/cain-42-study-e181-compounding-chains)
 
@@ -12,7 +12,7 @@ CAIN-42 is an experimental research platform for governed recursive self-improve
 
 **Status:** second-order improvement: ONE STEP SUPPORTED, NOT ESTABLISHED IN GENERAL. Second-order compounding: NOT ESTABLISHED. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED. LEVEL E: NOT ESTABLISHED. Independent replications: 0.
 
-**[All second-order tests](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SECOND_ORDER.md) · [E172 and E179 rechecked](https://github.com/cainstudio/cain-42-public-evidence/blob/main/second-order-audit-2026-12-29/README.md) · [Third order](#third-order-compounding-intelligence-the-next-frontier) · [Governance](#governance-and-audit) · [Check it](#check-it-or-prove-us-wrong) · [For scientists](SCIENTISTS.md) · [For investors](INVESTORS.md)**
+**[Second-order evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SECOND_ORDER.md) · [E172 and E179 rechecked](https://github.com/cainstudio/cain-42-public-evidence/blob/main/second-order-audit-2026-12-29/README.md) · [Third order](#third-order-compounding-intelligence-the-next-frontier) · [Governance](#governance-and-audit) · [Check it](#check-it-or-prove-us-wrong) · [For scientists](SCIENTISTS.md) · [For investors](INVESTORS.md)**
 
 ## Four different things
 
@@ -47,7 +47,7 @@ A higher line never passes because a lower one does.
 
 **Read E172 with its limits.** The gain sits almost entirely in one of three wordings of the test reports. On the wording its search had never seen, the gain is exactly 0. The start was weak, and people had already found a better process before. CAIN chose from a menu made by people and AI assistants; it wrote no new process.
 
-Differences are on the scale of each test and cannot be compared with each other. Brackets are 95% intervals. These are all the tests we have found in our records so far; if you find one we missed, [tell us](https://github.com/cainstudio/cain-42-public-evidence/issues).
+Differences are on the scale of each test and cannot be compared with each other. Brackets are 95% intervals. Several older series (KSR, LEV, SIA, RSI-SO, RSI-HO) are not fully reviewed yet, so this list is not complete. If you miss a test, [tell us](https://github.com/cainstudio/cain-42-public-evidence/issues).
 
 ## Compounding: do gains build up over generations?
 
@@ -55,7 +55,7 @@ Differences are on the scale of each test and cannot be compared with each other
 |---|---|---|
 | **[E181](https://github.com/cainstudio/cain-42-study-e181-compounding-chains)** | **six generations in a row beat their parent**, in 3 of 3 chains; together +0.275, +0.257 and +0.274 | **met its rule of three, fixed before the run**; it adds much the same ready-made changes as E179, one at a time |
 | [E179](https://github.com/cainstudio/cain-42-e175-199-evidence/tree/HEAD/bundles/e179-compounding-generations-2026-11-24) | two generations in a row, in 4 of 4 chains: +0.081, then +0.180 on average | its own rule asked for three: **compounding not established** |
-| [45 simulated worlds](https://github.com/cainstudio/cain-42-public-evidence/blob/main/compounding-45-worlds-2026-12-29/README.md) | knowledge passed on every round beat one hand-over: **+3.2 points of 100** (99% interval 0.7 to 5.6) | supported in one kind of world; gains shrink from round to round |
+| [45 simulated worlds](https://github.com/cainstudio/cain-42-public-evidence/blob/main/compounding-45-worlds-2026-12-29/README.md) | knowledge passed on every round beat one hand-over: **+3.2 points of 100** (99% interval 0.7 to 5.6) | supported in one kind of world; gains shrink from round to round; one control for processor time is still running |
 | [E187](https://github.com/cainstudio/cain-42-study-e187-strengthened-learner) | five steps in a row in both runs: about 3% to 25 and 27% of tasks solved; fixed search with the same total computing: 6 to 7% | supported; partly expected from how the tasks were built; its new learning methods failed |
 | [E186](https://github.com/cainstudio/cain-42-e175-199-evidence/tree/HEAD/bundles/e186-compounding-conditions-2026-11-24) | four steps in a row; the gain disappears when tasks share nothing | expected from how the tasks were built |
 | [E184](https://github.com/cainstudio/cain-42-e175-199-evidence/tree/HEAD/bundles/e184-rsi-compounding-2026-11-24), [audited in E185](https://github.com/cainstudio/cain-42-study-e185-audit-of-e184) | two steps in a row; our stricter recount: 6, 14, 28, 33, 34 of 65 tasks solved | holds, but smaller than first published; 62 of 144 exam tasks behaved like practice tasks |
@@ -82,7 +82,7 @@ About 91% of the gain comes in the first three generations. The chain ends when 
 |---|---|---|---|
 | **First** | the system | supported on our own tasks | [generation history](https://github.com/cainstudio/cain-42-public-evidence/blob/main/generation-history-2026-12-28/README.md) |
 | **Second** | how the system improves itself | one step supported, not established in general | [E172](https://github.com/cainstudio/cain-42-e150-174-evidence/tree/HEAD/bundles/e172-self-improved-process-2026-11-24) |
-| Second, compounding | better improvers make better improvers | not established | [all tests](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SECOND_ORDER.md) |
+| Second, compounding | better improvers make better improvers | not established | [second-order evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SECOND_ORDER.md) |
 | **Third** | how the system improves its way of improving | **not established.** One small test, L3: 2 of 8 runs against 0 of 8, with 3.9 times the computing; this could be luck | [L3](https://github.com/cainstudio/cain-42-public-evidence/blob/main/rule-search-2026-12-18/README.md) |
 | Third, over three generations | the same, passed on and improved again | **not tested yet**; a test is being prepared | [status](https://github.com/cainstudio/cain-42-public-evidence/blob/main/THIRD_ORDER.md) |
 | Repeated by others | | **0** | [try it](#check-it-or-prove-us-wrong) |
