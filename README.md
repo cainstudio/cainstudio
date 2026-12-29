@@ -12,7 +12,7 @@ CAIN-42 is an experimental research platform for governed recursive self-improve
 
 **Status:** second-order improvement: ONE STEP SUPPORTED, NOT ESTABLISHED IN GENERAL. Second-order compounding: NOT ESTABLISHED. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED. LEVEL E: NOT ESTABLISHED. Independent replications: 0.
 
-**[Second-order evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SECOND_ORDER.md) · [E172 and E179 rechecked](https://github.com/cainstudio/cain-42-public-evidence/blob/main/second-order-audit-2026-12-29/README.md) · [Third order](#third-order-compounding-intelligence-the-next-frontier) · [Governance](#governance-and-audit) · [Check it](#check-it-or-prove-us-wrong) · [For scientists](SCIENTISTS.md) · [For investors](INVESTORS.md)**
+**[Second-order evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SECOND_ORDER.md) · [E172 and E179 rechecked](https://github.com/cainstudio/cain-42-public-evidence/blob/main/second-order-audit-2026-12-29/README.md) · [Third order](#third-order-compounding-intelligence-the-next-frontier) · [Five governed generations](#five-generation-governed-rsi-x) · [Governance](#governance-and-audit) · [Check it](#check-it-or-prove-us-wrong) · [For scientists](SCIENTISTS.md) · [For investors](INVESTORS.md)**
 
 ## Four different things
 
@@ -89,7 +89,36 @@ About 91% of the gain comes in the first three generations. The chain ends when 
 
 **Third order is not the same as third generation.** E181 reached six generations of first-order gains. That says nothing about the third order.
 
-**What the five-generation governed run showed:** five generations ran through proposal, approval, test and decision. Three candidates were adopted and two refused, and the score rose from 0.692 to 0.915 on synthetic tasks. A program signed the approvals, on the same machine. It shows governed first-order improvement, not second or third order. [Step by step](SCIENTISTS.md#one-closed-loop-step-by-step) · [auditor's certificate, QUALIFIED](https://github.com/cainstudio/cain-42-public-evidence/blob/main/audit-scan-13/ATTESTATION_R1_GOVERNED_LOOP_PR11.txt)
+## FIVE-GENERATION GOVERNED RSI-X
+
+**The question:** can CAIN-42 go through five generations in a row, each built on the one before, each approved before it runs, and each better than its parent?
+
+**So far: one recorded run, five governed steps, three improvements, two refusals** (25 December 2026, synthetic tasks, 1 is the best possible score).
+
+| Generation | Executed | Governed | Checked afterwards | Better than its parent? | Score |
+|---|---|---|---|---|---|
+| Start | | | | | 0.692 |
+| **G1** | yes | approval signed by a program | yes, recalculated by us | **yes**, adopted | 0.871 |
+| **G2** | yes | approval signed by a program | yes, recalculated by us | **yes**, adopted | 0.890 |
+| **G3** | yes | approval signed by a program | yes, recalculated by us | **yes**, adopted | 0.915 |
+| **G4** | yes | approval signed by a program | partly: exam rows were not kept | **no**, refused | stays 0.915 |
+| **G5** | yes | approval signed by a program | partly: exam rows were not kept | **no**, refused | stays 0.915 |
+
+[What the raw records show](https://github.com/cainstudio/cain-42-public-evidence/blob/main/THIRD_ORDER.md#what-the-five-governed-generations-show) · [auditor's certificate, QUALIFIED](https://github.com/cainstudio/cain-42-public-evidence/blob/main/audit-scan-13/ATTESTATION_R1_GOVERNED_LOOP_PR11.txt) · [step by step](SCIENTISTS.md#one-closed-loop-step-by-step)
+
+| Question | Status |
+|---|---|
+| Does the loop run five times under approval rules? | **TESTED**, one recorded run; the auditor repeated it 40 times with new random numbers and all 40 improved overall |
+| Do the gains compound over all five generations? | **NOT ESTABLISHED:** most of the gain is in G1, and G4 and G5 brought nothing |
+| Did the way of improving get better (second or third order)? | **NOT ESTABLISHED** |
+| Did a person approve each step? | **No.** A program signed every approval, on the same computer |
+| Are there signed receipts for each step? | **Partly:** approvals are signed and the ledger is chained; execution receipts are not signed |
+| Were CAIN, MCPGate and ClawX part of it? | **No** |
+| Repeated by independent people? | **0** |
+
+**Governed is not the same as better.** Approval rules decide what may run. They do not make a result true. In the same way, a cryptographic seal shows that a record was not changed; it does not show that the science is right.
+
+**A new five-generation campaign has not been run.** G1 to G5 of that campaign will appear here with their failures, once they exist.
 
 ## Governance and audit
 
@@ -112,7 +141,7 @@ python3 -I generation-history-2026-12-28/verify_generations.py
 
 It needs only Python and none of our software. It shows that the published numbers follow from the published records. It cannot show that our private engines produced them. E181, E185 and E187 bring their own check programs in their repositories.
 
-**We invite independent researchers to recalculate, repeat and refute these results.** Most valuable: the idea of E172 with your own code and your own tasks, whatever it shows. [Tell us what you find](https://github.com/cainstudio/cain-42-public-evidence/issues)
+**We invite independent researchers to recalculate, repeat and refute these results.** Most valuable: the idea of E172 with your own code and your own tasks, whatever it shows. [Report what you find](https://github.com/cainstudio/cain-42-public-evidence/discussions/30) or join the open discussions: [second order](https://github.com/cainstudio/cain-42-public-evidence/discussions/27) · [compounding](https://github.com/cainstudio/cain-42-public-evidence/discussions/28) · [third order](https://github.com/cainstudio/cain-42-public-evidence/discussions/29) · [statistics](https://github.com/cainstudio/cain-42-public-evidence/discussions/31) · [governance](https://github.com/cainstudio/cain-42-public-evidence/discussions/32) · [what to test next](https://github.com/cainstudio/cain-42-public-evidence/discussions/33)
 
 **Where everything stands, open audit findings included:** [status](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SUPERORGANISM_STATUS.md) · [every claim with its evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/CLAIM_REGISTRY.md) · [map of our 795 public repositories](https://github.com/cainstudio/cain-42-public-evidence/blob/main/FIRME_AI_REPOSITORY_MAP.md) · [earlier work by others](https://github.com/cainstudio/cain-42-public-evidence/blob/main/PRIOR_WORK.md)
 
