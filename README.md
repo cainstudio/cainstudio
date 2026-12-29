@@ -17,6 +17,7 @@ CAIN-42 is an experimental research platform for governed recursive self-improve
 **New on 29 December 2026: [every result on one scoreboard](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SCOREBOARD_BY_DIMENSION.md)**, sorted by question, wins and losses, no total score.
 - **The governed loop now runs with a real task:** in a trial, two generations were proposed, permitted, run, checked and only then adopted. This shows that the parts work together, not self-improvement; a program gave the permissions. [Check the results](https://github.com/cainstudio/cain-42-public-evidence/blob/main/governed-loop-trials-2026-12-29/README.md)
 - **Against strong rivals we mostly lose** (exploratory, internal): a textbook method solves about 87 of 100 of our circuit problems, our best method 54; five generations showed no advantage over one long run. [All numbers](https://github.com/cainstudio/cain-42-public-evidence/blob/main/strong-rivals-2026-12-29/README.md)
+- **What stands behind our five-generation claims:** an internal audit by another AI session of the same owner. Our main system has never improved five times in a row; its best line has 3 of 5 steps. [Read the audit](https://github.com/cainstudio/cain-42-public-evidence/blob/main/foundation-audit-2026-12-29/README.md)
 
 ## Four different things
 
