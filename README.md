@@ -118,7 +118,9 @@ About 91% of the gain comes in the first three generations. The chain ends when 
 
 **Governed is not the same as better.** Approval rules decide what may run. They do not make a result true. In the same way, a cryptographic seal shows that a record was not changed; it does not show that the science is right.
 
-**A new five-generation campaign has not been run.** G1 to G5 of that campaign will appear here with their failures, once they exist.
+**Another engine stopped early too.** One fresh internal run of RSI-X on 29 December: G1 +0.071 and G2 +0.078, then nothing in G3, G4 and G5. Its changed search policy was not better than the first one at equal computing (-0.0016, range -0.0388 to +0.0370). [L1 to L6 of RSI-X: what exists, what ran, what was shown](https://github.com/cainstudio/cain-42-public-evidence/blob/main/rsix-levels-2026-12-29/README.md)
+
+**The new five-generation campaign (Directive 78) has not started.** Small trials found a fault in its design: the part that improves the improver had no room to get better. The design is being corrected before the plan is frozen. G1 to G5 will appear here with their failures, once they exist.
 
 ## Governance and audit
 
