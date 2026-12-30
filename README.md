@@ -18,7 +18,7 @@ CAIN-42 is an experimental research platform for governed recursive self-improve
 
 **What is still open:** both at once. No experiment has yet shown a chain in which every generation improves the improving. Both results come from small worlds we built ourselves, and nobody outside has repeated them.
 
-**Status:** second-order improvement: ONE STEP SUPPORTED, NOT ESTABLISHED IN GENERAL. Second-order compounding: NOT ESTABLISHED. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED. LEVEL E: NOT ESTABLISHED. EXTERNAL REPRODUCTION: CLASS D ON RECORD (KSR-81R, signed by Darla Brown, 15 December 2026, 14 of 14 primary results; independence self-declared). CLASS E: OPEN.
+**Status:** **AUDIT: [PASSED, Scan 23, 7 of 7](https://github.com/cainstudio/cain-42-public-evidence#external-ai-audit-scan-23-30-december-2026)** (30 December 2026, public-evidence scope, commissioned). second-order improvement: ONE STEP SUPPORTED, NOT ESTABLISHED IN GENERAL. Second-order compounding: NOT ESTABLISHED. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED. LEVEL E: NOT ESTABLISHED. EXTERNAL REPRODUCTION: CLASS D ON RECORD (KSR-81R, signed by Darla Brown, 15 December 2026, 14 of 14 primary results; independence self-declared). CLASS E: OPEN.
 
 **[Second-order evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SECOND_ORDER.md) · [E172 and E179 rechecked](https://github.com/cainstudio/cain-42-public-evidence/blob/main/second-order-audit-2026-12-29/README.md) · [Third order](#third-order-compounding-intelligence-the-next-frontier) · [Five governed generations](#five-generation-governed-rsi-x) · [Governance](#governance-and-audit) · [Check it](#check-it-or-prove-us-wrong) · [For scientists](SCIENTISTS.md) · [For investors](INVESTORS.md)**
 
