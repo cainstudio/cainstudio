@@ -10,7 +10,7 @@
 
 ## SECOND-ORDER COMPOUNDING INTELLIGENCE: THE EVIDENCE, WINS AND LOSSES
 
-CAIN-42 is an experimental research platform for governed recursive self-improvement (RSI) by **FIRME AI Corporation**. We test whether an AI system can get better, get better **at getting better**, and pass that on to the next generation, under recorded rules.
+CAIN-42 is an AGI research and development platform by **FIRME AI Corporation**. Since 31 December 2026 we build it as a **governed autonomous learning, research, and engineering system**; [what is shown so far, and what is missing](https://github.com/cainstudio/cain-42-public-evidence/blob/main/IDENTITY.md). RSI-X is its research engine for recursive self-improvement (RSI). We test whether an AI system can get better, get better **at getting better**, and pass that on to the next generation, under recorded rules.
 
 > **CAIN's search changed its own improvement process, and the new process made better improvements on new problems: +0.067 on a scale from 0 to 1, better in 39 of 40 test campaigns, and again in a repeat (+0.077, 20 of 20).** Nearly all of the gain is in one of three wordings of the tasks; on the wording it had never seen, the gain is zero. [E172, raw data](https://github.com/cainstudio/cain-42-e150-174-evidence/tree/HEAD/bundles/e172-self-improved-process-2026-11-24)
 >
