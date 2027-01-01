@@ -179,3 +179,8 @@ All products, with their status: [investor page](INVESTORS.md#products).
 
 ## More
 [Every experiment and its outcome](https://github.com/cainstudio/cain-42-public-evidence/blob/main/REGISTRY.md) · [Scoreboard](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SCOREBOARD.md) · [Portal](https://cainstudio.github.io/cain-42-agi-rsi-portal/) · [Website](https://cainstudio.online/) · [Hugging Face](https://huggingface.co/spaces/vicentenoriega/CAIN-42) · [Questions and challenges](https://github.com/cainstudio/cain-42-public-evidence/issues)
+
+
+## January 1, 2027 — Directive 004 evidence
+
+[Governed execution evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/ae943e11b104888554714cc51a96fee5e1ddfad7/evidence/2027-01-01-directive-004/README.md): an owner-controlled local Level 3 witness fixture and signed local result check. Neither cross-host trust nor independently validated Level 4 was established. No new RSI-X results.
