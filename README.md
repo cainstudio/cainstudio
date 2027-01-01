@@ -197,3 +197,12 @@ All products, with their status: [investor page](INVESTORS.md#products).
 ## January 1, 2027 — Directive 004 evidence
 
 [Governed execution evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/ae943e11b104888554714cc51a96fee5e1ddfad7/evidence/2027-01-01-directive-004/README.md): an owner-controlled local Level 3 witness fixture and signed local result check. Neither cross-host trust nor independently validated Level 4 was established. No new RSI-X results.
+
+
+## January 1, 2027 — ClawX and governed research contracts
+
+The six-pillar program now has a working local ClawX registry, ten versioned contracts, and draft GRSI conformance tests. No adoption or leadership claim follows from these tests.
+
+[ClawX prototype and local reproduction](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/README.md) · [Engineering and acceptance report](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/docs/directive-007.md) · [Evidence and status registries](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/institutional/CURRENT_STATUS.json) · [GRSI draft](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/standards/GRSI-1.0.json).
+
+AGI and sustained second-order RSI are not established. RSI is experimental; Class E remains open. Governed execution remains at Level 3, not Level 4.
