@@ -1,212 +1,186 @@
-# CAIN-42 RSI-X
+<!-- Generated from cain-42-agi-rsi-portal/data/research-ecosystem.json (Directive CAIN42-WEB-2027-001). -->
+# CAIN-42 — FIRME AI CORPORATION
 
-## Current technical status — January 1, 2027
+**CAIN-42 is an AGI research and development platform by FIRME AI CORPORATION.**
 
-CAIN-42 is an AGI research and development platform by FIRME AI CORPORATION.
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · Sustained second-order RSI: NOT ESTABLISHED.**
+> We build and evaluate systems that search for improvements, investigate how their own improvement processes can improve, and preserve verifiable evidence of what works and what fails.
 
-The dated technical record explains the governed architecture, controlled benchmarks and negative findings. It distinguishes internally checked evidence, CI and external audit/reproduction.
+**Live Frontier Portal:** [https://cainstudio.online](https://cainstudio.online/) · **Evidence Dashboard:** [https://cainstudio.online/#dashboard](https://cainstudio.online/#dashboard) · **Interactive Labs:** [https://cainstudio.online/#demos](https://cainstudio.online/#demos) · **Complete Public Directory (803 Repos):** [https://cainstudio.online/#directory](https://cainstudio.online/#directory) · **Canonical Public Evidence:** [cain-42-public-evidence](https://github.com/cainstudio/cain-42-public-evidence)
 
-The owner-commissioned [Scan 24 report](https://github.com/cainstudio/cain-42-public-evidence#external-audit-scan-24-1-january-2027) records a **PASS on all 7 items** on January 1, 2027, for the narrowed public-evidence scope only. This is not security or release certification or scientific replication. Private engines were not tested. Class E independent scientific replication remains open; the signed external KSR-81R frozen-engine rerun is Class D.
+---
 
-Directive 004 reached **Level 3 witness-observed completion** for one harmless MCPGate operation using scoped permits, authenticated witness communication, signed receipts and offline verification. The witness and evaluator shared one administrator. Directive 005 added local checkpoint, trust revision, revocation and replay checks. Neither established independent administration, cross-host trust, Level 4, or a customer production deployment. Compromised-executor and out-of-band execution risks remain unresolved.
+## Canonical Scientific Status (Verified 2027-01-02)
 
-[Dated evidence, benchmark conditions, limitations and reproduction commands](https://github.com/cainstudio/cain-42-public-evidence/blob/488458870c2714f6744527b417150028716df292/evidence/2027-01-01-research-and-engineering.md).
+| Dimension | Canonical Status | Disclosed Evidence Boundary |
+| --- | --- | --- |
+| **AGI** | **NOT ESTABLISHED** | No experimental evidence establishes artificial general intelligence. |
+| **RSI** | **EXPERIMENTAL** | Bounded first-order search improvement is observed on internal synthetic benchmarks; general autonomous RSI is not established. |
+| **Sustained Second-Order RSI** | **NOT ESTABLISHED** | One-step bounded second-order gain in E172 has not generalized; VIVI v2 (Jan 2, 2027) and the 60-lineage 6-generation planned test (Dec 31, 2026) were negative. |
+| **Second-Order Compounding** | **NOT ESTABLISHED** | No experiment has demonstrated a multi-generation chain where each generation improves the improver on unseen task families. |
+| **Class E Independent Scientific Replication** | **0 COMPLETED** | 0 unaffiliated independent scientific replications completed. Separately on record: 1 Class D signed frozen-engine rerun (Darla Brown, KSR-81R, 14/14 primary results, self-declared independence; post-correction KSR-81R shows no second-order gain at equal compute) and 1 paid offline check (Amanda). |
+| **Security Certification** | **NOT CLAIMED** | Scan 24 (Jan 1, 2027) was an owner-commissioned audit of a narrowed public-evidence scope only; Directive 004/005 reached Level 3 under a shared administrator. |
 
-> **Scan 24 reports PASS, 7 of 7, with zero active defects on the narrowed public-evidence scope.** FIRME AI Corporation commissioned the audit. The auditor reports 15 locked repositories with zero drift during the audit, 386/386 open-core tests, 37/37 isolation tests as root and non-root, and 79 evidence packages verified with none refused. [Audit summary and limitations](https://github.com/cainstudio/cain-42-public-evidence#external-audit-scan-24-1-january-2027)
->
-> **Credit to the people who checked CAIN-42 before this audit, and signed their results:**
-> - **Darla Brown** ran the frozen KSR-81R engine on their own device and signed the result on December 15, 2026: REPRODUCED, 14 of 14 primary results. [Record](https://zenodo.org/records/25246277). Independence is self-declared; the raw output is not public yet.
-> - **Amanda** (1amanda-ctrl) signed a PASS on December 8, 2026: 165 offline checks passed across 100 public repositories. [Record](https://github.com/cainstudio/cain-42-external-review-ledger). This was a paid review.
->
-> These are signed checks, not independent scientific replications (Class E), which remain open.
+`NO AUTHORIZATION → NO EXECUTION` — Every improvement must earn authorization. Every execution must leave evidence. Every generation must be verifiable.
 
-## SECOND-ORDER COMPOUNDING INTELLIGENCE: THE EVIDENCE, WINS AND LOSSES
+---
 
-CAIN-42 is an AGI research and development platform by **FIRME AI Corporation**. Since 31 December 2026 we build it as a **governed autonomous learning, research, and engineering system**; [what is shown so far, and what is missing](https://github.com/cainstudio/cain-42-public-evidence/blob/main/IDENTITY.md). RSI-X is its research engine for recursive self-improvement (RSI). We test whether an AI system can get better, get better **at getting better**, and pass that on to the next generation, under recorded rules.
+## Strongest Verified Evidence & Latest Negative Findings
 
-> **CAIN's search changed its own improvement process, and the new process made better improvements on new problems: +0.067 on a scale from 0 to 1, better in 39 of 40 test campaigns, and again in a repeat (+0.077, 20 of 20).** Nearly all of the gain is in one of three wordings of the tasks; on the wording it had never seen, the gain is zero. [E172, raw data](https://github.com/cainstudio/cain-42-e150-174-evidence/tree/HEAD/bundles/e172-self-improved-process-2026-11-24)
->
-> **In a separate test, six generations in a row each beat their parent, in all three chains.** [E181, raw data](https://github.com/cainstudio/cain-42-study-e181-compounding-chains)
+Positive and negative results are kept side by side. Separate benchmark families are never merged into a single score.
 
-**What is still open:** both at once. No experiment has yet shown a chain in which every generation improves the improving. Both results come from small worlds we built ourselves, and nobody outside has repeated them.
+| Research Area | Date | Measured Outcome | Maturity | Key Limitation / Caveat | Record |
+| --- | --- | --- | --- | --- | --- |
+| **First-Order Solver & Stored-Knowledge Learning Gain** | `2026-12-31` | Stored knowledge beat zero-knowledge in 60/60 lineages (+0.0435 on [0,1]); code synthesis solved 21.6/34 with own library vs 15.2/34 without; earlier human-design comparison reached 97.9% vs 82.9%. | `LOCALLY_REPRODUCED` | First-order learning only on internal synthetic worlds. Unrelated carried libraries caused harm (-30/100 tasks in carried-library-2026-12-30). Not reproduced by unaffiliated researchers. | [Evidence](https://github.com/cainstudio/cain-42-public-evidence/tree/main/improver-of-improvers-planned-2026-12-31) · [Portal](https://cainstudio.online/#sb-1-algo-improvement) |
+| **E172 One-Step Self-Improved Process (Narrow Scope)** | `2026-11-24 (re-audited 2026-12-29)` | +0.067 on [0,1] scale (better in 39/40 campaigns); repeat +0.077 (20/20 campaigns). | `DOCUMENTED` | Nearly all gain came from 1 of 3 task wordings; 0 gain on unseen wording. One step only — NOT sustained second-order RSI. Superseded as a general claim by later negative multi-generation tests (60-lineage test & VIVI v2). Engine source private. | [Evidence](https://github.com/cainstudio/cain-42-e150-174-evidence/tree/HEAD/bundles/e172-self-improved-process-2026-11-24) · [Portal](https://cainstudio.online/#sb-2-bounded-second-order) |
+| **VIVI v2 Unseen-Family Regression & 60-Lineage Null Improver Gain** | `2027-01-02` | NEGATIVE. VIVI v2 advanced parent improver I0 → I1, stalled at I2, and regressed against strong baselines on both unseen families. In the 60-lineage planned test, evolved improver vs fixed reuse was +0.0002 (no advantage). | `DOCUMENTED` | VIVI v2 is a local research artifact without a standalone public repository. Disclosed in full to prevent historical E172 results from overriding newer negative findings. | [Evidence](https://github.com/cainstudio/cain-42-public-evidence/tree/main/improver-of-improvers-planned-2026-12-31) · [Portal](https://cainstudio.online/#sb-3-negative-second-order) |
+| **GVO-002 Matched-Budget Exploratory Optimization & Job-Shop Study** | `2027-01-02` | Archive-guided search reduced mean normalized regret to 0.103 vs 0.327 for Frozen baseline (improvement +0.224). Job-shop study showed supported gains for Simulated Annealing and Tabu Search over frozen SPT under tested conditions. | `LOCALLY_REPRODUCED` | Synthetic benchmarks against a simple frozen baseline; exploratory, not a general optimizer winner or customer ROI. CAIN arm NOT RUN. Does NOT establish second-order RSI. Public preview grants NO open-source license. | [Evidence](https://github.com/cainstudio/firme-gvo/tree/gvo/002-platform-publication) · [Portal](https://cainstudio.online/#sb-4-gvo-optimization) |
+| **FALSEWORK v2 Research Evaluation & Open-Core Detector Separation** | `2027-01-02` | FALSEWORK v2: 14/14 static-detectable attacks blocked, 14/16 overall adversarial cases detected, 0/12 benign false positives, 2 disclosed runtime blind spots. Separate live eval: 9/13 fake caught, 0/13 honest flagged. | `DOCUMENTED` | Does NOT guarantee zero reward hacking. Two runtime blind spots remain unresolved by static AST analysis. FALSEWORK v2 research metrics must not be conflated with the open-core v0.1 CLI. | [Evidence](https://github.com/cainstudio/cain42-falsework) · [Portal](https://cainstudio.online/#sb-5-falsework) |
+| **Scan 24 Public-Evidence Audit & Directive 004/005 Level 3 Witness** | `2027-01-01` | Scan 24: PASS 7/7 with zero active defects and zero drift on narrowed public-evidence scope (5 non-blocking INFO notes S24-01..S24-05). Directive 004/005: Level 3 witness-observed completion; offline verification refused Level 4. | `CI_VERIFIED` | Owner-commissioned audit — NOT security certification, NOT release certification, NOT scientific replication. Private engines, RSI-X, prompt firewall, MCPGate, ClawX, and CAIN-EVOL were outside Scan 24 lock. D004/D005 shared one administrator; Level 4 and compromised-executor risks remain unresolved. | [Evidence](https://github.com/cainstudio/cain-42-public-evidence#external-audit-scan-24-1-january-2027) · [Portal](https://cainstudio.online/#sb-6-governance-audit) |
+| **Class E Independent Scientific Replication: 0 Completed (1 Class D Engine Rerun)** | `2026-12-15 (status confirmed 2027-01-02)` | Class E independent scientific replication remains OPEN (0 completed). Darla Brown's Class D rerun confirmed KSR-81R outputs — and KSR-81R itself (after Dec 15 correction) shows NO second-order gain at equal compute. | `INDEPENDENTLY_REPRODUCED` | Darla Brown's independence is self-declared and raw run output is not public. Amanda's review was paid. Neither establishes Class E scientific replication of RSI. | [Evidence](https://github.com/cainstudio/cain-42-external-review-ledger) · [Portal](https://cainstudio.online/#sb-7-independent-reproduction) |
 
-**Status:** **AUDIT: [SCAN 24 REPORTS PASS, 7 OF 7](https://github.com/cainstudio/cain-42-public-evidence#external-audit-scan-24-1-january-2027)** (1 January 2027, narrowed public-evidence scope, owner-commissioned). Second-order improvement: ONE STEP SUPPORTED, NOT ESTABLISHED IN GENERAL. Second-order compounding: NOT ESTABLISHED. RSI: EXPERIMENTAL. AGI: NOT ESTABLISHED. LEVEL E: NOT ESTABLISHED. EXTERNAL REPRODUCTION: CLASS D ON RECORD (KSR-81R, signed by Darla Brown, 15 December 2026, 14 of 14 primary results; independence self-declared). CLASS E: OPEN.
+---
 
-**[Second-order evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SECOND_ORDER.md) · [E172 and E179 rechecked](https://github.com/cainstudio/cain-42-public-evidence/blob/main/second-order-audit-2026-12-29/README.md) · [Third order](#third-order-compounding-intelligence-the-next-frontier) · [Five governed generations](#five-generation-governed-rsi-x) · [Governance](#governance-and-audit) · [Check it](#check-it-or-prove-us-wrong) · [For scientists](SCIENTISTS.md) · [For investors](INVESTORS.md)**
+## Core Research Programs (CAIN-EVO · VIVI · GVO · RSI-X)
 
-**New on 29 December 2026: [every result on one scoreboard](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SCOREBOARD_BY_DIMENSION.md)**, sorted by question, wins and losses, no total score.
-- **The governed loop now runs with a real task:** in a trial, two generations were proposed, permitted, run, checked and only then adopted. This shows that the parts work together, not self-improvement; a program gave the permissions. [Check the results](https://github.com/cainstudio/cain-42-public-evidence/blob/main/governed-loop-trials-2026-12-29/README.md)
-- **Against strong rivals we mostly lose** (exploratory, internal): a textbook method solves about 87 of 100 of our circuit problems, our best method 54; five generations showed no advantage over one long run. [All numbers](https://github.com/cainstudio/cain-42-public-evidence/blob/main/strong-rivals-2026-12-29/README.md)
-- **What stands behind our five-generation claims:** an internal audit by another AI session of the same owner. Our main system has never improved five times in a row; its best line has 3 of 5 steps. [Read the audit](https://github.com/cainstudio/cain-42-public-evidence/blob/main/foundation-audit-2026-12-29/README.md)
+### CAIN-EVO — `NON-EXECUTING PROTOTYPE (D8-PRE-R1)`
+- **Overview:** Typed declarative composition, authenticated synthetic quality-diversity selection, versioned improver comparisons, transactional experiment lifecycle, and evidence-linked failure/transfer analysis. Candidate code execution is explicitly disabled and blocked pending D6 and D7-R1.
+- **Latest verified experiment:** D8-PRE-R1 offline verification (2027-01-01): 33/33 acceptance rows, 22 inherited + R1 unit tests, deterministic 100-candidate synthetic replay, 4 synthetic scale profiles.
+- **Negative findings / blockers:** Zero candidate code executed; synthetic archive receipts are NOT empirical solver or improver evidence.; D6 trusted host isolation, D7-R1 file-level rights/provenance audit, D4/D5 execution controls, and D8 scientific evaluation all remain BLOCKED.
+- **Website section:** [https://cainstudio.online/#program-cain-evo](https://cainstudio.online/#program-cain-evo)
+- **Verified repositories:** [cain-42-evol-architecture-evidence](https://github.com/cainstudio/cain-42-evol-architecture-evidence)
 
-## Four different things
+### VIVI — `NEGATIVE SCIENTIFIC RESULT (VIVI v2)`
+- **Overview:** Experimental improver-evolution program testing structured ImproverArchitecture, persistent FailureMemory, and ParetoMAPArchive across matched-budget scheduling families (including WT-PMS), adversarial vectors, and Ed25519-signed evidence.
+- **Latest verified experiment:** VIVI v2 research report (2027-01-02): 7 experimental arms, 2 unseen scheduling families (including WT-PMS) at matched budget, 14 adversarial vectors, Ed25519-signed evidence. Separately, GVO-002 includes a trusted built-in gvo.vivi exploratory harness (720 runs, CAIN arm NOT RUN).
+- **Negative findings / blockers:** Scientific outcome was NEGATIVE for the evolved improver on both unseen families.; Improver evolution stalled at I2 and regressed against strong baselines on unseen holdout families.; Consistent with Dec 31 60-lineage planned test where evolved improvers did not beat fixed reuse (+0.0002).
+- **Website section:** [https://cainstudio.online/#program-vivi](https://cainstudio.online/#program-vivi)
+- **Verified repositories:** `Local research artifact (no standalone public repo)` · [firme-gvo (gvo.vivi exploratory harness)](https://github.com/cainstudio/firme-gvo/tree/gvo/002-platform-publication)
 
-| | Question | Today |
-|---|---|---|
-| **1** | Does the system get better? | **Supported** on our own tasks: [477 of 3,024 scored generations](https://github.com/cainstudio/cain-42-public-evidence/blob/main/generation-history-2026-12-28/README.md) improved on tasks kept aside |
-| **2** | Does it get better **at getting better**? (second order) | **Partial:** one step in E172; other tests found nothing or were too close to call |
-| **3** | Do children inherit gains and add to them? (compounding) | **Partial:** up to six steps in small built worlds; our main engine levels off after the first gain |
-| **4** | Do better improvers make still better improvers? (second-order compounding) | **Not established** |
+### GVO (Governed Verifiable Optimization) — `OFFLINE EXPERIMENTAL PREVIEW (NON-OSS)`
+- **Overview:** Toolkit for comparing optimizers against frozen baselines under matched budgets with transactional single-use authorization, independent constraint verification, and Ed25519-signed replayable evidence packs. Commercial sprint playbook is strictly separated from scientific RSI claims.
+- **Latest verified experiment:** GVO-002 exploratory study (2027-01-02, commit 805d6133): 720 runs, 23,040 matched objective calls across 20 scheduling + 20 knapsack instances × 3 seeds × 6 arms. Separate deterministic job-shop study tested Simulated Annealing & Tabu Search vs frozen SPT baseline.
+- **Negative findings / blockers:** CAIN-derived optimization arm was NOT AUTHORIZED / NOT RUN.; Hill climbing achieved 0.000 improvement on knapsack; random search regressed on 30% of instances.; Zero committed customers, zero measured real-world customer ROI, and remote GitHub Actions CI is not yet CI_VERIFIED.
+- **Website section:** [https://cainstudio.online/#program-gvo](https://cainstudio.online/#program-gvo)
+- **Verified repositories:** [firme-gvo](https://github.com/cainstudio/firme-gvo/tree/gvo/002-platform-publication)
 
-A higher line never passes because a lower one does.
+### RSI-X — `EXPERIMENTAL (PRIVATE ENGINE · PUBLIC EVIDENCE)`
+- **Overview:** CAIN-42's closed-loop research engine for testing generational solver improvement, improver modification, and inheritance under recorded rules. Note: no public 'cain-42-rsi-x' repository exists; the engine source is private and cain-42-public-evidence is the canonical public evidence repository.
+- **Latest verified experiment:** D016–D021 synthesis series & D230–D233 verified architecture studies (2027-01-01) + 60-lineage 6-generation planned improver test (2026-12-31).
+- **Negative findings / blockers:** D016–D021: all advancement gates failed on fresh held-out evaluations (e.g., D016 0/48 across 5 audit arms; D019 hybrid 2/16 vs controls 4/16; D020 p=0.0547 with arithmetic regression; D021 p=0.25).; Generation history (Dec 28): probability of further improvement decayed from 48% to 5% across generations.; KSR-81R correction (Dec 15): no second-order gain at equal compute.
+- **Website section:** [https://cainstudio.online/#program-rsi-x](https://cainstudio.online/#program-rsi-x)
+- **Verified repositories:** [cain-42-public-evidence](https://github.com/cainstudio/cain-42-public-evidence) · [cain42-rsi](https://github.com/cainstudio/cain42-rsi) · [cain42-rsi-claims](https://github.com/cainstudio/cain42-rsi-claims)
 
-## Second order: does CAIN get better at improving?
+---
 
-| Test | What was changed | Result | Reading |
-|---|---|---|---|
-| **[E172](https://github.com/cainstudio/cain-42-e150-174-evidence/tree/HEAD/bundles/e172-self-improved-process-2026-11-24)** | its whole improvement process, by its own search | **+0.067** [+0.059, +0.076]; repeat **+0.077** [+0.066, +0.088] | **supported, one step** |
-| [KSR-108](https://github.com/cainstudio/cain42-rsi-papers/blob/HEAD/papers/ksr108-g2g3-regime.md) | how strongly it learns from a failure | +0.071 [+0.047, +0.095] | supported for one setting; no compounding |
-| [SOP-3](https://github.com/cainstudio/cain42-rsi-papers#readme) | order of the search steps | +0.237 where tasks share a structure, +0.002 where not | supported only with shared structure; part of the rule was made by people |
-| [Learned search](https://github.com/cainstudio/cain-42-public-evidence/blob/main/README.md#results) | how the engine searches | +0.0186 [+0.0139, +0.0233] | better at equal computing; worse than the original with twice the computing |
-| [Archive study](https://github.com/cainstudio/cain-42-public-evidence/blob/main/archive-study-2026-12-28/README.md) | ten search settings | +0.36 points [+0.12, +0.60] | better than the start, but random settings did as well; the auditor's re-run with new seeds gave +0.22, not significant |
-| [B6](https://github.com/cainstudio/cain-42-public-evidence/blob/main/rule-search-2026-12-18/README.md) | how candidates are made | found a removed rule again in 8 of 8 runs | narrow; people wrote the rule; computing not equal |
-| [KSR-81R, corrected](https://github.com/cainstudio/CAIN-42-Superorganism#readme) | recursive against fixed improver | +0.043 [+0.021, +0.066] | positive, but below the bar of 0.05 set beforehand |
-| [Twelve lines](https://github.com/cainstudio/cain-42-public-evidence/blob/main/improver-lines-2026-12-28/README.md) | the search, over three generations | +0.147 points [+0.015, +0.280], corrected p = 0.127 | **not shown** |
-| [Engine, 16 lines](https://github.com/cainstudio/cain-42-public-evidence/blob/main/README.md#results) | recursive against fixed improver | +0.0018 [-0.0008, +0.0044] | **not shown** |
-| [E170](https://github.com/cainstudio/cain-42-e150-174-evidence/tree/HEAD/bundles/e170-second-order-rsi-2026-11-24) | as E172, from a stronger start | nothing better found | **no gain** |
-| [B7](https://github.com/cainstudio/cain-42-public-evidence/blob/main/rule-search-2026-12-18/README.md) | the pre-test of B6 | nothing better found | **no gain** |
-| [E159](https://github.com/cainstudio/cain-42-e150-174-evidence/tree/HEAD/bundles/e159-meta-rsi-superorganism-2026-11-23) | its research settings | exactly 0 | **no gain** |
-| [E168](https://github.com/cainstudio/cain-42-e150-174-evidence/tree/HEAD/bundles/e168-generalization-firewall-2026-11-24) | its way of proposing changes | failed the check before the exam | **not testable** |
-| [E163](https://github.com/cainstudio/cain-42-e150-174-evidence/tree/HEAD/bundles/e163-recursive-generalization-2026-11-24) | its way of proposing changes | -0.011 against the version before | **got worse** |
-| [Policy search](https://github.com/cainstudio/cain-42-public-evidence/blob/main/search-policy-studies-2026-12-29/README.md) | search settings chosen by score | 120 of 120 random settings beat the start | **lost** |
+## Complete Research Program Directory (17 Programs)
 
-**Read E172 with its limits.** The gain sits almost entirely in one of three wordings of the test reports. On the wording its search had never seen, the gain is exactly 0. The start was weak, and people had already found a better process before. CAIN chose from a menu made by people and AI assistants; it wrote no new process.
+| Program | Category | Current Status | Website Section | Primary Documentation |
+| --- | --- | --- | --- | --- |
+| **CAIN-EVO** | Evolution Architecture | `NON-EXECUTING PROTOTYPE (D8-PRE-R1)` | [Project Page](https://cainstudio.online/#program-cain-evo) | [Docs / Evidence](https://github.com/cainstudio/cain-42-evol-architecture-evidence/blob/d8pre-r1/autonomous-evolution-hardening/r1/FINAL_REPORT.md) |
+| **VIVI** | Improver Evolution Research | `NEGATIVE SCIENTIFIC RESULT (VIVI v2)` | [Project Page](https://cainstudio.online/#program-vivi) | [Docs / Evidence](https://github.com/cainstudio/firme-gvo/blob/gvo/002-platform-publication/reports/GVO-002_RESULTS.md) |
+| **GVO (Governed Verifiable Optimization)** | Optimization Platform | `OFFLINE EXPERIMENTAL PREVIEW (NON-OSS)` | [Project Page](https://cainstudio.online/#program-gvo) | [Docs / Evidence](https://github.com/cainstudio/firme-gvo/blob/gvo/002-platform-publication/reports/GVO-002_FINAL.md) |
+| **RSI-X** | Core RSI Engine | `EXPERIMENTAL (PRIVATE ENGINE · PUBLIC EVIDENCE)` | [Project Page](https://cainstudio.online/#program-rsi-x) | [Docs / Evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/IDENTITY.md) |
+| **CAIN-42 Generational Research** | Generational Dynamics | `PARTIAL (FIRST-ORDER LIBRARY REUSE ONLY)` | [Project Page](https://cainstudio.online/#program-generational-research) | [Docs / Evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/generation-history-2026-12-28/README.md) |
+| **Algorithm Invention** | Program Synthesis | `PARTIAL (BOUNDED SYNTHETIC SYNTHESIS)` | [Project Page](https://cainstudio.online/#program-algorithm-invention) | [Docs / Evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/evidence/2027-01-01-research-and-engineering.md) |
+| **Meta-Evolution** | Higher-Order RSI | `NOT ESTABLISHED IN GENERAL` | [Project Page](https://cainstudio.online/#program-meta-evolution) | [Docs / Evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/THIRD_ORDER.md) |
+| **Compounding and Inheritance** | Cumulative Progress | `BOUNDED FIRST-ORDER ONLY · 2ND-ORDER NOT ESTABLISHED` | [Project Page](https://cainstudio.online/#program-compounding-and-inheritance) | [Docs / Evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/COMPOUNDING.md) |
+| **Cross-Family Transfer** | Generalization | `MIXED / NEGATIVE ON UNLIKE FAMILIES` | [Project Page](https://cainstudio.online/#program-cross-family-transfer) | [Docs / Evidence](https://github.com/cainstudio/cain-42-public-evidence/tree/main/transfer-and-causes-2026-12-31) |
+| **Superorganism Research** | Collective Intelligence | `RESEARCH GOAL ONLY · CAPABILITY NOT ESTABLISHED` | [Project Page](https://cainstudio.online/#program-superorganism-research) | [Docs / Evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SUPERORGANISM_STATUS.md) |
+| **FALSEWORK** | Test Integrity & Anti-Reward-Hacking | `OPEN CORE v0.1 + V2 RESEARCH REPORT` | [Project Page](https://cainstudio.online/#program-falsework) | [Docs / Evidence](https://github.com/cainstudio/cain42-falsework#readme) |
+| **MCPGate** | Execution Governance | `EXPERIMENTAL · LEVEL 3 WITNESS FIXTURE` | [Project Page](https://cainstudio.online/#program-mcpgate) | [Docs / Evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/evidence/2027-01-01-research-and-engineering.md) |
+| **ClawX** | Evidence Registry & Provenance | `TESTED PROTOTYPE (LOCAL REGISTRY)` | [Project Page](https://cainstudio.online/#program-clawx) | [Docs / Evidence](https://github.com/cainstudio/clawx#readme) |
+| **PROOFLOOP** | Fix Verification | `OPEN CORE CLI` | [Project Page](https://cainstudio.online/#program-proofloop) | [Docs / Evidence](https://github.com/cainstudio/cain42-proofloop#readme) |
+| **Governed Memory & AETHER-33** | Agent Memory | `OPEN CORE + EXPERIMENTAL SERVICE` | [Project Page](https://cainstudio.online/#program-governed-memory) | [Docs / Evidence](https://github.com/cainstudio/cain42-governed-memory#readme) |
+| **Evidence Verification & Audit Infrastructure** | Verification & Provenance | `CANONICAL · SCAN 24 PASS 7/7 (PUBLIC SCOPE)` | [Project Page](https://cainstudio.online/#program-evidence-verification) | [Docs / Evidence](https://github.com/cainstudio/cain-42-public-evidence#external-audit-scan-24-1-january-2027) |
+| **Level E & Class E Scientific Replication** | Independent Replication | `OPEN · 0 CLASS E REPLICATIONS COMPLETED` | [Project Page](https://cainstudio.online/#program-level-e-replication) | [Docs / Evidence](https://github.com/cainstudio/cain42-class-e-replication-release) |
 
-Differences are on the scale of each test and cannot be compared with each other. Brackets are 95% intervals. Several older series (KSR, LEV, SIA, RSI-SO, RSI-HO) are not fully reviewed yet, so this list is not complete. If you miss a test, [tell us](https://github.com/cainstudio/cain-42-public-evidence/issues).
+### Complete Public GitHub Directory (803 Public Repositories)
 
-## Compounding: do gains build up over generations?
+Every accessible public repository under [`github.com/cainstudio`](https://github.com/cainstudio) has a dedicated searchable entry in the [CAIN-42 Frontier Repository Directory](https://cainstudio.online/#directory) (private repositories are strictly excluded; public visibility does not grant open-source license rights):
 
-| Test | Result | Reading |
-|---|---|---|
-| **[E181](https://github.com/cainstudio/cain-42-study-e181-compounding-chains)** | **six generations in a row beat their parent**, in 3 of 3 chains; together +0.275, +0.257 and +0.274 | **met its rule of three, fixed before the run**; it adds much the same ready-made changes as E179, one at a time |
-| [E179](https://github.com/cainstudio/cain-42-e175-199-evidence/tree/HEAD/bundles/e179-compounding-generations-2026-11-24) | two generations in a row, in 4 of 4 chains: +0.081, then +0.180 on average. [Run again on 29 December](https://github.com/cainstudio/cain-42-public-evidence/blob/main/second-order-audit-2026-12-29/README.md#run-again-29-december-2026): all 4,608 rows identical | its own rule asked for three: **compounding not established**. One generation alone did worse in 6 of 6 new lines, but with half the computing |
-| [45 simulated worlds](https://github.com/cainstudio/cain-42-public-evidence/blob/main/compounding-45-worlds-2026-12-29/README.md) | knowledge passed on every round beat one hand-over with equal counted steps: +3.2 points of 100 (99% interval 0.7 to 5.6). **With 35% more computing for the rival the difference is 0.0** (-2.5 to +2.5) | **partial:** the exam win is not separated from processor time; in learning, 9.2 more points of 100 remain (6.9 to 11.5) |
-| [Two abilities together](https://github.com/cainstudio/cain-42-public-evidence/blob/main/two-abilities-2026-12-29/README.md) | gained +10.8 points of 100 more than the sum of both alone (7.5 to 14.1), in 45 simulated worlds | **shown in one kind of simulated world**; a textbook method solves far more of these problems (86.4 of 100 against 54.2); expected, because one ability needs the other; first order |
-| [E187](https://github.com/cainstudio/cain-42-study-e187-strengthened-learner) | five steps in a row in both runs: about 3% to 25 and 27% of tasks solved; fixed search with the same total computing: 6 to 7% | supported; partly expected from how the tasks were built; its new learning methods failed |
-| [E186](https://github.com/cainstudio/cain-42-e175-199-evidence/tree/HEAD/bundles/e186-compounding-conditions-2026-11-24) | four steps in a row; the gain disappears when tasks share nothing | expected from how the tasks were built |
-| [E184](https://github.com/cainstudio/cain-42-e175-199-evidence/tree/HEAD/bundles/e184-rsi-compounding-2026-11-24), [audited in E185](https://github.com/cainstudio/cain-42-study-e185-audit-of-e184) | two steps in a row; our stricter recount: 6, 14, 28, 33, 34 of 65 tasks solved | holds, but smaller than first published; 62 of 144 exam tasks behaved like practice tasks |
-| [E202](https://github.com/cainstudio/cain-42-e200-249-evidence/tree/HEAD/bundles/e202-equal-search-2026-11-24) | two steps in a row at equal search | supported, but see E203 |
-| [E203](https://github.com/cainstudio/cain-42-e200-249-evidence/tree/HEAD/bundles/e203-new-families-2026-11-24) | the same with new kinds of tasks: one step, then flat | **did not hold** |
-| [E201](https://github.com/cainstudio/cain-42-e200-249-evidence/tree/HEAD/bundles/e201-program-disjoint-2026-11-24) | two steps in a row; a deeper fixed search solved more | partial |
-| [E180](https://github.com/cainstudio/cain-42-study-e180-prereg-chain) | one large gain, then flat for five generations | **not supported** |
-| [Generation history](https://github.com/cainstudio/cain-42-public-evidence/blob/main/generation-history-2026-12-28/README.md) | chance of a further improvement falls from 48% to 5% | **evidence against**, in our main engine |
-| [Five planned tests](https://github.com/cainstudio/cain-42-public-evidence/blob/main/five-tests-no-compounding-2026-12-29/README.md) | all four gates failed | **evidence against** |
+| Category | Public Repositories |
+| --- | ---: |
+| Core CAIN-42 | 127 |
+| RSI and evolution | 134 |
+| CAIN-EVO | 1 |
+| VIVI and improver research | 1 |
+| GVO and optimization | 2 |
+| Benchmarks and studies | 181 |
+| Generational research | 27 |
+| Governance and security | 50 |
+| MCPGate | 1 |
+| ClawX | 1 |
+| PROOFLOOP | 2 |
+| FALSEWORK | 3 |
+| Evidence and verification | 35 |
+| Governed memory | 23 |
+| Developer tools | 26 |
+| Open-core products | 157 |
+| Research datasets | 10 |
+| Scientific replication | 15 |
+| Historical and archived research | 7 |
 
-**The strongest chain, generation by generation (E181).** Gain of each child over its parent, on 16 new campaigns each time:
+---
 
-| Generation | 1 | 2 | 3 | 4 | 5 | 6 |
-|---|---|---|---|---|---|---|
-| Main chain | +0.174 | +0.030 | +0.046 | +0.005 | +0.007 | +0.012 |
-| Repeat 1 | +0.166 | +0.016 | +0.053 | +0.006 | +0.007 | +0.010 |
-| Repeat 2 | +0.064 | +0.118 | +0.070 | +0.006 | +0.005 | +0.012 |
+## Governance & Trust Architecture
 
-About 91% of the gain comes in the first three generations. The chain ends when the six ready-made changes are used up. The way of improving stayed the same throughout, so this is compounding of gains and **not** second-order compounding. The chains share programs and team: they are repeats, not independent replications.
+Target architecture: `Agent proposes → CAIN decides → MCPGate enforces → worker executes → independent verifier checks → ClawX preserves`.
 
-## THIRD-ORDER COMPOUNDING INTELLIGENCE: the next frontier
+| Stage | Component | Current Verified State | Disclosed Limit |
+| --- | --- | --- | --- |
+| 01 · Agent Proposes | `CAIN-42 / RSI-X / Optimizer` | `IMPLEMENTED (LOCAL)` | Candidate code execution in CAIN-EVO remains blocked; GVO accepts trusted built-ins only. |
+| 02 · CAIN Decides | `CAIN Governance Core / Quorum Audit` | `IN DEVELOPMENT (LOCAL BRANCHES)` | In recorded RSI-X loops, software signed approvals automatically; Quorum Audit names are self-asserted. |
+| 03 · MCPGate Enforces | `MCPGate / Default-Deny Runner` | `LEVEL 3 FIXTURE (UNCONNECTED TO RSI-X)` | Directive 004/005 used one shared administrator; compromised-executor & out-of-band risks unresolved. |
+| 04 · Worker Executes | `Isolated Sandbox / Governed Runner` | `BLOCKED FOR UNTRUSTED CODE (D6)` | D6 trusted-host isolation and D2-A7/D3-A13 namespace/holdout separation remain BLOCKED. |
+| 05 · Independent Verifier Checks | `PROOFLOOP / FALSEWORK / Offline Verifier` | `LOCAL VERIFIERS (NOT INDEPENDENT)` | FALSEWORK has 2 disclosed runtime blind spots; no independent external checkpoint custody yet. |
+| 06 · ClawX Preserves | `ClawX Content-Addressed Registry` | `TESTED LOCAL PROTOTYPE (UNCONNECTED)` | Local SQLite prototype only; hash-chain integrity does not prove claim truthfulness. |
 
-| Order | What gets better | Today | Evidence |
-|---|---|---|---|
-| **First** | the system | supported on our own tasks | [generation history](https://github.com/cainstudio/cain-42-public-evidence/blob/main/generation-history-2026-12-28/README.md) |
-| **Second** | how the system improves itself | one step supported, not established in general | [E172](https://github.com/cainstudio/cain-42-e150-174-evidence/tree/HEAD/bundles/e172-self-improved-process-2026-11-24) |
-| Second, compounding | better improvers make better improvers | not established | [second-order evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SECOND_ORDER.md) |
-| **Third** | how the system improves its way of improving | **not established.** One small test, L3: 2 of 8 runs against 0 of 8, with 3.9 times the computing; this could be luck | [L3](https://github.com/cainstudio/cain-42-public-evidence/blob/main/rule-search-2026-12-18/README.md) |
-| Third, over three generations | the same, passed on and improved again | **not tested**: the test was stopped, and small trials showed no sign of it | [status](https://github.com/cainstudio/cain-42-public-evidence/blob/main/THIRD_ORDER.md) |
-| Repeated by others | | **0** | [try it](#check-it-or-prove-us-wrong) |
+> **Audit Notice:** Scan 24 (January 1, 2027) was an owner-commissioned audit reporting PASS 7/7 on a narrowed 15-repository public-evidence scope (386/386 open-core tests, 37/37 isolation tests, 79 evidence packs verified). It is **not** security certification, release certification, evaluation of private engines, or Class E independent scientific replication.
 
-**Third order is not the same as third generation.** E181 reached six generations of first-order gains. That says nothing about the third order.
+---
 
-## FIVE-GENERATION GOVERNED RSI-X
+## Open Research Questions
 
-**The question:** can CAIN-42 go through five generations in a row, each built on the one before, each approved before it runs, and each better than its parent?
+1. **Can the system improve its own improver?** — `NOT ESTABLISHED IN GENERAL`. E172 showed a narrow one-step gain (+0.067 on 1 of 3 wordings), but both the 60-lineage planned test (+0.0002) and VIVI v2 (stalled at I2) failed to show reliable improver improvement.
+2. **Can an evolved improver generalize to unseen problem families?** — `NEGATIVE TO DATE`. E172 scored 0 on its unseen wording; VIVI v2 regressed against strong baselines on both unseen scheduling families (including WT-PMS).
+3. **Can algorithm invention escape a fixed human-designed strategy catalog?** — `UNRESOLVED`. D231 P3, D233, and D016–D021 operate inside finite human-authored typed grammars; open-ended strategy discovery has not been demonstrated.
+4. **Can knowledge compound without hidden compute advantages?** — `NOT ESTABLISHED`. In compounding-45-worlds, the +3.2/100 multi-round advantage dropped to 0.0 [-2.5, +2.5] when the rival received 35% more compute; in the 60-lineage test, 4× compute at gen 1 matched all later generations.
+5. **Can generations inherit useful improvements without accumulating regressions?** — `PARTIAL / DECAYING`. Generation history across 3,584 generations shows improvement probability decaying from 48% to 5%; D230 G5 was rejected for regression.
+6. **Can the system transfer improvements to genuinely different domains?** — `NEGATIVE ON UNLIKE DOMAINS`. Carrying a library to an unrelated world caused -30/100 harm; D230 selective filtering still saw 29.2% negative transfer across 12 domains.
+7. **Can the governance layer enforce authorization across independent hosts?** — `BLOCKED AT LEVEL 3`. Directive 004/005 shared one administrator; Level 4 independent administrative trust, external checkpoint custody, D6 host isolation, and out-of-band execution controls remain open.
+8. **Can unaffiliated researchers reproduce a complete RSI result?** — `0 CLASS E COMPLETED`. Darla Brown's Class D frozen-engine rerun confirmed KSR-81R (which shows no second-order gain at equal compute). Zero unaffiliated Class E scientific replications exist.
 
-**So far: one recorded run, five governed steps, three improvements, two refusals** (25 December 2026, synthetic tasks, 1 is the best possible score).
+---
 
-| Generation | Executed | Governed | Checked afterwards | Better than its parent? | Score |
-|---|---|---|---|---|---|
-| Start | | | | | 0.692 |
-| **G1** | yes | approval signed by a program | yes, recalculated by us | **yes**, adopted | 0.871 |
-| **G2** | yes | approval signed by a program | yes, recalculated by us | **yes**, adopted | 0.890 |
-| **G3** | yes | approval signed by a program | yes, recalculated by us | **yes**, adopted | 0.915 |
-| **G4** | yes | approval signed by a program | partly: exam rows were not kept | **no**, refused | stays 0.915 |
-| **G5** | yes | approval signed by a program | partly: exam rows were not kept | **no**, refused | stays 0.915 |
+## Scientific Replication & Offline Verification
 
-[What the raw records show](https://github.com/cainstudio/cain-42-public-evidence/blob/main/THIRD_ORDER.md#what-the-five-governed-generations-show) · [auditor's certificate, QUALIFIED](https://github.com/cainstudio/cain-42-public-evidence/blob/main/audit-scan-13/ATTESTATION_R1_GOVERNED_LOOP_PR11.txt) · [step by step](SCIENTISTS.md#one-closed-loop-step-by-step)
+- **Class E independent scientific replication:** **0 completed** (open call).
+- **Class D signed external frozen-engine rerun:** **1 on record** — Darla Brown independently ran frozen KSR-81R (`14/14` primary results, [Zenodo `10.5281/zenodo.25246277`](https://zenodo.org/records/25246277), self-declared independence, raw output not public; post-correction KSR-81R shows no second-order gain at equal compute).
+- **Paid offline check:** Amanda (`1amanda-ctrl`, 165 checks across 100 public repos, [external review ledger](https://github.com/cainstudio/cain-42-external-review-ledger)).
 
-| Question | Status |
-|---|---|
-| Does the loop run five times under approval rules? | **TESTED**, one recorded run; the auditor repeated it 40 times with new random numbers and all 40 improved overall |
-| Do the gains compound over all five generations? | **NOT ESTABLISHED:** most of the gain is in G1, and G4 and G5 brought nothing |
-| Did the way of improving get better (second or third order)? | **NOT ESTABLISHED** |
-| Did a person approve each step? | **No.** A program signed every approval, on the same computer |
-| Are there signed receipts for each step? | **Partly:** approvals are signed and the ledger is chained; execution receipts are not signed |
-| Were CAIN, MCPGate and ClawX part of it? | **No** |
-| Repeated by independent people? | **0** |
-
-**Governed is not the same as better.** Approval rules decide what may run. They do not make a result true. In the same way, a cryptographic seal shows that a record was not changed; it does not show that the science is right.
-
-**Another engine stopped early too.** One fresh internal run of RSI-X on 29 December: G1 +0.071 and G2 +0.078, then nothing in G3, G4 and G5. Its changed search policy was not better than the first one at equal computing (-0.0016, range -0.0388 to +0.0370). [L1 to L6 of RSI-X: what exists, what ran, what was shown](https://github.com/cainstudio/cain-42-public-evidence/blob/main/rsix-levels-2026-12-29/README.md)
-
-**The planned five-generation test (Directive 78) was stopped before it began: verdict E, not enough evidence.** In six small trial chains the system got better one to three times, never five times in a row. On average, one plain search with far less computing did better, so this design could not have shown compounding. [All trial results](https://github.com/cainstudio/cain-42-public-evidence/blob/main/five-generation-trials-2026-12-29/README.md)
-
-## Governance and audit
-
-**The design:** AGENT PROPOSES → CAIN DECIDES → MCPGATE ENFORCES → AUTHORIZED WORKER EXECUTES → INDEPENDENT VERIFIER CHECKS → CLAWX PRESERVES EVIDENCE.
-
-**Today:** approver and checker are not independent people, MCPGate and ClawX are not connected to the research engine, and [known weaknesses](SCIENTISTS.md#known-weaknesses) are open.
-
-**Audit.** The owner-commissioned [Scan 24 forensic audit report](https://github.com/cainstudio/cain-42-public-evidence#external-audit-scan-24-1-january-2027) records **PASS, 7 of 7**, at 15 locked commits on the narrowed public-evidence scope. It does not certify security or the overall release, establish RSI or AGI, or constitute a Class E independent scientific replication. Private components were not tested. [Scan 23](https://github.com/cainstudio/cain-42-public-evidence#external-ai-audit-scan-23-30-december-2026) remains a separate historical result. Amanda's scoped offline review, Darla Brown's [signed KSR-81R frozen-engine rerun](https://zenodo.org/records/25246277) (Class D, independence self-declared), and the commissioned audit are separate evidence categories. Class E remains open.
-
-## Check it, or prove us wrong
-
-```
-git clone https://github.com/cainstudio/cain-42-public-evidence
+```bash
+# Verify canonical public evidence offline (Python 3 stdlib only)
+git clone https://github.com/cainstudio/cain-42-public-evidence.git
 cd cain-42-public-evidence
-python3 -I check_evidence.py .
-python3 -I second-order-audit-2026-12-29/recalc_e172.py
-python3 -I second-order-audit-2026-12-29/recalc_e179.py
-python3 -I generation-history-2026-12-28/verify_generations.py
+python3 -I check.py
+
+# Verify CAIN-EVOL D8-PRE-R1 non-executing prototype
+git clone https://github.com/cainstudio/cain-42-evol-architecture-evidence.git
+cd cain-42-evol-architecture-evidence
+PYTHONDONTWRITEBYTECODE=1 python3 -B scripts/verify_r1.py
+
+# Verify ClawX local evidence registry prototype
+git clone https://github.com/cainstudio/clawx.git
+cd clawx
+python3 -B -m unittest discover -s tests -v
 ```
 
-It needs only Python and none of our software. It shows that the published numbers follow from the published records. It cannot show that our private engines produced them. E181, E185 and E187 bring their own check programs in their repositories.
+Explore interactive laboratories, live repository feeds, and the complete 803-repository catalog at **[https://cainstudio.online](https://cainstudio.online/)**.
 
-**We invite independent researchers to recalculate, repeat and refute these results.** Most valuable: the idea of E172 with your own code and your own tasks, whatever it shows. [Report what you find](https://github.com/cainstudio/cain-42-public-evidence/discussions/30) or join the open discussions: [second order](https://github.com/cainstudio/cain-42-public-evidence/discussions/27) · [compounding](https://github.com/cainstudio/cain-42-public-evidence/discussions/28) · [third order](https://github.com/cainstudio/cain-42-public-evidence/discussions/29) · [statistics](https://github.com/cainstudio/cain-42-public-evidence/discussions/31) · [governance](https://github.com/cainstudio/cain-42-public-evidence/discussions/32) · [what to test next](https://github.com/cainstudio/cain-42-public-evidence/discussions/33)
+---
 
-**Where everything stands, open audit findings included:** [status](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SUPERORGANISM_STATUS.md) · [every claim with its evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/main/CLAIM_REGISTRY.md) · [map of our 795 public repositories](https://github.com/cainstudio/cain-42-public-evidence/blob/main/FIRME_AI_REPOSITORY_MAP.md) · [earlier work by others](https://github.com/cainstudio/cain-42-public-evidence/blob/main/PRIOR_WORK.md)
+## Security & Verified Contacts
 
-### CAIN STUDIO: #1 IN EVIDENCE FILES FROM RSI REPOSITORIES, OF 267 GITHUB ACCOUNTS COUNTED
+Do not post credentials or unpatched vulnerabilities in public issues. Verified FIRME AI CORPORATION contacts: `security@cainstudio.online` · `legal@cainstudio.online` · `privacy@cainstudio.online` · `firmeai2026@gmail.com`.
 
-**13,307 result files. [Count them yourself.](https://github.com/cainstudio/cain-42-public-evidence/tree/main/github-evidence-count)** Counted on 28 December 2026 in public repositories that match our RSI keywords. Counting whole accounts, we are second (15,213 files) after SalesforceAIResearch (15,510). This is quantity, not strength, and we may have missed accounts: [method and limits](https://github.com/cainstudio/cain-42-public-evidence/tree/main/github-evidence-count#readme).
-
-## Tools you can use today
-
-| Tool | What it does |
-|---|---|
-| [FALSEWORK](https://github.com/cainstudio/cain42-falsework) | finds common kinds of tests that cannot fail |
-| [PROOFLOOP](https://github.com/cainstudio/cain42-proofloop) | records that a test failed before a fix and passed after it |
-| [Flight Recorder](https://github.com/cainstudio/cain42-flight-recorder) | records and compares agent runs |
-| [Quorum Audit](https://github.com/cainstudio/cain42-quorum-audit) | rules for approvals by several parties |
-| [Governed Memory](https://github.com/cainstudio/cain42-governed-memory) | agent memory with write rules and a log |
-
-All products, with their status: [investor page](INVESTORS.md#products).
-
-## More
-[Every experiment and its outcome](https://github.com/cainstudio/cain-42-public-evidence/blob/main/REGISTRY.md) · [Scoreboard](https://github.com/cainstudio/cain-42-public-evidence/blob/main/SCOREBOARD.md) · [Portal](https://cainstudio.github.io/cain-42-agi-rsi-portal/) · [Website](https://cainstudio.online/) · [Hugging Face](https://huggingface.co/spaces/vicentenoriega/CAIN-42) · [Questions and challenges](https://github.com/cainstudio/cain-42-public-evidence/issues)
-
-
-## January 1, 2027 — Directive 004 evidence
-
-[Governed execution evidence](https://github.com/cainstudio/cain-42-public-evidence/blob/ae943e11b104888554714cc51a96fee5e1ddfad7/evidence/2027-01-01-directive-004/README.md): an owner-controlled local Level 3 witness fixture and signed local result check. Neither cross-host trust nor independently validated Level 4 was established. No new RSI-X results.
-
-
-## January 1, 2027 — ClawX and governed research contracts
-
-The six-pillar program now has a working local ClawX registry, ten versioned contracts, and draft GRSI conformance tests. No adoption or leadership claim follows from these tests.
-
-[ClawX prototype and local reproduction](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/README.md) · [Engineering and acceptance report](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/docs/directive-007.md) · [Evidence and status registries](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/institutional/CURRENT_STATUS.json) · [GRSI draft](https://github.com/cainstudio/clawx/blob/d43b431f9ac23c983d1ec95d021b305856deabf5/standards/GRSI-1.0.json).
-
-AGI and sustained second-order RSI are not established. RSI is experimental; Class E remains open. Governed execution remains at Level 3, not Level 4.
-
-## CAIN-42 RSI Research Program
-
-FIRME AI Corporation studies governed search improvement, composition, resource use and generalization in CAIN-42. Read the [public RSI index](https://github.com/cainstudio/cain42-rsi), [D016–D021 evidence](https://github.com/cainstudio/cain-42-public-evidence/tree/main/research/d016-d021), [benchmark specification](https://github.com/cainstudio/cain42-synth-playground/blob/main/D016-D021-BENCHMARKS.md), and [2027 roadmap](https://github.com/cainstudio/cain-42-public-evidence/blob/main/research/d016-d021/RSI_RESEARCH_ROADMAP_2027.md). AGI is not established; RSI is experimental. These studies did not establish second-order RSI, matched-budget superiority, or fresh-family generalization. For related governance work, see [ClawX](https://github.com/cainstudio/clawx) and [PROOFLOOP](https://github.com/cainstudio/cain-42-proofloop).
+*Synchronized with [`cain-42-agi-rsi-portal`](https://github.com/cainstudio/cain-42-agi-rsi-portal) via shared schema-validated metadata registry (`data/research-ecosystem.json`, verified 2027-01-02).*
